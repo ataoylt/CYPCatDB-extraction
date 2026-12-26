@@ -1,0 +1,14 @@
+"""Do not confuse sequence prediction with measured binding, localization or constructs."""
+from source_decision_store import Store
+s=Store();D=s.decide
+census=[('A total of 72 CYP75s were identiﬁed from 13 orchids','genes and lacks CYP75A gene.')]
+for fid in ['2bd799141b6cdf4d10709a88','7cb615dc41c02d349855998a','a83adc4b5a98c65a7b985399','5e07917ebc543f494acd7997']:
+ D(fid,'37828920',dict(kind='GENOMIC_FAMILY_CENSUS',extracted_result='Authors report72 predicted CYP75 genes across13 orchid genomes:19A/53B; V.planifolia4A/6B; Pl.guangdongensis0A/2B. The sentence claiming each orchid has1-4A contradicts its explicitly zero-A species; do not propagate a minimum of1.'),'GENOMIC_ANNOTATION_TEXT_SUPPORTED_SI_PENDING','Primary census supports a predicted gene-family inventory, not72 cloned/assayed proteins. Full genome/accession/table reconciliation remains independent; no catalytic event created.',census)
+phys=[('The 72 CYP75 protein sequences range from','important biological processes they might be involved in.')]
+for fid in ['7f43c208648604efcefb24d0','22a739705673827b74fb92ad']:
+ D(fid,'37828920',dict(kind='COMPUTATIONAL_PROTEIN_PROPERTY_PREDICTION',extracted_result='Sequence-derived physicochemical properties and Plant-mPloc-predicted ER localization; not imaging-verified localization, measured binding or thermal-stability experiments.'),'CONTEXT_RETAINED','Table1 footnote explicitly labels subcellular localization as Plant-mPloc prediction. GRAVY/instability/aliphatic indices are computed proxies; they do not establish experimental solubility, stability or enzyme function.',phys+[('Subcellular localization predicted by Plant-mPloc','2010).')])
+motif=[('Motifs of CYP75 proteins in 13 orchids were examined','typical motifs of CYP protein.')]
+for fid in ['bf8c020409f8ed2082f631be','faca52557f09c3ab51b234ff','d0dbd602ee8b0741f55cd93c','931c16b4944d6fb0cacfdeb3','bbedbfbacd0bca77d07c6b24']:
+ D(fid,'37828920',dict(kind='COMPUTATIONAL_SEQUENCE_MOTIF_ANALYSIS',extracted_result='MEME motif prediction reports19specific toA and17exclusive toB, but same Results also states all CYP75 sequences conserve motif17. Internal wording conflict retained; no experimental substrate-binding result.'),'SEQUENCE_ANNOTATION_SOURCE_CONFLICT','Neither motif occurrence nor this contradictory family generalization establishes measured binding or an expressed construct. Original alignment/Fig3/member sequences require inspection to resolve the motif17 scope; do not choose a claim by frequency.',motif)
+D('a32aa61783a4f9510f2c641b','37828920',dict(kind='COMPUTATIONAL_GO_ANNOTATION'),'CONTEXT_RETAINED','EggNOG orthology-derived GO labels are predicted functional associations, not measured stimulus responses or individual catalytic activities.',[('EggNOG-mapper v2','Table S7 and visualized using Tbtools (Chen et al., 2018).')])
+s.finish()

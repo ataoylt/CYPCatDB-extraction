@@ -1,0 +1,11 @@
+# Pipeline-only deps (local Mac / worker nodes — not required on public Django server)
+rdkit>=2024.3.1
+rxnmapper>=0.4.0
+pydantic>=2.0
+
+# Step C — async feature extraction (optional)
+celery>=5.3
+redis>=5.0
+
+# Step C — protein embeddings (install when GPU worker is ready)
+# fair-esm>=2.0

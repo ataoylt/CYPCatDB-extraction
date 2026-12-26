@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>Label</key><string>org.pcypcatdb.p450rdb-hourly-review</string>
+<key>ProgramArguments</key><array><string>/Users/yangliantao/Desktop/p450/plant_cyp450_crew/venv/bin/python</string><string>/Users/yangliantao/Desktop/p450/plant_cyp450_crew/scripts/p450rdb_newpdf_review_runner.py</string></array>
+<key>WorkingDirectory</key><string>/Users/yangliantao/Desktop/p450/plant_cyp450_crew</string>
+<key>RunAtLoad</key><true/><key>StartInterval</key><integer>3600</integer>
+<key>StandardOutPath</key><string>/Users/yangliantao/Desktop/p450/plant_cyp450_crew/work/p450rdb_newpdf_20261118/runner/launchd.stdout.log</string>
+<key>StandardErrorPath</key><string>/Users/yangliantao/Desktop/p450/plant_cyp450_crew/work/p450rdb_newpdf_20261118/runner/launchd.stderr.log</string>
+</dict></plist>

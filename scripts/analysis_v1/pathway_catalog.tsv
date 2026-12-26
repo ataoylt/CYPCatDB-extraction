@@ -1,0 +1,12 @@
+pathway_id	pathway_name	biosynthetic_class	total_steps	total_cyp_steps	denominator_source
+artemisinin	Artemisinin biosynthesis	terpenoid			CURATOR_REQUIRED
+taxol	Paclitaxel biosynthesis	terpenoid			CURATOR_REQUIRED
+tanshinone	Tanshinone biosynthesis	terpenoid			CURATOR_REQUIRED
+mia_vinblastine	Monoterpene indole alkaloid biosynthesis	alkaloid			CURATOR_REQUIRED
+bia_morphine	Benzylisoquinoline alkaloid biosynthesis	alkaloid			CURATOR_REQUIRED
+aflatoxin	Aflatoxin biosynthesis	polyketide			CURATOR_REQUIRED
+trichothecene	Trichothecene biosynthesis	terpenoid			CURATOR_REQUIRED
+lovastatin	Lovastatin biosynthesis	polyketide			CURATOR_REQUIRED
+macrolide	Macrolide biosynthesis	polyketide			CURATOR_REQUIRED
+meroterpenoid	Meroterpenoid biosynthesis	meroterpenoid			CURATOR_REQUIRED
+

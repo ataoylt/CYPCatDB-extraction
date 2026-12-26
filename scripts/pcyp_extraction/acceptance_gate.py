@@ -1,0 +1,3 @@
+def evaluate(paper_metrics,fact_metrics,critical_errors,replay_rate,linkage_rate,measured_tokens,papers=35):
+ checks={'paper_precision':paper_metrics.get('precision',0)>=.95,'paper_recall':paper_metrics.get('recall',0)>=.90,'fact_precision':fact_metrics.get('precision') is not None and fact_metrics['precision']>=.95,'fact_recall':fact_metrics.get('recall') is not None and fact_metrics['recall']>=.90,'critical_errors_measured_zero':critical_errors==0,'verbatim_replay':replay_rate==1,'experiment_linkage_complete':linkage_rate==1,'actual_cost_measured':measured_tokens is not None,'actual_mean_cost':measured_tokens is not None and measured_tokens/papers<=50000}
+ return {'checks':checks,'allow_full888':all(checks.values()),'formal_admission_allowed':False}

@@ -1,0 +1,18 @@
+name: pcypcat-analysis
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13
+  - rdkit=2026.03.6
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - networkx
+  - mmseqs2
+  - mafft
+  - iqtree=3.1.4
+  - foldseek
+  - tmalign
+

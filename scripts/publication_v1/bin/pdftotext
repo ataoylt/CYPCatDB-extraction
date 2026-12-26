@@ -1,0 +1,9 @@
+#!/Library/Frameworks/Python.framework/Versions/3.14/bin/python3
+"""Project-local text fallback using PyMuPDF; never substitutes for visual review."""
+import sys,pymupdf
+args=[a for a in sys.argv[1:] if a not in ('-layout','-raw','-nopgbrk')]
+if len(args)!=2:raise SystemExit('Usage: pdftotext [-layout] input.pdf output.txt (PyMuPDF fallback)')
+with pymupdf.open(args[0]) as doc:
+ text='\n\f\n'.join(p.get_text(sort=True) for p in doc)
+if args[1]=='-':sys.stdout.write(text)
+else:open(args[1],'w').write(text)

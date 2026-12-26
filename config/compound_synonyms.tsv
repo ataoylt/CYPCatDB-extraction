@@ -1,0 +1,64 @@
+# compound_name_query → canonical English query for PubChem/cascade
+# Only exact-name aliases. Heuristic patterns handled in code.
+# Columns: alias<TAB>canonical<TAB>note
+胆固醇	cholesterol	zh
+胆甾醇	cholesterol	zh
+香柠檬亭	bergamottin	zh
+佛手柑素	bergamottin	zh
+6′,7′-二羟基香柠檬亭	6,7-dihydroxybergamottin	zh
+6',7'-二羟基香柠檬亭	6,7-dihydroxybergamottin	zh
+花生四烯酸	arachidonic acid	zh
+花生四烯酸 (AA)	arachidonic acid	zh
+花生四烯酸(AA)	arachidonic acid	zh
+AA	arachidonic acid	abbr_guarded
+2,3-氧化鲨烯	2,3-oxidosqualene	zh
+氧化鲨烯	2,3-oxidosqualene	zh
+吲哚-3-乙醛肟	indole-3-acetaldoxime	zh
+吲哚-3-乙醛肟 (IAOx)	indole-3-acetaldoxime	zh
+IAOx	indole-3-acetaldoxime	abbr
+2,4-D	2,4-dichlorophenoxyacetic acid	abbr
+黄曲霉毒素 B1	aflatoxin B1	zh
+黄曲霉毒素B1	aflatoxin B1	zh
+AFB1	aflatoxin B1	abbr
+AFBO	aflatoxin B1-exo-8,9-epoxide	abbr
+黄曲霉毒素-exo-8,9-环氧化物 (AFBO)	aflatoxin B1-exo-8,9-epoxide	zh
+AFB1-8,9-环氧化物 (AFBO)	aflatoxin B1-exo-8,9-epoxide	zh
+樟脑	camphor	zh
+樟脑 (camphor)	camphor	zh
+甘草酸	glycyrrhizic acid	zh
+甘草次酸	glycyrrhetinic acid	zh
+柚皮素	naringenin	zh
+槲皮素	quercetin	zh
+山柰酚	kaempferol	zh
+芹菜素	apigenin	zh
+木犀草素	luteolin	zh
+白藜芦醇	resveratrol	zh
+咖啡酸	caffeic acid	zh
+阿魏酸	ferulic acid	zh
+对香豆酸	p-coumaric acid	zh
+肉桂酸	cinnamic acid	zh
+反式肉桂酸	trans-cinnamic acid	zh
+β-谷甾醇	beta-sitosterol	zh
+豆甾醇	stigmasterol	zh
+菜油甾醇	campesterol	zh
+油菜素甾醇	brassinolide	zh
+脱落酸	abscisic acid	zh
+茉莉酸	jasmonic acid	zh
+水杨酸	salicylic acid	zh
+赤霉素	gibberellin A12	zh_generic
+GA12	gibberellin A12	abbr
+视黄酸	retinoic acid	zh
+维生素 D3	vitamin D3	zh
+睾酮	testosterone	zh
+雌二醇	estradiol	zh
+孕酮	progesterone	zh
+胆固醇酯	cholesteryl ester	zh_weak
+EET	epoxyeicosatrienoic acid	abbr
+EETs	epoxyeicosatrienoic acid	abbr
+epoxyeicosatrienoic acids	epoxyeicosatrienoic acid	plural
+5,6-trans-arachidonic acid	5,6-trans-arachidonic acid	keep
+12-hydroxy-jasmonoyl-isoleucine	12-hydroxyjasmonoyl-L-isoleucine	norm
+4'-hydroxynobiletin	4'-hydroxy nobiletin	space
+oxidized nifedipine	dehydronifedipine	syn
+cytochrome c		non_small_molecule
+reduced cytochrome c		non_small_molecule
