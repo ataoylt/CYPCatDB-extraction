@@ -1,0 +1,53 @@
+{
+ "task": "T2",
+ "model": "MPNN-Sub",
+ "scheme": "random",
+ "seed": 88,
+ "selection_metric": 0.5555555555555555,
+ "test_primary_metric": 0.7666666666666666,
+ "seconds": 5.0,
+ "device": "cuda",
+ "train_units": 53,
+ "val_units": 12,
+ "test_units": 12,
+ "fit_units": 53,
+ "K": 6,
+ "families": [
+  "CYP71",
+  "CYP716",
+  "CYP72",
+  "CYP76",
+  "CYP79",
+  "CYP93"
+ ],
+ "best_epoch": 79,
+ "threshold": 0.8,
+ "test_indices": [
+  7,
+  9,
+  12,
+  30,
+  34,
+  56,
+  57,
+  60,
+  61,
+  70,
+  74,
+  76
+ ],
+ "val_indices": [
+  1,
+  11,
+  20,
+  36,
+  41,
+  44,
+  46,
+  47,
+  49,
+  62,
+  66,
+  72
+ ]
+}

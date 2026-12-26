@@ -1,0 +1,53 @@
+{
+ "task": "T2",
+ "model": "DualMPNN",
+ "scheme": "scaffold",
+ "seed": 7,
+ "selection_metric": 0.24738986503692384,
+ "test_primary_metric": 0.32048229548229545,
+ "seconds": 2.1,
+ "device": "cuda",
+ "train_units": 53,
+ "val_units": 12,
+ "test_units": 12,
+ "fit_units": 53,
+ "K": 6,
+ "families": [
+  "CYP71",
+  "CYP716",
+  "CYP72",
+  "CYP76",
+  "CYP79",
+  "CYP93"
+ ],
+ "best_epoch": 16,
+ "threshold": 0.05,
+ "test_indices": [
+  3,
+  9,
+  10,
+  19,
+  21,
+  44,
+  46,
+  47,
+  56,
+  57,
+  58,
+  69
+ ],
+ "val_indices": [
+  0,
+  2,
+  11,
+  12,
+  13,
+  14,
+  34,
+  42,
+  48,
+  59,
+  60,
+  62
+ ]
+}

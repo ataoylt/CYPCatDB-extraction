@@ -1,0 +1,53 @@
+{
+ "task": "T2",
+ "model": "ECFP-diff-LR",
+ "scheme": "random",
+ "seed": 42,
+ "selection_metric": 0.7261904761904763,
+ "test_primary_metric": 0.7292929292929293,
+ "seconds": 0.3,
+ "device": "cuda",
+ "train_units": 53,
+ "val_units": 12,
+ "test_units": 12,
+ "fit_units": 53,
+ "K": 6,
+ "families": [
+  "CYP71",
+  "CYP716",
+  "CYP72",
+  "CYP76",
+  "CYP79",
+  "CYP93"
+ ],
+ "best_epoch": null,
+ "threshold": 0.1,
+ "test_indices": [
+  7,
+  9,
+  12,
+  30,
+  34,
+  56,
+  57,
+  60,
+  61,
+  70,
+  74,
+  76
+ ],
+ "val_indices": [
+  0,
+  3,
+  16,
+  17,
+  22,
+  35,
+  44,
+  51,
+  55,
+  63,
+  66,
+  68
+ ]
+}

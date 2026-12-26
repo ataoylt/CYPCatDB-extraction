@@ -13,8 +13,6 @@ __pycache__/
 /work/
 /data/
 model/runs/
-model/results*/
-model/*.log
 *.sqlite
 *.sqlite-journal
 *.pdf

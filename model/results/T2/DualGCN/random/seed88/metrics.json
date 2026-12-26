@@ -1,0 +1,53 @@
+{
+ "task": "T2",
+ "model": "DualGCN",
+ "scheme": "random",
+ "seed": 88,
+ "selection_metric": 0.763888888888889,
+ "test_primary_metric": 0.7416666666666667,
+ "seconds": 3.3,
+ "device": "cuda",
+ "train_units": 53,
+ "val_units": 12,
+ "test_units": 12,
+ "fit_units": 53,
+ "K": 6,
+ "families": [
+  "CYP71",
+  "CYP716",
+  "CYP72",
+  "CYP76",
+  "CYP79",
+  "CYP93"
+ ],
+ "best_epoch": 31,
+ "threshold": 0.5,
+ "test_indices": [
+  7,
+  9,
+  12,
+  30,
+  34,
+  56,
+  57,
+  60,
+  61,
+  70,
+  74,
+  76
+ ],
+ "val_indices": [
+  1,
+  11,
+  20,
+  36,
+  41,
+  44,
+  46,
+  47,
+  49,
+  62,
+  66,
+  72
+ ]
+}
