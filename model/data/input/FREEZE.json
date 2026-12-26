@@ -1,0 +1,16 @@
+{
+ "freeze": "R10.1",
+ "source": "发表定稿/CYPCatDB.sqlite",
+ "sqlite_sha256": "e077b6f69cbbfecc090e2e69f159c70d7aaea38e4b3b62ee80761ad44d882b7b",
+ "n_records": 2894,
+ "n_lock_rows": 2894,
+ "appended": [
+  "PCYP_NEW_39043959_01",
+  "PCYP_NEW_39043959_02",
+  "PCYP_NEW_39043959_03",
+  "PCYP_NEW_39043959_04"
+ ],
+ "stereo_ik_updated": 2,
+ "stereo_prod_ik_updated": 4,
+ "note": "Qualifying model pool remains GOLD/SILVER/BRONZE + QC PASS. The 4 appended rows are SKIP and have no SMILES."
+}

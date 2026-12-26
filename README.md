@@ -2,7 +2,7 @@
 
 Source snapshot of the CYPCatDB literature search, CrewAI extraction, and PDF claim-parsing pipeline described in Supplementary Note S1.
 
-This repository contains code only. Frozen reaction records, PDFs, SQLite databases, and API keys are not included.
+This repository contains literature-extraction code and the PRED3 T1/T2/T3 training package (`model/`). Frozen SQLite databases, PDFs, trained weights, and API keys are not included.
 
 ## What is in this snapshot
 
@@ -15,6 +15,18 @@ This repository contains code only. Frozen reaction records, PDFs, SQLite databa
 | `plant_p450_scope.py` | Plant CYP scope rules used by the crew |
 
 Default crew behaviour: `P450_LIT_EXTRACT_SOURCE=snippet_pmids` and `P450_CREW_MERGE_DB_CACHE=0`. QC then uses only the literature table and does not add PMIDs or reaction rows. Cache merge, when enabled, prefers literature rows and labels cache-derived evidence.
+
+## Models (`model/`)
+
+The `model/` directory is the 26 December 2026 PRED3 server package (T1 reaction sites, T2 CYP family, T3 reaction type). It includes source, frozen input tables, ESM-2 embeddings (400 sequences × 480 dimensions), and locked splits. It does not include `runs/` weights or `PRED3_results.tar.gz`.
+
+```bash
+cd model
+pip install -r requirements.txt
+bash run.sh
+```
+
+Training is intended for the lab GPU machines, not a laptop.
 
 ## Setup
 

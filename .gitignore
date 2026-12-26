@@ -8,10 +8,13 @@ __pycache__/
 .idea/
 .vscode/
 .DS_Store
-output/
-outputs/
-work/
-data/
+/output/
+/outputs/
+/work/
+/data/
+model/runs/
+model/results*/
+model/*.log
 *.sqlite
 *.sqlite-journal
 *.pdf

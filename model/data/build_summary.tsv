@@ -1,0 +1,13 @@
+== Task pools ==
+base pool (GOLD/SILVER/BRONZE + QC PASS): 1503
+T1 candidates (ref+sub+prod): 518
+T1 site-mapping outcomes: ambiguous_mapping=17, mcs_too_small=1, no_change=14, ok=350, site_ambiguity=135, timeout=1
+T1 events with resolved sites: 350 (67.6%)
+T1 units (enzyme,substrate): 283, unique substrates 126, enzymes 175
+T1 atom positive rate: 5.79%
+T2 candidates (ref+family consistent+sub+prod): 154
+T2 transformations: 95, families>=5-support: 6 -> ['CYP71', 'CYP716', 'CYP72', 'CYP76', 'CYP79', 'CYP93']
+T2 units kept: 77, multi-family units: 2
+T3 units (enzyme,substrate): 346, multi-type excluded: 13, classes>=5-support: 5 -> {'RT1': 214, 'RT3': 28, 'RT6': 19, 'RT4': 63, 'RT5': 7, 'RT2': 2}
+T3 units kept after dropping rare classes: 331 -> {'RT1': 214, 'RT3': 28, 'RT6': 19, 'RT4': 63, 'RT5': 7}
+T1 substrates tested with >=2 distinct enzyme clusters (paired-contrast subset): 35 of 126
