@@ -17,6 +17,8 @@ model/runs/
 *.sqlite-journal
 *.pdf
 *.xlsx
+!literature/*.xlsx
+literature/*_cache.json
 *.zip
 *.tar.gz
 node_modules/
