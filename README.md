@@ -43,11 +43,11 @@ Put an OpenAI-compatible key in `.env`. Do not commit `.env`.
 
 ## Source literature (`literature/`)
 
-`literature/CYPCatDB_R10.1_source_literature.xlsx` has one row per unique PMID (911), including **title**, authors, DOI, journal, publisher, year, and bibliographic identifiers. Fifteen freeze records without a PMID are listed on a separate sheet.
+`literature/CYPCatDB_source_literature.xlsx` has one row per unique PMID (911), including **title**, authors, DOI, journal, publisher, year, and bibliographic identifiers. Fifteen source records without a PMID are listed on a separate sheet.
 
-## Corresponding database freeze
+## Database access
 
-The manuscript tables use the R10.1 freeze (2,894 source records; 911 unique PMIDs; literature cutoff 1 August 2026). That data package is distributed separately from this code.
+The manuscript tables use the CYPCatDB database (2,894 source records; 911 unique PMIDs; literature cutoff 1 August 2026). [Download the database and bibliography](https://cypcatdb.biomedagent.top/downloads/).
 
 ## License
 

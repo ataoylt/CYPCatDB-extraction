@@ -151,12 +151,12 @@ def main() -> None:
     no_pmid = rec[rec.PMID == ""].rename(columns={"grade": "Quality_grade"})[
         ["record_id", "Quality_grade"]
     ]
-    no_pmid["note"] = "No primary PMID in the R10.1 freeze"
+    no_pmid["note"] = "No primary PMID in the CYPCatDB database"
     prov = pd.DataFrame(
         [
             [
-                "Freeze",
-                "CYPCatDB R10.1 记录表",
+                "Database",
+                "CYPCatDB 记录表",
                 "2,894 source records; 911 unique PMIDs; 15 records without PMID",
             ],
             [
@@ -169,7 +169,7 @@ def main() -> None:
             [
                 "Note",
                 "GOLD/SILVER",
-                "R10.1 historical record-quality grades on linked records, not experimental confirmation counts",
+                "Record-quality grades on linked records, not experimental confirmation counts",
             ],
         ],
         columns=["Item", "Source", "Detail"],

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build R10.1 source-literature Excel: title, authors, DOI, journal, publisher, year."""
+"""Build CYPCatDB source-literature Excel: title, authors, DOI, journal, publisher, year."""
 from __future__ import annotations
 
 import json
@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 DB = Path("/Users/yangliantao/Desktop/cypcatdb/发表定稿/CYPCatDB.sqlite")
 CACHE = ROOT / "pubmed_esummary_cache.json"
 XRCACHE = ROOT / "crossref_cache.json"
-XLSX = ROOT / "CYPCatDB_R10.1_source_literature.xlsx"
+XLSX = ROOT / "CYPCatDB_source_literature.xlsx"
 UA = {
     "User-Agent": (
         "CYPCatDB-bibliography/1.0 "
@@ -186,13 +186,13 @@ def main() -> None:
     no_pmid = rec[rec.PMID == ""].rename(columns={"grade": "Quality_grade"})[
         ["record_id", "Quality_grade"]
     ]
-    no_pmid["note"] = "No primary PMID in the R10.1 freeze"
+    no_pmid["note"] = "No primary PMID in the CYPCatDB database"
 
     prov = pd.DataFrame(
         [
             [
-                "Freeze",
-                "CYPCatDB R10.1 记录表",
+                "Database",
+                "CYPCatDB 记录表",
                 "2,894 source records; 911 unique PMIDs; 15 records without PMID",
             ],
             [
@@ -205,7 +205,7 @@ def main() -> None:
             [
                 "Note",
                 "GOLD/SILVER",
-                "R10.1 historical record-quality grades on linked records, not experimental confirmation counts",
+                "Record-quality grades on linked records, not experimental confirmation counts",
             ],
         ],
         columns=["Item", "Source", "Detail"],
