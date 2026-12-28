@@ -1,0 +1,1888 @@
+﻿记录ID,PMID,来源物种,酶,原登录号,原处置,状态,匹配数,展示数
+PCYP_EVT_00440ae115e61a40,26220670,Mangifera indica,F3'H,XP_044477337.1,隔离待核,候选待核,1,1
+PCYP_EVT_004d2487518daedd,38540329,Kadsura coccinea,CYP82D61,AGC29951,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0053c66e5a79e2c0,38477432,Menispermum dauricum,CYP80G10,,分层保留,物种未精确命中,0,0
+PCYP_EVT_00a128fb99ea41cd,39277789,Scutellaria baicalensis,CYP82D511,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_00b069e98db24f7a,38156283,Scutellaria baicalensis,CYP75A,XP_015059023.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_00b9a4282bc73bb3,41596816,Astragalus membranaceus,CYP93C,,分层保留,物种未精确命中,0,0
+PCYP_EVT_00c6d0a5cb1273a9,25061509,Ricinus communis,CYP72B1,XP_002524439.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_00e107faadd7d681,41404144,Rosa rugosa,F3'H,XP_061996159.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_00f9f5a7a1d456b9,39202866,Dendrobium nobile,CYP87A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_01c3e75c53e76b59,29229969,Narcissus pseudonarcissus,C3H,XP_002308860.2,分层保留,物种未精确命中,0,0
+PCYP_EVT_026bd20cc3408877,37542034,Salvia miltiorrhiza,CYP76AK7,XP_057805479.1,分层保留,候选待核,1,1
+PCYP_EVT_029e6a374bcc08cb,32252891,Erysimum cheiranthoides,CYP79F2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0318b206f17ec6b6,36061436,Medicago truncatula,CYP716A49,NP_001391983.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_036d6f3e14a79ea2,37723202,Digitalis purpurea,CYP87A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0386f2e8b7c1a74f,16359558,Malus domestica,C4H,XP_044486711.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_03c8c333952581e1,37723202,Digitalis purpurea,CYP87A,KAK6117098.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_03e0853614af9ebb,30626333,Euscaphis konishii,F3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0412d18148e29df4,27534392,Betula platyphylla,CYP716A180,,分层保留,物种未精确命中,0,0
+PCYP_EVT_045c87259e59377d,36209069,Cistanche tubulosa,CYP98A3,KAG0482917.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_04d1a886a1fa97ec,39302908,Fritillaria thunbergii,CYP72A208,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_04e0350772f5d0a4,29872534,Nelumbo nucifera,CYP719A,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_04ffec6491d1824e,40825067,Mitragyna parvifolia,CYP71,PWA47004.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_05472029850c79ce,41897800,Eriobotrya japonica,CYP716A2,NP_198460.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_059a3a70fb550ab0,37828920,Cymbidium goeringii,CYP75B,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_059be4453dc4a3ca,39202866,Dendrobium nobile,CYP78A5,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_05ac4b7f2d5cf9a1,39648448,Actinidia eriantha,CYP716A9,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_05fd8ac7752d98a1,37446233,Setaria italica,"CYP71, CYP72, CYP73, CYP81, CYP749",,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_0619d5167ee60e09,38560464,Cucumis sativus,CYP82C2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_06829c46d8db264c,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_068b69cf718ee3e3,36701382,Paeonia lactiflora,CYP82A4,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_068efb0a32a836e2,33747015,Alopecurus myosuroides,CYP81A3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_069c5d815e56cf6e,37723202,Calotropis procera,CYP87A103,,分层保留,物种未精确命中,0,0
+PCYP_EVT_06a6b985dcf12b80,33494371,Hordeum vulgare,CYP71A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_06b98204fb406ef8,30626333,Rosa rugosa,F3H,XP_061996159.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_06fff6ff503af70c,27458469,Coleus forskohlii,CYP93B,,分层保留,物种未精确命中,0,0
+PCYP_EVT_076963555bff7176,34731224,Hosta ventricosa,CYP84A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_076d9383dc82860d,16359558,Malus domestica,C4H,XP_024156591.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_0779cc3b2167fc08,27534392,Betula platyphylla,CYP716A15,,隔离待核,暂不推荐,0,0
+PCYP_EVT_07a793ee63e3e115,30679785,Oryza sativa,CYP78A15,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_07face2325b5c31d,30626333,Euscaphis konishii,F3H,XP_021665020.2,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0863a9d50a913a27,28165039,Centella asiatica,CYP716C11,A0A1I9Q5Y7,外部支持,暂不推荐,0,0
+PCYP_EVT_0886943ab6d0f587,39409070,Andrographis paniculata,CYP76BK,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_088f4bba04ccf9d2,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_08ad60586f54be1a,39749417,Sorghum bicolor,CYP79A61,,隔离待核,暂不推荐,0,0
+PCYP_EVT_09489ca5ffd8113e,34615481,Panax notoginseng,CYP72A154,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_095a9f778eb71503,37307421,Sorghum bicolor,CYP711A31,BBG28358.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_09d7d0d38f6e9f79,28165039,Centella asiatica,CACYP716A83,AOG74832.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0a04973cba4ea21a,40437134,Glycine max,CYP82A2B,XP_003547786.3,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_0a16a6a57c42bac6,22875608,Panax ginseng,CYP716A53V2,UXX63115.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_0a27652808bd5fe0,25966996,Beta vulgaris,CYP76AD1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0a3017877f94e993,38016103,Arabidopsis thaliana,CYP82C4,NP_194922.1,分层保留,候选待核,1,1
+PCYP_EVT_0a354b03954e43e0,31186470,Rhodophiala bifida,CYP96T,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0a51658c3d503377,26079384,Medicago truncatula,CYP72A68,ABC59077.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_0a5d1a44cf0a6565,41536068,Aesculus wilsonii,CYP716A274,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0aa2cf7150ad27b3,37542826,Camptotheca acuminata,CYP716A394,XP_057806563.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_0ac0cc99c10fb7df,35595763,Dahlia variabilis,CYP75B,XP_024976672.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0ace5709015d98fa,35742835,Camellia oleifera,CYP71,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0ae922c675c1d6b2,32695274,Nicotiana tabacum,CYP71AV1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_0af65bcba6f7023e,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_0b37a10b8ddf4122,40094587,Echinochloa oryzicola,CYP72A254,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0baf74ae487fdd37,41596816,Astragalus membranaceus,CYP93C,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0be39af0ad980e09,28290983,Coleus forskohlii,CYP76AH4,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0bea6cecb03422cd,37794352,Rehmannia glutinosa,CYP76F14,NP_001268152.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_0bf0a7a9975bd963,32024414,Sorghum bicolor,CYP84A1,,隔离待核,候选待核,3,3
+PCYP_EVT_0c175b42c363bd9f,34113364,Brassica napus,CYP81F2,XP_013656599.2,分层保留,物种未精确命中,0,0
+PCYP_EVT_0c17d95ed31ce11b,37446233,Setaria italica,CYP71,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_0c389c781bcb91fd,26801524,Arabidopsis thaliana,CYP716A1,NP_001391983.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_0c3da9d62d0160ae,26890886,Beta vulgaris,CYP76AD3,XP_057523307.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_0c8bafe3abc87476,42004501,Hemsleya ellipsoidea,CYP81Q58,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0cae0fd3e1e84b3d,41888673,Camellia luteoflora,CYP98A2-LIKE,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0cb511d4e05e3362,28505373,Brachypodium distachyon,CYP73A92,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_0d0f2da87024ccae,41454240,Malus domestica,CYP83B1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_0d32733f031dca73,27214242,Malus domestica,CYP716A175,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_0d381a3eb477da87,40094587,Echinochloa oryzicola,CYP81A21,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0d5c57e3c5466da6,10681464,Arabidopsis thaliana,CYP79B2,XP_008644689.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_0db9f2d26b1949b0,41536068,Aesculus wilsonii,CYP716E59,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0dd2424f68a388f9,34957066,Arabidopsis thaliana,CYP76AD1,XP_021769302.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_0de9bee4dbba70f6,39612339,Phellodendron amurense,CYP71BG29,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0dfae117a1844810,39860129,Stephania yunnanensis,CYP80G6,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_0e126674d307d556,41016692,Centipeda minima,CYP716A3,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0e89e501ca18d60f,39363925,Petunia inflata,CYP98A2,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0eb3ab05c08578d4,39464284,Vitis vinifera,CYP76C1,RVX01102.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_0ecc2de95a75dab1,37828920,Cymbidium goeringii,CYP75（F3'5'H）,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0ee6a5ac2cac3b1a,34671091,Taxus yunnanensis,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0f754d11daf771bf,41596816,Astragalus membranaceus,CYP98A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_0f7df49078e2bacb,29954065,Cyanotis arachnoidea,CYP736A12,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_0fc8a376cd116344,39125903,Astragalus mongholicus,CYP736A13,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_101ba4f672942e87,32695274,Nicotiana tabacum,CYP71A16,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_102a8f6d51c60b3d,12153706,Triticum aestivum,CYP98A3,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_1053ec2596524d40,36679080,Brassica napus,CYP88A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1060a7be3936eab1,38598867,Leucojum aestivum,CYP73A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_10898b0d69d494b3,40824768,Aquilaria sinensis,CYP82G1,CAH8350384.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1095e91a426a94f4,21388533,,CYP71AV1,,隔离待核,物种缺失,0,0
+PCYP_EVT_10ca802816edb096,40612603,Arnica montana,CYP71A2-8,,分层保留,物种未精确命中,0,0
+PCYP_EVT_10e543e691f06ab8,39842789,Acrophialophora levis,CYP51,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_110cf34a638b729f,40364345,Coptis chinensis,CYP719,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1139ac01d0048c2d,37186600,Glycine max,C4H,XP_021642804.2,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_117e2224de71ab6e,23812755,Salvia miltiorrhiza,SMCYP76AH1,AGN04215.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_11e6593ad31e683c,39457379,Gentiana crassicaulis,CYP72A2,,隔离待核,暂不推荐,0,0
+PCYP_EVT_11fedbba75221e4f,41096969,Coptis trifolia,CYP719A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_124cd3e4415d29eb,37220540,Oryza sativa,CYP71Z22,KAB8109908.1,隔离待核,候选待核,1,1
+PCYP_EVT_12515b22e7a9da7c,40415147,Glycyrrhiza glabra,CYP88D6,WJX91913.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_13344f31db386ab9,39202866,Dendrobium nobile,CYP75B2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_138d52021ab7189b,38790157,Epimedium koreanum,CYP73A5,NP_180607.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_13a2e68f79621772,26920134,Solanum lycopersicum,CYP83B1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_13fffe7f0fab65df,39811994,Andrographis paniculata,CYP72F1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_141079315e46d3ba,41016692,Centipeda minima,CYP716A2,NP_198460.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_14396fa3a40be08f,36737755,Corydalis yanhusuo,CYP719A42,,分层保留,物种未精确命中,0,0
+PCYP_EVT_1440dcb56ee1d574,39860129,Stephania yunnanensis,CYP80Q5-1,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_144782227894fe05,39196928,Oryza sativa,CYP706C2,XP_004245721.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_14a17877a66430b3,28924501,Lonicera japonica,CYP98A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_14cdb7020e7b0c67,36061436,Medicago truncatula,CYP716A12,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_14cf5f602354a40e,10681464,Arabidopsis thaliana,CYP79B2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_150afa57bb40fa20,34615481,Panax notoginseng,CYP71,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_151e7ebfcbd3fa83,40364345,Overexpression of,CYP71AV1,PWA40082.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_15a7bca43278268d,33384411,Salvia miltiorrhiza,CYP98A14,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_15dbf9cf980d7f2d,36672960,Fritillaria cirrhosa,CYP94N1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1618f71d1ed64a25,34273198,Solanum lycopersicum,CYP72A208,XP_004242635.2,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_162efd0c80243a17,39202866,Dendrobium nobile,CYP71K10,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_167d09e3b66f974f,30679785,Oryza sativa,CYP78A15,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_169d2e97d2cacecc,37828920,Cymbidium goeringii,CYP75,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_16b24a21c2f29295,39065473,Platycodon grandiflorus,CYP716A291,GEY91692.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_1720f4ccfcf1f3ee,27145837,Hypericum calycinum,CYP81AA2,,分层保留,物种未精确命中,0,0
+PCYP_EVT_1793db04e524f269,36008399,Tripterygium wilfordii,CYP82D274,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_17a900b954b3e5c9,37723202,Digitalis purpurea,DpCYP87A106,,分层保留,物种未精确命中,0,0
+PCYP_EVT_17f148c2c4b03e0c,39273933,Siraitia siamensis,CYP87D18,NP_001289636.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_182a3aa1fbf13239,32122306,Triticum aestivum,CYP73A201,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_183a434c4dea8fe2,30171007,Phanerochaete chrysosporium,CYP102A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1846ef25c19bfc99,34447402,Rubus chingii,F3'H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1867549bc7851321,35599903,Prunus mume,C3H,XP_025605428.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_187e8328f3607a91,29196123,Glycyrrhiza uralensis,CYP72A63,XP_085593388.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1884519e6b52d7a6,38598867,Leucojum aestivum,CYP98A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_18e41e8e13da4cf5,39457379,Gentiana crassicaulis,CYP81E,,隔离待核,暂不推荐,0,0
+PCYP_EVT_18f43d71ab7e840a,25416924,Withania somnifera,CYP76A,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_18ff2c8e4b1a535a,26113639,Papaver somniferum,CYP82Y2,P0DKI7,分层保留,无明确标识匹配,0,0
+PCYP_EVT_1990445f270d8ef4,37186600,Brassica napus,C4H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_19f880062b7632c2,39575646,Lupinus angustifolius,CYP71D189,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_1a163a80e0a991e4,40332225,Linum usitatissimum,CYP72A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1a295898d44e0059,17452423,Lotus japonicus,CYP93C2,XP_057419335.1,分层保留,候选待核,1,1
+PCYP_EVT_1a3333801d813802,39860129,Stephania yunnanensis,CYP80Q5-3,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_1a6761f9307f871c,39065473,Platycodon grandiflorus,CYP716A264,GEY91692.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_1a999857b9466f91,33514704,Salvia miltiorrhiza,CYP71D373,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_1aabce8698a9d732,34615481,Panax notoginseng,CYP78A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1af17287497d09c3,36442128,Erythroxylum coca,CYP81AN15,A0A9E9NIU8,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1b42a299b4646d5b,26113639,Papaver somniferum,CYP82Y2-OXIDOREDUCTASE,P0DKI7,分层保留,无明确标识匹配,0,0
+PCYP_EVT_1b6c18025f7e499a,29942076,Rauwolfia serpentina,CYP71AY1,KAI5675102.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_1b8b22e51e2d45c7,37920550,Petunia hybrida,CYP88C13,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1bd69694c858bbbf,39868644,Prunella vulgaris,CYP716-4,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1be6d722c6540f6e,41631144,Mosla chinensis,CYP71D179,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1bebee6066343b42,37828920,Cymbidium goeringii,CYP75B18,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1cbb74d0edb62b03,37542826,Camptotheca acuminata,CYP716C81,KAL1567520.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_1ce9ddd1e37f3e4d,30002667,Manihot esculenta,CYP79A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_1d172832ee2196ea,31884882,Solanum tuberosum,CYP76A2L,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_1dbe5b9e94dbd5d0,33928347,Coleus forskohlii,CYP76AH24,XP_057799343.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_1e09f07484fc20f9,33637576,Aureobasidium pullulans,CYP71D13,,分层保留,物种未精确命中,0,0
+PCYP_EVT_1e9c79d45ea2cf2e,38282859,,CYP716A295,,隔离待核,物种缺失,0,0
+PCYP_EVT_1eade9996efcc99e,33255720,Oryza sativa,CYP711A2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_1eae4d642d1a5c78,41034699,Dictamnus dasycarpus,CYP716AC1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1eb04b6186b8f183,23741445,Tanacetum cinerariifolium,CYP71BL4,,隔离待核,暂不推荐,0,0
+PCYP_EVT_1f1ccfc9d94733ea,39949809,Phellodendron amurense,CYP80B1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1f76897c2ad4e828,32252891,Erysimum cheiranthoides,CYP81F2,NP_200532.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_1f81549443ef70cf,34671091,Taxus yunnanensis,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1f8a669bc03e98f1,36737755,Corydalis yanhusuo,CYP719A39,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_1fccbcaaceef075c,37068250,Erythroxylum novogranatense,CYP82M3,XP_006339196.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_1fde85ede579e875,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_1fe775348384d740,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_2046fa7714b91f51,40640164,Withania somnifera,CYP749B2,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_20690fcbb8865445,41681620,Pogostemon cablin,F3'H,,分层保留,物种未精确命中,0,0
+PCYP_EVT_206e92eee4a5bee3,36297700,Berberis amurensis,CYP80B3,XP_026418925.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_20a0737047ce6bf7,28290983,Coleus forskohlii,CYP76AH15,,分层保留,物种未精确命中,0,0
+PCYP_EVT_20e5827806e8a0ff,36701382,Paeonia lactiflora,CYP71A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_210eb5cefa3dd498,25453910,Medicago truncatula,CYP93E5,NP_001289203.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_2120334109a03155,41536068,Aesculus wilsonii,CYP716E56,,分层保留,物种未精确命中,0,0
+PCYP_EVT_213eb0285c74c07f,34615481,Panax notoginseng,CYP88D6,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_2145e18e778108ea,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_216ed00bc05c2071,39524411,Prunus sibirica,CYP79,,隔离待核,暂不推荐,0,0
+PCYP_EVT_21b88c279a91a5fb,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_21c0020d6bd327d8,38477432,Menispermum dauricum,CYP80G10,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_21c203854f79a3e6,40269101,Angelica dahurica,CYP71AZ19,,分层保留,物种未精确命中,0,0
+PCYP_EVT_21d9cbf28664d543,40332225,Linum usitatissimum,CYP71AS,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_21e0ae9a55b70b5b,40437134,Glycine max,CYP82A2A,XP_003547786.3,分层保留,标识不一致或多义,0,0
+PCYP_EVT_21e4efb0e8f17fc5,40332225,Linum usitatissimum,CYP81C,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_221df322b82a3390,23378447,Glycyrrhiza uralensis,CYP72A61V2,XP_003605470.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_22233fdec69ff6e1,32399509,Arabidopsis thaliana,MAX1,NP_565617.2,分层保留,候选待核,1,1
+PCYP_EVT_225d41b9801f17e5,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_2270dfe7cefcdf1b,38816492,Wolfiporia cocos,WCCYP52,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_229a40f7f71889ff,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_22b850a94ea3a506,27337134,Hordeum vulgare,CYP71L1,CAM0877271.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_22c0368a6a07727e,38540329,Kadsura coccinea,CYP71BE54,ALG05141,隔离待核,物种未精确命中,0,0
+PCYP_EVT_22d0c07403d5d1bf,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_22db937d0f3f7d5c,29784821,Gossypium hirsutum,CYP82D113,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_23351f4364101cea,36818367,Citrus clementina,CYP75B81,,隔离待核,暂不推荐,0,0
+PCYP_EVT_235f3f817f1b57ff,40640164,Withania somnifera,CYP87G1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_2374df0149467489,41631144,Thymus daenensis,CYP71D179,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_23c95c3143f1ec45,27337134,Hordeum vulgare,CYP71C113,CAM0877271.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_24421664361dddbb,29942076,Rauwolfia serpentina,CYP71AY4,,分层保留,物种未精确命中,0,0
+PCYP_EVT_258415a0b77a1315,36818367,Citrus clementina,CYP75B81,,隔离待核,暂不推荐,0,0
+PCYP_EVT_258ed23e1c9ff8e3,39072959,Terminalia arjuna,CYP716C89,,分层保留,物种未精确命中,0,0
+PCYP_EVT_25a25badc30b808d,10468559,Arabidopsis thaliana,F5H,XP_008241781.2,分层保留,无明确标识匹配,0,0
+PCYP_EVT_25ddb722de7c2b75,39277789,Scutellaria baicalensis,CYP82D511A,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_25f0a30794b5fb73,20007684,Sorghum bicolor,CYP93G3,XP_002437281.1,分层保留,标识不一致或多义,0,0
+PCYP_EVT_25f3a9ff16dc6d5b,36679080,Brassica napus,CYP701A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_25febf012cd6a2db,39090438,Physcomitrium patens,CYP73A48,XP_024373833.1,隔离待核,候选待核,1,1
+PCYP_EVT_2619ad464c906c54,40430993,Sequential oxidation,CYP71AV1,PWA40082.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_2633427f103ad1e6,37828920,Cymbidium goeringii,CYP75A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_2657336f3fd35c30,39551128,Glycyrrhiza uralensis,CYP93B1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_269bbbf664e6ef2f,32252891,Erysimum cheiranthoides,CYP79B2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_26a22661fe9f3b94,31016142,Sesamum indicum,CYP81Q3,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_26b480960e032f3f,39202866,Dendrobium nobile,CYP71K35,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_26e8a0f6861bb073,28878800,Taxus chinensis,CYP725A5,KAH9297121.1,隔离待核,候选待核,1,1
+PCYP_EVT_26f3f763f0b526dc,22215681,Oryza sativa,CYP76M10,KAB8087568.1,隔离待核,候选待核,1,1
+PCYP_EVT_27186fa0a3c2e9ce,39125903,Astragalus mongholicus,CYP71,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_271e79880566fd8f,20007684,Sorghum bicolor,CYP93G3,XP_002437281.1,分层保留,标识不一致或多义,0,0
+PCYP_EVT_273c2830bd75230e,39090438,Physcomitrium patens,CYP73A49,XP_024373833.1,隔离待核,候选待核,1,1
+PCYP_EVT_279c11e7ec2594c3,16359558,Malus domestica,C4H,XP_068485062.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_27b3f25d847506ae,27876840,Panax quinquefolium,CYP72A154-LIKE,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_27bde1cc9434ea75,39519276,Camellia sinensis,CYP736A54,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_28369cf981bb8541,28290983,Coleus forskohlii,CYP76AH17,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_285c8a44dad632bc,26079384,Medicago truncatula,CYP72A68-430,ABC59077.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_2865f9e7ae7de2ac,36050299,Ginkgo biloba,CYP7005C2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_28751c4d94893800,37542034,Salvia miltiorrhiza,CYP76AK22,XP_057805479.1,隔离待核,候选待核,1,1
+PCYP_EVT_28ea12cac8587ff4,37920550,Petunia hybrida,CYP88C13,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_290933179428dac4,10799553,Arabidopsis thaliana,CYP79A2,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_296f8037883a1bd8,32399509,Arabidopsis thaliana,MAX1,NP_565617.2,分层保留,候选待核,1,1
+PCYP_EVT_297247a31cda6923,34267359,Taxus chinensis var,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_29d2bdd8b0675d54,37446233,Setaria italica,CYP701A26,,隔离待核,暂不推荐,0,0
+PCYP_EVT_29d305d4996db4aa,37211560,Veratrum maackii,CYP94N1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_2a1b52266f04d000,27337134,Hordeum vulgare,CYP71C113,CAM0877271.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_2a1c3d2c55f19935,24434554,Bupleurum falcatum,CYP716Y1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_2a2450e3364c979e,36008399,Tripterygium wilfordii,CYP71BE83,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_2a7aa37b8744521f,33049995,Secale cereale,CYP71D7,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_2a90bdfd4c85fbc7,34097255,Glycyrrhiza uralensis,CYP93E2,XP_013448592.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_2aea7ad38542275f,10468559,Arabidopsis thaliana,CYP84,XP_004232458.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_2af03850e7b2c0e2,39302908,Fritillaria thunbergii,CYP71D3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_2b04c90be293e52a,36204203,Dioscorea zingiberensis,CYP72A,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_2b5c98588fc95500,38226779,Salvia miltiorrhiza,CYP98A14,,隔离待核,暂不推荐,0,0
+PCYP_EVT_2bb5e944cc6c44a4,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_2bbb26e363974db0,40269101,Peucedanum praeruptorum,CYP71AJ49,,外部支持,物种未精确命中,0,0
+PCYP_EVT_2bbdca7798bfd31a,35154172,Prunus pedunculata,CYP71AN24,,分层保留,物种未精确命中,0,0
+PCYP_EVT_2c3c7b6ee58a9253,35595763,Dahlia variabilis,CYP75B,XP_024976672.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_2d0c4839cadb5cdb,39666952,Pterocarya stenoptera,CYP73A5,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_2d8e8de6a677f792,31892821,Avicennia marina,CYP716C53,NP_001391983.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_2d9495d780998a16,39457379,Gentiana crassicaulis,CYP76,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_2dd1cbd04936c01d,35422828,Ilex asprella,CYP714E88,,分层保留,物种未精确命中,0,0
+PCYP_EVT_2ded35234ce71b98,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_2e517ac2b243c28f,38229566,Erysimum cheiranthoides,CYP716A418,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_2e8482be1eebd25b,36123741,Lysionotus pauciflorus,CYP82D-1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_2ec8237641b85ecf,28848590,Alopecurus aequalis,CYP71A4,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_2ee8ffe5df07fde4,27337134,Hordeum vulgare,CYP71C113,CAM0877271.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_2ef8277c5e80d9ae,26920948,Salvia pomifera,CYP76AK6,XP_057805478.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_2f221b55f8061a86,38255776,,CYP80B,,隔离待核,物种缺失,0,0
+PCYP_EVT_302007efd3deb189,34525227,Sorghum bicolor,CYP711A18,BBG28359.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_308504729ceefea8,25416924,Withania somnifera,CYP76A,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_308888ca2f26e8e3,22039120,Panax ginseng,CYP716A47,H2DH16,外部支持,物种未精确命中,0,0
+PCYP_EVT_30b64ef1eb49eeb9,39749417,Sorghum bicolor,CYP79A92,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_30d2bc058f393c4d,39903108,Ginkgo biloba,CYP720B31,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_30e17d0a66987db7,38464479,Vaccinium corymbosum,CYP716A-LIKE2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_31277ff4e13720f2,38156283,Dahlia variabilis,CYP75B,XP_024976672.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3147abf03744512e,38069011,Brassica juncea,CYP81F4,CAN6817718.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_31500210e6c955d9,37307421,Sorghum bicolor,CYP711A18,BBG28359.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_31c6900509c18113,28878800,Taxus chinensis,CYP725A6,KAH9297121.1,隔离待核,候选待核,1,1
+PCYP_EVT_3205ecb5ab63d1cb,30148032,Brassica juncea,CYP83B1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_32164712d3648899,27145837,Hypericum calycinum,CYP81AA2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_321c56f2d1cbb03a,28505373,Brachypodium distachyon,CYP73A94,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_321d984ca2552183,10681464,Arabidopsis thaliana,CYP79B2,NP_001303157.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_324405f01287a769,39648448,Actinidia eriantha,CYP716A9,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_32cb5a0988cf25e3,30947685,Brassica alboglabra,CYP83A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_32cc806c0f827de2,25453910,Medicago truncatula,CYP93E6,NP_001289203.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_32f39177ae3ca5ae,37220540,Oryza sativa,CYP71Z22,KAB8109908.1,分层保留,候选待核,1,1
+PCYP_EVT_32f95c43effc4d99,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_333116b1be1ff26a,38229566,Digitalis purpurea,CYP87A126,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3341efb1038fe444,38464479,Vaccinium corymbosum,CYP716A-LIKE1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_3348a90c2315aefd,39052981,Nicotiana attenuata,CYP716E107,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_337e4d68a6c10374,35235057,Anthoceros agrestis,CYP98A147,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_337e9e1227761930,18230623,Coptis japonica,CYP80G2,XP_086452935.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_3417995477e9c492,36818367,Citrus clementina,CYP75B81,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_34179b34940ef91d,40332225,Linum usitatissimum,CYP82J,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_344512cb43f3d076,39973010,Salvia splendens,CYP76AH-LIKE,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3470baa747bf95ac,38283979,Centella asiatica,CACYP716A83,AOG74832.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_34a6f5c0667814ea,39868644,Prunella vulgaris,CYP716-6,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3546b628a3a52847,39090438,,CYP73A,,隔离待核,物种缺失,0,0
+PCYP_EVT_3559cb16cc617c68,38186593,Vaccinium corymbosum,CYP72A219,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3560862746e761bb,40343127,Lonicera japonica,C3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_35a84e8f09463aa4,10557230,Glycyrrhiza echinata,CYP93C2,XP_013448592.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_35baed1973c2e9e1,22303269,Arabidopsis thaliana,CYP82C,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_35cb987f5a9e0c3c,30453976,Coleus forskohlii,CYP76AH15,,分层保留,物种未精确命中,0,0
+PCYP_EVT_360b5ad38b9b4a67,35841150,Thymus quinquecostatus,CYP71D,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_361dd1344d7e3742,16538694,Claviceps purpurea,CloA,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_36205def542ee588,41841639,Betula platyphylla,CYP82G1,CAH8350384.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_363d4f818ffe5346,40338965,Medicago sativa,CYP79B3,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_366ebe38b8cb90cf,30404216,Nelumbo nucifera,CYP80A,XP_086418456.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_368af5dc3acc2d0e,39052981,Nicotiana attenuata,CYP716E107,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_37349b0d94aaefe2,36466294,Bougainvillea glabra,CYP76AD1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3762f1c48aae1ed2,30626333,Euscaphis konishii,F3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_37b38a3f49b1b63c,39125903,Astragalus mongholicus,CYP71D16,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3818954626a7e5eb,38872084,Nicotiana tabacum,CYP71D16,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_3833a8f49ba9be41,25453910,Medicago truncatula,CYP93E9,XP_068489032.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_38480a3967c083de,39949809,Phellodendron amurense,CYP80,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_38577779b06b5e35,26847395,Papaver somniferum,CYP80Y2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_386c4c2452896458,22039120,Panax ginseng,CYP716A47,H2DH16,外部支持,物种未精确命中,0,0
+PCYP_EVT_388bbd5711f4fc1f,33928347,Coleus forskohlii,CYP76AH8,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_393823958e92af59,39072959,Terminalia arjuna,CYP716A233,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3959ce13bb6565ab,39457379,,CYP716A1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_398ee1363303f2d8,39973010,Salvia splendens,CYP76AH87A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_399ec9622915ea51,16785429,Sesamum indicum,CYP81Q2,NP_001306620.1,分层保留,标识不一致或多义,0,0
+PCYP_EVT_39ca17314fcd9b6a,40781704,Carthamus tinctorius,CtCYP89A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3a1912bcdaea7f2d,37542826,Camptotheca acuminata,CYP716C80,NP_001391983.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_3aacb415c1b8cc5b,35671589,Glycine max,C4H,NP_001237317.1,隔离待核,候选待核,1,1
+PCYP_EVT_3ab3ab714f9cfacf,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_3abd88832e691b8c,36672960,Fritillaria cirrhosa,CYP94N1V2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3ac80bba7d9455e3,36122905,Podophyllum hexandrum,CYP71CU1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3aea7f85992dcb89,36805479,Nelumbo nucifera,CYP719A22,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_3af226995ec041a3,36737755,Corydalis yanhusuo,CYP719A42S125M,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3af298ef102a8e09,41016692,Centipeda minima,CYP716A3,,分层保留,物种未精确命中,0,0
+PCYP_EVT_3b4a18aa0aa48bf5,37446233,Setaria italica,CYP71,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_3b596d7d4f454bd8,37990109,Oryza sativa,CYP73A100,MCD7470346.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_3b68ed220713c3a3,10468559,Arabidopsis thaliana,CYP84,XP_004232458.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_3b84cd14874fe3bd,30274345,Nicotiana tabacum,CYP71D16,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_3b97bd53b4f06944,41596816,Astragalus membranaceus,CYP81E9,,分层保留,物种未精确命中,0,0
+PCYP_EVT_3bcef56f81b0d629,21821776,Medicago truncatula,CYP716A12,Q2MJ20,外部支持,物种未精确命中,0,0
+PCYP_EVT_3bf552b9968d784c,25966996,Beta vulgaris,CYP76AD1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3ca8c388bcac8cc4,27703160,Rosmarinus officinalis,CYP76AH4,XP_057799342.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_3cb9085a756866a9,39302908,Fritillaria thunbergii,CYP71D3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3cdc68cce76ed72a,36818367,Citrus clementina,CYP71AS15,,隔离待核,暂不推荐,0,0
+PCYP_EVT_3cfcf22a992155c2,21821776,Medicago truncatula,CYP716A12,XP_085562389.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3d0a2b8a24a5b194,36818367,Citrus clementina,CYP75B81,,隔离待核,暂不推荐,0,0
+PCYP_EVT_3d38228d7de102a7,35647480,Brassica napus,CYP71B23,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3d520873caf632fc,29196123,Medicago truncatula,CYP72A63,XP_085593388.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_3d94afd57326bbdc,16478469,Glycine max,CYP93E1,NP_001236154.2,分层保留,候选待核,1,1
+PCYP_EVT_3da7caa8d7304426,9892710,Petunia hybrida,F3'H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3df4bfa0074e92b0,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_3e04f9e122852360,40094587,Echinochloa oryzicola,CYP81A6,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3e3f5a80d2bd9704,40437134,Glycine max,CYP82A4A,XP_003547786.3,分层保留,标识不一致或多义,0,0
+PCYP_EVT_3e7962e65530fd79,41225897,Sesuvium portulacastrum,C3H,XP_025605428.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3e9aabcf154e0523,39949809,Phellodendron amurense,CYP82,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3ead543673b84b60,35595763,Dahlia variabilis,CYP75B,XP_024976672.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_3eda0dbdb5f7f900,10681464,Arabidopsis thaliana,CYP79B3,NP_001303157.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_3f42fd5e964bbae8,37836103,Centella asiatica,CYP716C11,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3f7dc2b1aabbceb9,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_3fa5db89efd0f921,37723202,Digitalis purpurea,CYP87A106,,分层保留,物种未精确命中,0,0
+PCYP_EVT_3fb55fd03a213bfb,41683863,Nitraria roborowskii,CYP71D9,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3fbc47a1e5f90930,40297288,Psammosilene tunicoides,CYP72A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_3fe83eafa503b377,22247270,Oryza sativa,CYP701A,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_400a7afab2f5a7de,39953393,Camellia sinensis,CYP73,XP_082762164.1,隔离待核,候选待核,1,1
+PCYP_EVT_404e84214a343d4c,34434666,Morus alba,F5H,XP_008372753.2,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4058ef08871f27ef,23378447,Medicago truncatula,CYP716A12,,分层保留,物种未精确命中,0,0
+PCYP_EVT_4063f569bb0bc5a9,36737755,Corydalis yanhusuo,CYP719A39P425A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4088eabd30cdb499,30626333,Brassica juncea,F3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_40abd75c47c35657,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_40b7cadafd725447,41897800,Eriobotrya japonica,CYP716C1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_40e978a176661121,26359402,Podophyllum hexandrum,CYP71BE54,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_41050c19571ee7fe,41821502,Gynostemma pentaphyllum,CYP88AB3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4113ca0e15176fa5,25416924,Withania somnifera,CYP76A,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_4136958a09776f66,41536068,Aesculus wilsonii,CYP716A277,,分层保留,物种未精确命中,0,0
+PCYP_EVT_41445ead3d9074e1,42255970,Panax notoginseng,CYP71653V2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_416404c3efc98fd2,38069011,Brassica juncea,CYP81F1,XP_013722970.2,隔离待核,物种未精确命中,0,0
+PCYP_EVT_416dd7ebbf17a5b9,39277789,Scutellaria baicalensis,CYP82D511,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_41f2bf7d557799fe,39949809,Phellodendron amurense,CYP706,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_42185014c5982b9c,39090438,Arabidopsis thaliana,CYP73A,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_4261361c909095d6,33928347,Coleus forskohlii,CYP76AH15,,隔离待核,暂不推荐,0,0
+PCYP_EVT_4277c43a43542fd0,28827772,Catharanthus roseus,CYP71D1V1,AEX07770.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_428ff371049bc063,26079384,Medicago truncatula,CYP72A68-430,ABC59077.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_42cd542f6795aa1d,40612608,Hedyotis diffusa,CYP71D55,XP_015072942.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_42dbca33108443e0,28290983,Coleus forskohlii,CYP76AH8,,分层保留,物种未精确命中,0,0
+PCYP_EVT_430231e0e57dfe0a,40297288,Psammosilene tunicoides,CYP72,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_434d33cb640460ea,41768063,Bupleurum chinense,CYP716Y1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4352e49366646505,21045121,Manihot esculenta,CYP71E7,Q6XQ14,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_4353f9933b6baa74,38255776,,CYP80B,,隔离待核,物种缺失,0,0
+PCYP_EVT_4367379b452adc9c,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_43a57c2cbc6d7fbf,12729625,Taxus cuspidata,CYP725A3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_43d09ec5c89df69f,16785429,Sesamum indicum,CYP81Q1,,隔离待核,候选待核,2,2
+PCYP_EVT_4426921722c07ce1,23378447,Medicago truncatula,CYP716A12,,分层保留,物种未精确命中,0,0
+PCYP_EVT_44416e9797685e0c,41775165,Taiwania cryptomerioides,CYP720B22,,分层保留,物种未精确命中,0,0
+PCYP_EVT_4471649c10e2de2f,37186600,Arabidopsis thaliana,C4H,NP_180607.1,隔离待核,候选待核,1,1
+PCYP_EVT_44a16fe00496d07f,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_44da154cee68bad0,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_454f12f562c87b57,27337134,Hordeum vulgare,CYP71C103,CAM0908025.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_458efebc56801082,40640164,Withania somnifera,CYP88C7,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_460814714dfb7051,30404216,Nelumbo nucifera,CYP80G,XP_086418456.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_4624383393cd982c,39277789,Scutellaria baicalensis,CYP82D511,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_462f387fc6b87d7e,38229566,Digitalis purpurea,CYP87A126,,分层保留,物种未精确命中,0,0
+PCYP_EVT_4645db383eb100ec,40094587,Echinochloa oryzicola,CYP81A12,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_46474d6dc6f04a19,11172076,Panax notoginseng,CYP88A (KAO),,隔离待核,暂不推荐,0,0
+PCYP_EVT_464ebf70453b5a48,41898819,Salvia miltiorrhiza,CYP71A22,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_46f04620b9c7ea21,40332225,Linum usitatissimum,CYP82L,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4743230255cf776b,38477432,Menispermum dauricum,CYP80G10,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_474ee4336617ebbe,23161544,Podophyllum hexandrum,CYP719A23,,分层保留,物种未精确命中,0,0
+PCYP_EVT_47e6fb5f3499e6fc,28165039,Centella asiatica,CYP716E41,,分层保留,物种未精确命中,0,0
+PCYP_EVT_480987f8946473c0,39302908,Fritillaria thunbergii,CYP88D6,WJX86198.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_484960f8e7367460,41300839,Glycyrrhiza glabra,CYP81E4,,分层保留,物种未精确命中,0,0
+PCYP_EVT_485acc5c815d890f,41684646,Nelumbo nucifera,CYP80G,XP_086418456.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_48662b3d79d9820e,39776411,Ficus carica,CYP71B131A,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_48a5fece8130c966,27703160,Rosmarinus officinalis,CYP76AK6,XP_057805478.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_48a7e42db52c007c,38545395,Thymus mandschuricus,F3'H,XP_044477337.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_48b431a08e8a6a10,16359558,Malus domestica,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_48d5c3b588ccc30e,41799686,Centella asiatica,CYP716A83,AOG74832.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_49466a7fff023ea7,41318406,Camphora officinarum,CYP71A9,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4962e0197e0e4f89,36818833,Mitragyna speciosa,MSCYP72056,,分层保留,物种未精确命中,0,0
+PCYP_EVT_498619b9cfda6975,30467357,Beta vulgaris,CYP76AD1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_49b4999d46f6d356,24359620,Artemisia annua,CYP82C9V3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_49f63bbfc5287a81,37307421,Sorghum bicolor,CYP711A13,XP_021304651.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_4a0011e517716c0d,24917130,Hordeum vulgare,CYP78A,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_4a5925f7e515399e,34525227,Sorghum bicolor,CYP711A31,BBG28358.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_4a893de6b0311f58,32867203,Croton tiglium,F3'H,,分层保留,物种未精确命中,0,0
+PCYP_EVT_4aa2ed37b2751e32,34525227,Sorghum bicolor,CYP711A19,XP_002453551.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_4ad054d0c664b6e1,31444376,Alisma orientale,CYP73A100,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4af3ce59aa283233,38202444,Eucommia ulmoides,CYP73A,XP_010252045.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4bc51773032b603b,37186600,Glycine max,C4H,XP_057772574.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_4bed23d799352d17,41345166,Eupatorium lindleyanum,CYP81Q32,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4c5dad8c2e78c1ab,40383618,Stephania tetrandra,CYP80B,,分层保留,物种未精确命中,0,0
+PCYP_EVT_4cdc8ebde1abd472,18094749,Arabidopsis thaliana,F3H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_4d0f274be98f30ad,39065473,Platycodon grandiflorus,CYP716A391,GEY91692.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_4d3f06bde551433b,36714060,Glycine max,CYP82D26,XP_003547786.3,分层保留,标识不一致或多义,0,0
+PCYP_EVT_4d8c6436bbbd33be,16359558,Malus domestica,C4H,PHT46927.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_4dbedf97c2fdbd38,40949727,Echinochloa crus-galli,CYP81A12,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4debb07f3f80693b,39973010,Salvia splendens,CYP76AH36A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4e18a2451532b78e,25249410,Beta vulgaris,CYP76AD1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_4e38306b3dc11092,36061436,Medicago truncatula,CYP716A48,NP_001391983.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_4e55a58d997d0ee7,37186600,Petroselinum crispum,C4H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4e9e9dd98e2d2fef,36737755,Corydalis yanhusuo,CYP719A41,,分层保留,物种未精确命中,0,0
+PCYP_EVT_4ebac3b2e4b058d4,41122664,Solanum lycopersicum,CYP88B1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_4ef9bdc24940370d,40768387,Triticum aestivum,CYP75B,XP_044423938.1,分层保留,标识不一致或多义,0,0
+PCYP_EVT_4f2273d65a55b8a1,26079384,Medicago truncatula,CYP72A68-470,ABC59077.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_4f32def7e6dfb47d,36297700,Berberis koreana,CYP719A21,XP_026425901.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_4f344e64b929388e,36818833,Mitragyna speciosa,MSCYP72056,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4f63959bfa2f2a54,38477432,Menispermum dauricum,CYP80G9,,分层保留,物种未精确命中,0,0
+PCYP_EVT_4f73066f29c7ad3f,37186600,Glycine max,C4H,XP_010252045.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_4f9f68e70075fc48,42004501,Hemsleya ellipsoidea,CYP87D19,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_4ff453829cae687f,37828920,Cymbidium goeringii,CYP75A31,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_501f5c9a18313309,29672568,Amaranthus palmeri,CYP72A219,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_50569a24c975579b,26079384,Medicago truncatula,CYP72A68-470,ABC59077.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5056cbb9f1147d37,38477432,Menispermum dauricum,CYP80G8,,分层保留,物种未精确命中,0,0
+PCYP_EVT_5061594d6ab423ec,37542034,Salvia rosmarinus,CYP76AK7,XP_057805479.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_51a37f72b5b89475,40825067,Mitragyna parvifolia,CYP71,PWA47004.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_51cf2822fb6c9652,36737755,Corydalis yanhusuo,CYP719A38,,分层保留,物种未精确命中,0,0
+PCYP_EVT_51f4f315afec3d1a,38477432,Menispermum dauricum,CYP80G10,,分层保留,物种未精确命中,0,0
+PCYP_EVT_52961394dc2e88b8,41034699,Dictamnus dasycarpus,CYP71BE38,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_52962d8844e68954,16359558,Malus domestica,C4H,XP_044486711.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_52cdcc160eba3c0c,27619402,Hevea brasiliensis,CYP71E7,,隔离待核,暂不推荐,0,0
+PCYP_EVT_52f58878249598e4,36818367,Citrus clementina,CYP75B81,,隔离待核,暂不推荐,0,0
+PCYP_EVT_531943298c7d1fa9,39302908,Fritillaria thunbergii,CYP716E26,XP_004241821.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_531eaca33f9aa48b,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_5397a5d6a63f9d3d,26904055,Barbarea vulgaris,CYP81F1V1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_53a8e7016ef64e6d,35742835,Camellia oleifera,CYP83,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_53bacb7a60ae8a14,25888223,Eleutherococcus senticosus,CYP72A154-LIKE,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_541e27cb012fefd0,26976595,Salvia pomifera,CYP76AK8,KAL1540067.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_542e49d31296ccd9,36679080,Brassica napus,CYP88A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5445b9bda2d8f749,39302908,Fritillaria thunbergii,CYP88D6,WJX86198.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5464e4b8a77eae9d,40437134,Glycine max,CYP82A4B,XP_003547786.3,分层保留,标识不一致或多义,0,0
+PCYP_EVT_546b49385bd4565a,30067748,Papaver somniferum,CYP98A8,XP_026403623.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_54745da9d74b739a,38840438,Gossypium hirsutum,CYP71BE79,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_549018336273a5f9,28165039,Centella asiatica,CYP716A83,AOG74832.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_549ccb78ddf30dbd,36672960,Fritillaria cirrhosa,CYP90G1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_549df24647f44daf,34377362,Rehmannia glutinosa,CYP76A26,KAI5664853.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_54b2e26225a2d2bf,27703160,Rosmarinus officinalis,CYP76AK6,XP_057805478.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_54e13fa720fbf4d5,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_54e454a59462b220,27214242,Malus domestica,CYP716A175,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_54f1c63062942a2d,26801524,Arabidopsis thaliana,CYP716A2,NP_198460.1,隔离待核,候选待核,1,1
+PCYP_EVT_550071d3665581e6,41555396,Tripterygium wilfordii,CYP82D263,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_557303e4aafdd259,36531374,Brassica campestris,CYP98A3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5590aec40c3d4ac4,38068889,Lagenaria siceraria,CYP81D1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_55e074c5c51d3518,39749417,Sorghum bicolor,CYP79A95,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_55f35fdf73865078,38282859,Dioscorea cirrhosa,CYP72A763,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_55f39032b054212d,25453910,Medicago truncatula,CYP93E7,XP_050913005.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_560e5d358b6a9602,36466286,Larix kaempferi,F3'H,,分层保留,物种未精确命中,0,0
+PCYP_EVT_564f8c7e8b5ebf81,34903659,Berberis stolonifera,CYP80A1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_5669a06cc87e525d,32252891,Erysimum cheiranthoides,CYP81F1,XP_013722970.2,分层保留,物种未精确命中,0,0
+PCYP_EVT_567fff51e2d5b414,40338965,Medicago sativa,CYP79F2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_569c0ac3e31eae95,35794473,Strychnos nux-vomica,CYP71A144,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_56bf5cfeb8ba0d41,37780500,Thymus vulgaris,CYP71D178,,分层保留,物种未精确命中,0,0
+PCYP_EVT_56d34ec63959a52a,35595763,Dahlia variabilis,CYP75B,XP_024976672.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_56f88097db60bbec,41803292,Solanum lycopersicum,CYP81D11,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_56fd2fb5815ff10c,18492807,Coptis japonica,CYP80G2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_572a5ffae1ed07db,32024414,Sorghum bicolor,CYP78A1,,隔离待核,候选待核,1,1
+PCYP_EVT_5759b1fc1f82c5e4,31371503,Melia azedarach,CYP71CD2,KAJ4704080.1,隔离待核,候选待核,1,1
+PCYP_EVT_579e49e7dc466c52,42197602,Schizonepeta tenuifolia,CYP71D,NP_001312885.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_57a0c924f267c858,18779566,Glycyrrhiza uralensis,CYP88D6,WJX91913.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_57a6e86d863cf975,41898819,Salvia miltiorrhiza,CYP73A5,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_57a78d8523d0103d,35011551,Solanum lycopersicum,F3'H,XP_004248085.1,分层保留,候选待核,1,1
+PCYP_EVT_57a844f77f5da90a,39648448,Actinidia eriantha,CYP716A2,NP_198460.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_57e66bf94a24c135,20416102,Panax quinquefolius,CYP716,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_580132471d3c25ec,39202866,Dendrobium nobile,CYP76AD2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_5818acc4c04422cb,36818367,Citrus clementina,CYP75B81,,隔离待核,暂不推荐,0,0
+PCYP_EVT_582b38e7f7909458,,Sorghum bicolor,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_5862ee193d20d668,39049014,Salvia miltiorrhiza,CYP71D373,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_58981fc71c877bd4,42211345,Xylaria grammica,PatH,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_58f3e789fb1cec2e,37446233,Setaria italica,CYP71,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_591afe340077eb4d,39049014,Salvia miltiorrhiza,CYP98A14,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_593715b4a69a3d93,21045121,Linum usitatissimum,CYP71E7,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_597d8b366d824737,38464479,Vaccinium corymbosum,CYP716A-LIKE3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_597eeb1e98b498df,38156283,Dahlia variabilis,CYP75B,XP_024976672.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_59c20786403cb5a4,38979516,Erigeron breviscapus,CYP706X1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_59dcb494c2e6e5ec,32132540,Papaver somniferum,CYP719A25,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_5a0c5ad6ed0f74c8,27337134,Hordeum vulgare,CYP71C113,CAM0877271.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_5a4f2b1a41bb1410,41122484,Parastagonospora nodorum,NdsC,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5a55c183a09db9fe,34731224,Hosta ventricosa,CYP73A13,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5a913cf3e2be8e49,38322336,Peucedanum praeruptorum,CYP736A360,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5ab6fa1645b3efee,37220540,Oryza sativa,CYP71Z21,KAB8109908.1,分层保留,候选待核,1,1
+PCYP_EVT_5ad3f348a7d07951,37542034,Salvia miltiorrhiza,CYP76AK18,XP_057805479.1,分层保留,候选待核,1,1
+PCYP_EVT_5b18d91a17eff7ed,26079384,Medicago truncatula,CYP72A67,,隔离待核,暂不推荐,0,0
+PCYP_EVT_5b41d7e135033b4e,39273138,Brassica oleracea,CYP71B20,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_5b5cca392bfda8d8,40094587,Echinochloa oryzicola,CYP81A22,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5b7316142a1fe58d,30626333,Euscaphis konishii,F3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5b8f0702bf285f21,29386648,Erigeron breviscapus,CYP706X,,撤销留档,暂不推荐,0,0
+PCYP_EVT_5bad70aae45c9e22,39204615,Triticum aestivum,CYP72A,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_5c2caf01a5519d7a,10681464,Arabidopsis thaliana,CYP79B3,XP_008644689.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_5c8c216259580e23,39135647,Panax japonicus,C4H,KAL4387326.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_5cbb412c674ce88b,36061436,Medicago truncatula,CYP716A15,NP_001391983.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_5cd64906dc58f392,39052981,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_5ce1064e32b71fe9,34615481,Panax notoginseng,CYP93E1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5ce128fa3c5f6630,40674688,Vanilla planifolia,C4H,,分层保留,物种未精确命中,0,0
+PCYP_EVT_5cf3d0c9290310e1,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_5cfbb7b37bcca762,37211560,Veratrum maackii,CYP76B6,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5cfce48b2025c2e0,31884882,Solanum tuberosum,CYP76A2L,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_5d4867ba654bf852,28197160,Nelumbo nucifera,CYP80G,XP_086418456.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_5d71811d4f1c5501,32124148,Scoparia dulcis,CYP73A111,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5d8472a3bc16c176,38156283,Scutellaria baicalensis,F3'H,XP_044477337.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_5e0888770b689e22,29872534,Nelumbo nucifera,CYP80G,XP_086418456.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_5e32fa3b0f50fd83,36818367,Citrus clementina,CYP71AS15,,隔离待核,暂不推荐,0,0
+PCYP_EVT_5e4208e53360c8f8,29754445,Medicago truncatula,CYP716A12,Q2MJ20,外部支持,物种未精确命中,0,0
+PCYP_EVT_5ef9644a8a26462e,41775165,Taiwania cryptomerioides,CYP720B22,,分层保留,物种未精确命中,0,0
+PCYP_EVT_5efa1ff0169c2ddf,10385992,Zea mays,CYP71C5,NP_001306690.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5f3fb68d79a171d4,40338965,Medicago sativa,CYP79F1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_5fac76142c4a1569,40343127,Lonicera japonica,C3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_5fceebe94a59a0f3,29511102,Catharanthus roseus,CYP71AY2,I1TEM0,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_600c40e3cba1c770,41454240,Malus domestica,CYP83B1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_602776d324fd7793,24464483,Oryza sativa,CYP711A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6032f65abdcfcf1e,37446233,Setaria italica,"CYP76C1, CYP76C2, CYP76C4",,隔离待核,暂不推荐,0,0
+PCYP_EVT_603638927921abb0,38560464,Cucumis sativus,CYP82D102,XP_004147821.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_6049b5419986e50e,27145837,Hypericum calycinum,CYP81AA2,,分层保留,物种未精确命中,0,0
+PCYP_EVT_60571e8c613914fc,34925390,Gossypium hirsutum,CYP81D1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6079e7c244226bb5,37626999,Hibiscus mutabilis,CYP82C4,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_608cc0ca8f40c68c,39125903,Astragalus mongholicus,CYP71A28,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_60cdeadd4ae3c122,39868644,Prunella vulgaris,CYP716-7,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_60ee037d25cf73a6,18230623,Coptis japonica,CYP80G2,XP_086452935.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_60ee2f761299ffd2,16359558,Malus domestica,C4H,NP_001311984.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6117d239ee4af0c9,26786968,Cynara cardunculus var. scolymus,CYP71AV1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_61579699879ae1ea,40338965,Medicago sativa,CYP83,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_61597df752b8a9e5,36432102,Carthamus tinctorius,CYP81E8,,分层保留,物种未精确命中,0,0
+PCYP_EVT_6188777433950602,25061509,Ricinus communis,CYP81D1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_619259ff277d2a58,38255776,,CYP80B,,隔离待核,物种缺失,0,0
+PCYP_EVT_61d146f4bbf4d0ba,40437134,Glycine max,CYP82A2B,XP_003547786.3,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_621c71785ac3a860,39273933,Siraitia siamensis,CYP87D18,NP_001289636.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_628fcdc11cdc19a0,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6292a789a5a8def1,38477432,Menispermum dauricum,CYP80G8P,,分层保留,物种未精确命中,0,0
+PCYP_EVT_62ef860cb702e856,41479538,Peucedanum praeruptorum,CYP71AJ49,,隔离待核,暂不推荐,0,0
+PCYP_EVT_63505ef4fe1580f1,37828920,Cymbidium goeringii,CYP75B（F3'H）,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_638341703c09d57f,32090266,Salvia dorisiana,CYP71A76,,分层保留,物种未精确命中,0,0
+PCYP_EVT_63a4339a7a1efe49,37186600,Glycine max,C4H,XP_006350887.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_63a4b32581282484,39017645,Gentiana straminea,CYP72A219,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_63fdcf9098e4e584,37687282,Oryza sativa,CYP71P6,KAB8109908.1,分层保留,候选待核,1,1
+PCYP_EVT_64bcefe1fa79fa4a,39868644,Prunella vulgaris,CYP716-4,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_64de126cbd097b4a,23812755,Salvia miltiorrhiza,CYP76AH1,XP_057799342.1,分层保留,候选待核,1,1
+PCYP_EVT_64e2da665655f1dc,11135113,Catharanthus roseus,CYP72A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_64fcfc3eecaa505e,25453910,Medicago truncatula,CYP93E5,NP_001289203.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_653c3958fdbc6cd0,33928347,Coleus forskohlii,CYP76AH17,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_65b78a00f15d151f,34615481,Panax notoginseng,CYP716A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_65bf8b28c03df83a,41034699,Dictamnus dasycarpus,CYP71CD1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_65f891e3fc83abd1,41300839,Glycyrrhiza glabra,CYP81E2,NP_001269247.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_6603dc5d0af593f7,41888673,Camellia luteoflora,CYP71D10,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_660efb32bfda9ff5,26361733,Sorghum bicolor,CYP71E1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_66149363f66d1788,18094749,Arabidopsis thaliana,F3H,XP_044477337.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_66417a01b3f57dcf,36737755,Corydalis yanhusuo,CYP719A41,,分层保留,物种未精确命中,0,0
+PCYP_EVT_66636d4ab4a980f5,35931959,Paris polyphylla,CYP72A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6696e33891c63ad6,32867203,,F3'H,XP_044477337.1,隔离待核,物种缺失,0,0
+PCYP_EVT_66b35b75a34bc896,26079384,Medicago truncatula,CYP72A68-430,ABC59077.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_66da3a0abdb4f611,21138770,Medicago truncatula,CYP93C20,,分层保留,物种未精确命中,0,0
+PCYP_EVT_66e86d83fb83c097,23575545,Nicotiana tabacum,CYP72A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6723a07e592a2be9,29743016,Euryale ferox,CYP84A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_674da8c2bb3f4446,39887739,Oryza sativa,CYP76L11,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_677727a2d16a5e9d,37780500,Thymus vulgaris,CYP71D178,,分层保留,物种未精确命中,0,0
+PCYP_EVT_679daf09ab4a1eeb,28165039,Centella asiatica,CYP716C11,A0A1I9Q5Y7,外部支持,物种未精确命中,0,0
+PCYP_EVT_67a77544c15595cd,37446233,Setaria italica,"CYP71, CYP72, CYP73, CYP81, CYP749",,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_67d66ab30470929f,36818367,Citrus clementina,CYP75B81,,隔离待核,暂不推荐,0,0
+PCYP_EVT_6809e7d666e87eb8,39881734,Gossypium hirsutum,CYP73A,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6858819a3ea7fea4,37914713,Triticum aestivum,CYP71F53,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_685f7743451a802b,37186600,Glycine max,C4H,XP_044486711.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6901b82961e39200,41684646,Nelumbo nucifera,CYP80G,XP_086418456.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_694fb4b6ccc0b432,39090438,Physcomitrium patens,CYP73,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_696333d3d6f2195e,36008399,Tripterygium wilfordii,CYP71BE85,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6987eea92d43cd89,32142141,Oryza sativa,CYP704B2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_69902956fede9f46,10636899,Manihot esculenta,CYP79D1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_69af44bfdd11add2,11805067,Arabidopsis thaliana,CYP83B1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_69b837b9cc22d2bf,32867203,,F3'H,XP_044477337.1,隔离待核,物种缺失,0,0
+PCYP_EVT_69c09e538ba854b7,10681464,Arabidopsis thaliana,CYP79B2,D6PUU5,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_69ccc9e3b012c736,39049014,Salvia miltiorrhiza,CYP71D373,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_69d059101c203601,41841639,Betula platyphylla,CYP72A3,,分层保留,物种未精确命中,0,0
+PCYP_EVT_6a0a2957df696a25,41596816,Astragalus membranaceus,CYP75A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_6a19066b00ffd3e8,42117402,Trifolium repens,CYP88D35B,,分层保留,物种未精确命中,0,0
+PCYP_EVT_6a6313ac5268dc06,36050299,Ginkgo biloba,CYP720B31,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6a8e43910d066355,39302908,Fritillaria thunbergii,CYP72A188,,分层保留,物种未精确命中,0,0
+PCYP_EVT_6ad3d78002012b6d,39124289,Withania somnifera,CYP71B35,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6b12331050919665,26079384,Medicago truncatula,CYP72A68-470,ABC59077.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_6b17dbc4d7ace1f8,34615481,Panax notoginseng,CYP716A12,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6b2c8cd074b70c77,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6b81cdef09280498,16785429,Sesamum indicum,CYP81Q1,,隔离待核,候选待核,2,2
+PCYP_EVT_6bc44b9c0cf3b8df,39409070,Andrographis paniculata,CYP71D,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6bd922006bb5adf6,38363812,Salvia rosmarinus,CYP93B,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6c0a3e076f0134fe,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6c48647761be3588,42131873,Origanum vulgare subsp. hirtum,CYP76A300,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6c54f070e50af8b8,38001405,Platycodon grandiflorus,C4H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6c5845abd3265659,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6d4726e1f9bf70bd,34615481,Panax notoginseng,CYP701A (KO),,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6dc790e9eb195889,35794473,Strychnos nux-vomica,CYP71AY6,,分层保留,物种未精确命中,0,0
+PCYP_EVT_6dcf19ca2b4f307e,39606676,,CYP716A1,,隔离待核,物种缺失,0,0
+PCYP_EVT_6e0b0e03afae74b4,37995005,Capsicum annuum,CYP71D7,,隔离待核,暂不推荐,0,0
+PCYP_EVT_6e1f402a4a990953,23741445,Tanacetum cinerariifolium,CYP71AV2,PWA47004.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6e82c6392e985afc,35794473,Strychnos nux-vomica,CYP82D367,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6eb1c47db4713893,25547914,Manihot esculenta,CYP71E,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6ef05c8a8e2aa935,36531374,Brassica campestris,CYP71A23,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6f48576ad9256a55,41536068,Aesculus wilsonii,CYP716A277,,分层保留,物种未精确命中,0,0
+PCYP_EVT_6f71c48e69d22458,32024414,Sorghum bicolor,CYP71A2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_6f77f827db1f0b7b,25966996,Hatlestad et,CYP76AD1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6f923607deffc47d,25453910,Medicago truncatula,CYP93E1,NP_001236154.2,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6fae9c25b3e4dab8,35528946,Azadirachta indica,AZICYP256,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_6fc7971fcccaf679,40332225,Linum usitatissimum,CYP71BE,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_708fa5635170939a,39090438,Physcomitrium patens,CYP73A,XP_010252045.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_70b2b1e698f68cd5,32867203,,F3'H,,隔离待核,物种缺失,0,0
+PCYP_EVT_70c5591f11092fe5,37186600,Same as,C4H,XP_016493546.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_70cbb602e6a18f85,39302908,Fritillaria thunbergii,CYP716E26,XP_004241821.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_70f3dabb2907843b,38504900,Medicago sativa,C3H,XP_025605428.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_710125fb09884bc2,27821754,Siraitia grosvenorii,CYP88L4,,分层保留,物种未精确命中,0,0
+PCYP_EVT_711a21741a6fae2b,37446233,Setaria italica,CYP78A9,,隔离待核,暂不推荐,0,0
+PCYP_EVT_714566d6b193710b,36818367,Citrus clementina,CYP75B81,,隔离待核,暂不推荐,0,0
+PCYP_EVT_71544dca855eab4b,16359558,Malus domestica,C4H,XP_044486711.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_716b98c8541d75d7,36361983,Zea mays,CYP79A2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_71dff6722f35f337,39868644,Prunella vulgaris,CYP716-6,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_71ff6f580f18fb12,36204203,Dioscorea zingiberensis,CYP94,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_72367aeb07606b4d,20416102,Panax quinquefolius,CYP716,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7267765cf2181799,38560464,Cucumis sativus,CYP82A3,,隔离待核,候选待核,1,1
+PCYP_EVT_727c56451a0c73fe,16359558,Malus domestica,C4H,NP_180607.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_72c036732453bf9c,33747015,Alopecurus myosuroides,CYP81A4,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7307ef584082bb8a,41643674,Medicago truncatula,CYP75B1,CAH8312578.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_730c6d1493d0849b,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_737ba90a79263e1d,38156283,Scutellaria baicalensis,F3'H,XP_044477337.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_73b8ea64c6d41881,39903108,Ginkgo biloba,CYP720B31,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_73d3edc49f8780a7,38540329,Kadsura coccinea,CYP81Q1,BAE48234,隔离待核,物种未精确命中,0,0
+PCYP_EVT_73eea4d642f362c4,36818367,Citrus clementina,CYP75B81,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_73f4dd118a56f2cc,36737755,Corydalis yanhusuo,CYP719A39,,分层保留,物种未精确命中,0,0
+PCYP_EVT_7409bac5592b208c,41821502,Gynostemma pentaphyllum,CYP88AB3,,分层保留,物种未精确命中,0,0
+PCYP_EVT_741b368eca7ee64c,39887739,Oryza sativa,CYP76M14,KAB8087568.1,分层保留,候选待核,1,1
+PCYP_EVT_741eaae03875b631,29511102,Catharanthus roseus,CYP71AY2,I1TEM0,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_7424eb47197fe1e5,42004501,Hemsleya ellipsoidea,CYP81Q59,,分层保留,物种未精确命中,0,0
+PCYP_EVT_74439a93ea674404,31245705,Manihot esculenta,CYP71E11,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_74a7d7863975ab4e,40815645,Schisandra chinensis,CYP719G1B,,分层保留,物种未精确命中,0,0
+PCYP_EVT_74b4b34be5cdc9eb,26904055,Barbarea vulgaris,CYP83B1V1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_74d9e61effe8820b,42117402,Trifolium repens,CYP72A1633,,分层保留,物种未精确命中,0,0
+PCYP_EVT_74f859714c5394e7,37836103,Centella asiatica,CYP716E19,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7506f25903740954,26111527,Pastinaca sativa,CYP71AJ5,,隔离待核,暂不推荐,0,0
+PCYP_EVT_754eddb8448deff8,39949809,Phellodendron amurense,CYP76,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_755a8aad2a2825f1,22303202,Arabidopsis thaliana,CYP75B1,CAH8312578.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_756119c792414e29,35433265,Centella asiatica,CYP716E41,,分层保留,物种未精确命中,0,0
+PCYP_EVT_7563ee94494f54d7,42071967,,CYP716A179,,隔离待核,物种缺失,0,0
+PCYP_EVT_75d6200c5935e867,36818367,Citrus clementina,CYP75B81,,分层保留,物种未精确命中,0,0
+PCYP_EVT_76608bbfae337f83,33928347,Coleus forskohlii,CYP76AH9,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7694aef3ac026205,39302908,Fritillaria thunbergii,CYP716A53V2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_772ab79774d049b3,16359558,Malus domestica,C4H,XP_044486711.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_775a8766b7f74fa1,32252891,Erysimum cheiranthoides,CYP79B3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_77933d7b00b004ef,36050299,Ginkgo biloba,CYP720B33,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_77a17004f18cd7a0,39072959,Terminalia arjuna,CYP716C89,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_77e2516df16a0710,30626333,Euscaphis konishii,F3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7878b421ff3b875a,29942076,Rauwolfia serpentina,CYP71AY5,,分层保留,物种未精确命中,0,0
+PCYP_EVT_78ababcad2816046,31016142,Sesamum indicum,CYP81Q1,,分层保留,候选待核,2,2
+PCYP_EVT_791f7b57157fa236,40949727,Echinochloa crus-galli,CYP81A21,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_793b102753195617,39277789,Scutellaria baicalensis,CYP82D511,KAK6150743.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_793cd0cc755706d0,37446233,Setaria italica,CYP78A9,,隔离待核,暂不推荐,0,0
+PCYP_EVT_793de50697f1a5e6,36589107,Malus toringo,CYP98A195,,分层保留,物种未精确命中,0,0
+PCYP_EVT_793e823d29f28a32,41768063,Bupleurum chinense,CYP716A83,XP_016503232.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7971ee87f125fe57,23161544,Podophyllum hexandrum,CYP719A24,,分层保留,物种未精确命中,0,0
+PCYP_EVT_7980c5e466ea4d83,37186600,Glycine max,C4H,NP_001237317.1,隔离待核,候选待核,1,1
+PCYP_EVT_7982eb7573fce373,29971079,Pastinaca sativa,CYP71AZ1,ABO32529.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_79af8ad0f9e824b1,34798822,Bupleurum chinense,CYP716A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_79f2321376be5501,42004501,Hemsleya ellipsoidea,CYP87D20,,分层保留,物种未精确命中,0,0
+PCYP_EVT_7a40eb15ae826671,38202444,Eucommia ulmoides,CYP73A,XP_010252045.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7a5b6c5e312e6ad1,39868644,Prunella vulgaris,CYP716-7,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7a798977a6d7940b,38202444,Eucommia ulmoides,CYP81E,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7b05c21efd993ddb,37235038,Glycine max,CYP81E,XP_003532672.1,分层保留,候选待核,1,1
+PCYP_EVT_7b2b932c264f5069,37723202,,CYP87A2,,隔离待核,物种缺失,0,0
+PCYP_EVT_7be4a2db294f710a,38203567,Dendrobium catenatum,CYP94C1,CAH8352807.1,分层保留,标识不一致或多义,0,0
+PCYP_EVT_7c0d8b174e29d63f,36531374,Brassica campestris,CYP84A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7c6f7e9e7c9590c7,37446233,Setaria italica,CYP71A10,,隔离待核,暂不推荐,0,0
+PCYP_EVT_7c9a6cde9f7336fe,39949809,Phellodendron amurense,CYP719,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7d716f0d11303f32,30467357,Beta vulgaris,CYP76AD1,A0A0U1YJA0,外部支持,物种未精确命中,0,0
+PCYP_EVT_7daae29a20a267ee,39973010,Salvia splendens,CYP76AH36B,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7dc3eb7c78e63147,37446233,Setaria italica,"CYP71, CYP72, CYP73, CYP81, CYP749",,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_7dc531b91b80e7b2,24710322,Catharanthus roseus,CYP72A224,KAI5662246.1,隔离待核,候选待核,1,1
+PCYP_EVT_7ded04c989fea0a4,33514804,Prunus mume,CYP72A8,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_7e036bf71aef2264,22303202,Arabidopsis thaliana,CYP75B1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_7e09238ced3af9ff,21094631,Coptis trifolia,CYP719A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_7e594be1418e9b31,28878800,,CYP725A3,KAH9297121.1,隔离待核,物种缺失,0,0
+PCYP_EVT_7e5b2531aeefbadd,28398557,Salvia miltiorrhiza,F3H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_7e7b4d2247019dcb,34868157,Panax notoginseng,C4H,KAL4387326.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7ea34cfb40894a2d,9790908,Glycyrrhiza echinata,CYP81E1,NP_001296643.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7eb78a0dd67ed0d0,37446233,Setaria italica,CYP71,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_7ebead5aeb7c23f2,25966996,,CYP76AD1,,隔离待核,物种缺失,0,0
+PCYP_EVT_7eef8fda6b348f02,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_7efab2475f4eeb36,39183318,Scutellaria baicalensis,F3H,XP_044477337.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7efe857e4126676e,41413040,Pseudotaxus chienii,CYP725A55,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_7f1614ba09dcd3b2,39202866,Dendrobium nobile,CYP76AD6,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_7fabf874b3f8b79d,31245705,Manihot esculenta,CYP71E11,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_7fe65bb6e24debc3,37794352,Rehmannia glutinosa,CYP76A26,KAI5664853.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_800136b508cb6461,29229969,Vanilla planifolia,C3H,KAG0482917.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8025d05ee1d25c7b,31615126,Chrysanthemum morifolium,F3'H,,分层保留,物种未精确命中,0,0
+PCYP_EVT_807c51af6764aed1,22303202,Arabidopsis thaliana,CYP75B1,CAH8312578.1,已并入,暂不推荐,0,0
+PCYP_EVT_80871addff06f3db,29229969,Narcissus pseudonarcissus,C3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_809d8a1a99d27fdf,36531374,Brassica campestris,CYP82G1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_80d2a29d4cb8313d,37762116,Pinus massoniana,CYP720B,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_813ae12c870c35f3,39302908,Fritillaria thunbergii,CYP72A188,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_816420b8db9b4654,37186600,Glycine max,C4H,XP_016493546.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_8166f0f18a7007a1,35794473,Strychnos nux-vomica,CYP71AY7,,分层保留,物种未精确命中,0,0
+PCYP_EVT_82280ccb36585b07,37834075,Cannabis sativa,CYP71D9,,隔离待核,候选待核,10,5
+PCYP_EVT_8239527cfb3ae08a,36589107,Malus toringo,CYP98A196,,分层保留,物种未精确命中,0,0
+PCYP_EVT_827e3030ebe1d6cc,32024414,Sorghum bicolor,CYP73A1,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_8285e2f565fc4e54,36912984,Sorghum bicolor,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_82b917f7f7844210,27506796,Euphorbia lathyris,CYP71D365,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_82db2f384316833a,39124289,Withania somnifera,CYP71B35,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_838327ef3e3d937a,38438980,Thymus daenensis,CYP71D182,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_83899a602ac5c511,36212323,Oryza sativa,CYP71Z,KAB8109908.1,隔离待核,候选待核,1,1
+PCYP_EVT_83a7e6f869d7c7a4,24359620,Artemisia annua,CYP81B1,PWA88028.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_83c2cfba199468cb,27775193,Glycyrrhiza uralensis,CYP93C,XP_057419335.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_83cbced132f34b44,27066034,Paulownia tomentosa,CYP76C4,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_83d5d830931c5b1d,36123741,Lysionotus pauciflorus,CYP82D-8,,分层保留,物种未精确命中,0,0
+PCYP_EVT_83f86658a6dcae71,37446233,Setaria italica,CYP701A26,,隔离待核,暂不推荐,0,0
+PCYP_EVT_84413c2ac68d4368,34671091,Taxus yunnanensis,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_844ee105c845ffa4,35794473,Strychnos nux-vomica,CYP71A145,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_84d8962ea5133ace,41454240,Malus domestica,CYP78A5,,隔离待核,候选待核,2,2
+PCYP_EVT_84e70c56731ce210,34281271,Brassica juncea,F3'H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_84f98f282d845f06,39949809,Phellodendron amurense,CYP80B2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_85309c2dd2c591cc,39125903,Astragalus mongholicus,CYP701A16,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_853df9d2e190eb7e,10799553,Arabidopsis thaliana,CYP79A2,CAN6838472.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_8542b18e926f66c2,41703638,Solanum lycopersicum,CYP98A3,XP_004230046.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_8544ffccfb32138a,10557230,Glycyrrhiza echinata,CYP93C2,XP_013448592.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_85a6fb456073f3b0,31371503,Citrus sinensis,CYP71CD1,XP_006467299.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_85bff6e10b19e38f,26976595,Rosmarinus officinalis,CYP76AH24,XP_057799343.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_85e9ef4885beead3,31144047,Medicago truncatula,CYP72A68,ABC59077.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_85f3f19803eeb2d3,39732992,Artemisia annua,CYP75B1,CAH8312578.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_860f0297d0bb3fc8,31884882,Solanum tuberosum,CYP76A2L,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_8642b735afe081f8,29954065,Cyanotis arachnoidea,CYP71A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8662c08a58a63071,18230623,Coptis japonica,CYP80G2,XP_086452935.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_868a02de6b71bc55,36589107,Malus toringo,CYP98A198,,分层保留,物种未精确命中,0,0
+PCYP_EVT_86bc49fe0706dd00,25453910,Medicago truncatula,CYP93E4,XP_025695218.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_86c4a52e8b0390ce,36531374,Brassica campestris,CYP72A13,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_86c4c98ebcb0bddb,39202866,Dendrobium nobile,CYP701A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_87148d329921a2e2,26895335,Cosmos sulphureus,F3'H,,分层保留,物种未精确命中,0,0
+PCYP_EVT_87164ef64ea5aff7,36737755,Corydalis yanhusuo,CYP719A42,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_87b49a373259641a,22215681,Oryza sativa,CYP76M2,KAB8087568.1,隔离待核,候选待核,1,1
+PCYP_EVT_87ff2c5085fa9589,37780500,Origanum vulgare subsp. hirtum,CYP71D178,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_880b900035bd2996,39511492,Solanum melongena,CYP98A1,XP_002440001.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_881940e233d7064c,33510744,Brassica alboglabra,CYP81F,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_88aa64ccddca64bc,38594627,Solanum melongena,CYP72A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_88abaeb56e001741,27876840,Panax quinquefolium,CYP716A53V2-LIKE,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_890bd85e1971acf4,29511102,Catharanthus roseus,CYP71AY2,I1TEM0,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_8949874944b4b778,40430993,Sequential oxidation,CYP71AV1,PWA40082.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_894e822c8a946b15,32132540,Papaver somniferum,CYP80B3,Q9SP06,分层保留,无明确标识匹配,0,0
+PCYP_EVT_89ee784cb66e2827,27337134,Hordeum vulgare,CYP71L1,CAM0877271.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_89f1bfa4ab2d1056,29784821,Gossypium hirsutum,CYP71BE79,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_8a209a144364b2b1,37828920,Cymbidium goeringii,CYP75B1,CAH8312578.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8a36af30dd37ca70,34079566,Zea mays,CYP71Z19,,分层保留,物种未精确命中,0,0
+PCYP_EVT_8b6c57c301e0a866,39072959,Terminalia arjuna,CYP716C88,,分层保留,物种未精确命中,0,0
+PCYP_EVT_8b98b5dbedc30412,37723202,Digitalis purpurea,CYP87A106,,分层保留,物种未精确命中,0,0
+PCYP_EVT_8bad71f26fb1c785,38592820,Manihot esculenta,CYP83B1,,隔离待核,候选待核,12,5
+PCYP_EVT_8bb682944730a57c,39585200,Nicotiana benthamiana,CYP71D20,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8be22d764e3e8dea,38069376,Triticum aestivum,CYP75B4,XP_044423938.1,隔离待核,候选待核,1,1
+PCYP_EVT_8bf77742dc2b8278,27458469,Coleus forskohlii,CYP93B,,分层保留,物种未精确命中,0,0
+PCYP_EVT_8c172d8d9f2ddd35,27534392,Betula platyphylla,CYP716A180,,分层保留,物种未精确命中,0,0
+PCYP_EVT_8c474f28bf6add72,35432409,Phaseolus vulgaris,CYP75A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8c4805e37cc77a4d,28290983,Coleus forskohlii,CYP76AH17,,分层保留,物种未精确命中,0,0
+PCYP_EVT_8d2996084aea1cfd,39409614,Angelica sinensis,CYP73A10,KAI5649017.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8d65ec023f959c0b,23695494,Astragalus membranaceus,CYP71D9,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8d8d5f7b5a49fc88,28861412,Physcomitrella patens,CYP71AV1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8d91d63818d20823,33928347,Coleus forskohlii,CYP76AH10,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8daec82ff0ef6425,37828920,Cymbidium goeringii,CYP75B17,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8e08561a704a81f2,36008399,Tripterygium wilfordii,CYP71BE86,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_8e09c568ad8a741d,27337134,Hordeum vulgare,CYP71L1,CAM0877271.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_8e19b054d67360f9,38477432,Menispermum dauricum,CYP80G8,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8e731f4a39214519,36437927,Glycine max,CYP71B34,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_8eda97369ee2817c,40437134,Glycine max,CYP82A2A,XP_003547786.3,分层保留,标识不一致或多义,0,0
+PCYP_EVT_8f0a65f7105d1210,38560464,Cucumis sativus,CYP82D,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_8f1b6ef06e37a9da,34525227,Sorghum bicolor,CYP711A13,XP_021304651.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_8f3b9d0b24011cd3,41237277,Zea mays,CYP71Z19,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_8fa1a50b37ca0ec7,32404131,Aralia elata,CYP72A776,,分层保留,物种未精确命中,0,0
+PCYP_EVT_8ff60b8948160c0c,34925390,Gossypium hirsutum,CYP71A1,,隔离待核,候选待核,16,5
+PCYP_EVT_901e34ce9d649049,36737755,Corydalis yanhusuo,CYP719A40,,分层保留,物种未精确命中,0,0
+PCYP_EVT_9054268fd1a7e883,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_906c09155128429b,36605968,Sinomenium acutum,CYP80B,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_90d66999ac24964b,35794473,Strychnos nux-vomica,CYP71AH44,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9105bc7ddb016441,41631144,Mosla chinensis,CYP71D179,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_91365b1ce843a6fb,37780500,Thymus vulgaris,CYP71D181,,分层保留,物种未精确命中,0,0
+PCYP_EVT_915ffb06f9222425,40364345,Himalayan yew,CYP725A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_91718a0ff01c3202,39017645,Gentiana straminea,CYP76B10,KAK6128895.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_91bd22d8c859aeb3,40826018,Houttuynia cordata,CYP80G1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_91f1ab05b0a5e2ef,37186600,Arabidopsis thaliana,C4H,NP_180607.1,隔离待核,候选待核,1,1
+PCYP_EVT_92356481b0b3588b,41133188,Brassica napus,CYP76AD1,XP_021769302.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_925123aaf133a3ea,39277789,Scutellaria baicalensis,CYP82D506,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_928f8e8d1fd991ca,39409070,Andrographis paniculata,CYP736,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_92c03a92ec2f8c41,39409070,Andrographis paniculata,CYP720B,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_932796b009cf453b,36880371,Olea europaea,CYP716C67,,隔离待核,暂不推荐,0,0
+PCYP_EVT_93666f4935b9feda,18094749,Arabidopsis thaliana,F3H,XP_044477337.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_9376b57465f4981e,33510744,Brassica alboglabra,CYP81F,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9400db4d427ff119,10636899,Manihot esculenta,CYP79D1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_9423752dc39f0c7b,36737755,Corydalis yanhusuo,CYP719A39D289L,,分层保留,物种未精确命中,0,0
+PCYP_EVT_94736e7b0f0065e3,22247270,Oryza sativa,CYP701A,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_94b3d3ea0bf1682e,28969795,Lupinus angustifolius,CYP93C,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_94ca1510c7e4695c,31144047,Medicago truncatula,CYP72A68,ABC59077.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_94fe699ff970b456,41536068,Aesculus wilsonii,CYP716A1278,,分层保留,物种未精确命中,0,0
+PCYP_EVT_951662e87d6ae6e2,37211560,Veratrum maackii,CYP76AH1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9528c7cc3bf19a9c,40094714,Brassica napus,CYP73A5,,分层保留,物种未精确命中,0,0
+PCYP_EVT_956cd20d981549fd,28270693,Physcomitrella patens,CYP98A34,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_959310ac242fa03d,39277789,Scutellaria baicalensis,CYP82D511,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_960b675d2cb8ffda,35794473,Strychnos nux-vomica,CYP71AH44,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_960d32249674b9be,26801524,Arabidopsis thaliana,CYP716A1,KFK23969.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_9624a3aeb9a0df03,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_965151bf7871d700,24092881,Panax ginseng,CYP716A52,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9667818efe5df107,23717312,Selaginella moellendorffii,F3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9681857d9d24f419,39949809,Phellodendron amurense,CYP88,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_96da68fe4a279524,37914713,Triticum aestivum,CYP71F53,,隔离待核,暂不推荐,0,0
+PCYP_EVT_96dbc708873db2e8,41775165,Taiwania cryptomerioides,CYP720B76,,分层保留,物种未精确命中,0,0
+PCYP_EVT_96edd9bbf57c9525,35216390,Vicia sativa,CYP71A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_970ed8f899ae2487,35599903,Prunus mume,F3'H,XP_044477337.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_9725e896f5bad9cc,39052981,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_9735e595c4c44a7e,36123741,Lysionotus pauciflorus,CYP82D-1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_975494ae97ce124f,26904055,Barbarea vulgaris,CYP83B1V2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9774cdd081884a46,29942076,Rauwolfia serpentina,CYP71AY4,,分层保留,物种未精确命中,0,0
+PCYP_EVT_97d4226b9b3ce8d9,33193472,Eruca sativa,CYP83,CAH8385392.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_981c6713e8303b2c,36818367,Citrus clementina,CYP75B81,,分层保留,物种未精确命中,0,0
+PCYP_EVT_9945f82bd8a5e2f0,27703160,Rosmarinus officinalis,CYP76AK6,XP_057805478.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_99de9c6e5ba93af0,39606676,Medicago sativa,CYP72A68,,隔离待核,候选待核,1,1
+PCYP_EVT_9a3815ae1c8a3a59,27703160,Rosmarinus officinalis,CYP76AH23,XP_057799342.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_9a5a2f010b6986e9,11172076,Arabidopsis thaliana,CYP88A,,隔离待核,暂不推荐,0,0
+PCYP_EVT_9a5ea11fa4d655c1,27337134,Hordeum vulgare,CYP71L1,CAM0877271.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_9a6b09dbe1ff3e2f,39135647,Panax japonicus,F3'H,,分层保留,物种未精确命中,0,0
+PCYP_EVT_9a6d2f306e09e982,34615481,Panax notoginseng,CYP82E,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9a8b41b49968bf75,41858938,Oryza sativa,CYP84A,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_9ad64a7dd58cffb2,24092881,Panax ginseng,CYP716A52V2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9b0110c9731b3364,40338965,Medicago sativa,CYP79B2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_9b01d8bf8cbd904e,22838966,Sorghum bicolor,CYP93G3,XP_002437281.1,分层保留,标识不一致或多义,0,0
+PCYP_EVT_9b1ba384167a1e3a,34671091,Taxus yunnanensis,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9b55da23944b12ff,22303202,Nicotiana tabacum,CYP75B1,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_9b6431b84d4a7a0b,28165039,Centella asiatica,CYP716A86,,分层保留,物种未精确命中,0,0
+PCYP_EVT_9b6d5fb96779fb6b,36050299,Ginkgo biloba,CYP7005C3,,隔离待核,暂不推荐,0,0
+PCYP_EVT_9b7054676c405b3e,32138648,Arachis hypogaea,CYP71A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9b94a8287fe59df0,36737755,Corydalis yanhusuo,CYP719A39D289L,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9bbe0d602e3abd20,27214242,Malus domestica,CYP716A175,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_9bd34d44a2b0d9a4,26991058,Santalum album,CYP736A167,A0A142I6X1,外部支持,物种未精确命中,0,0
+PCYP_EVT_9bd8c8329a24cac9,22875608,Panax ginseng,CYP716A53V2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9cbd492b82e4f295,39277789,Scutellaria baicalensis,CYP82D511,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_9cd433e6d0b4c55f,38322336,Peucedanum praeruptorum,CYP736A360,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9ce3952d2a405e07,29511102,Catharanthus roseus,CYP71AY2,I1TEM0,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_9ced5d51b9065643,37697363,Cinnamomum camphora,CYP72A8,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9d17682706e52a4a,27337134,Hordeum vulgare,CYP71C103,CAM0908025.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_9d1ef851e31e1369,39409070,Andrographis paniculata,CYP76AK,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_9d293bfdaff317fa,37821523,Camellia sinensis,F3'H,XP_028112285.1,隔离待核,候选待核,1,1
+PCYP_EVT_9d96ad60c4ab1689,36209069,Cistanche tubulosa,C3H,XP_025605428.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_9dbb8c47fa5a37cf,21138770,Medicago truncatula,CYP93C20,,隔离待核,暂不推荐,0,0
+PCYP_EVT_9dbbcce5f35a4e4e,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_9e9f7faf194c1459,33959967,Arabidopsis thaliana,CYP79A2,AGO81716.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_9ebc67b15031e1c2,38283979,Centella asiatica,CACYP716C11,AOG74835.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_9edddcf5812ad41e,36300527,Sorghum bicolor,CYP79A61,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_9f02e0ca9deec6e1,34079566,Zea mays,CYP81A39,XP_008669589.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_9f241a287a3a15db,39648448,Actinidia eriantha,CYP716A8,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_9f4202562c009151,39090438,,CYP73A,XP_010252045.1,隔离待核,物种缺失,0,0
+PCYP_EVT_9f6450600852181c,36050299,Ginkgo biloba,CYP867K1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a098ca56c719d3ae,10636899,Manihot esculenta,CYP79D1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a0a1047234f153c8,38540329,Kadsura coccinea,CYP82D61,AGC29951,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a0ab64b739e5e1c3,39277789,Scutellaria baicalensis,CYP82D511,KAK6150743.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a105ebbf0ad50844,38229566,Erysimum cheiranthoides,CYP87A126,,分层保留,物种未精确命中,0,0
+PCYP_EVT_a15e706fcb8be588,38255776,Nelumbo nucifera,CYP80B,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_a1c0c8c774fa7e1d,41643674,Medicago truncatula,CYP75B2,XP_019243762.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_a1c691578d3a36ab,11805067,Arabidopsis thaliana,CYP83B1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a1c7f45bab0ac77c,38684979,Herpetospermum pedunculosum,CYP82D61,,分层保留,物种未精确命中,0,0
+PCYP_EVT_a1e264690e9398b0,39524411,Prunus sibirica,CYP71,,隔离待核,暂不推荐,0,0
+PCYP_EVT_a20cbdc6ec53a81c,36902126,Vitis vinifera,CYP76,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a221e200fafd62ab,41034699,Dictamnus dasycarpus,CYP88A37,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a23a180fc4a39e4e,39860129,Stephania yunnanensis,CYP80Q5-3,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_a241a9269b5f88ad,27703160,Salvia miltiorrhiza,CYP76AH1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a2cfc6993c8697a4,32252891,Erysimum cheiranthoides,CYP83A1,XP_013744966.2,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a2dd36475d520e02,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a305c984bfb067a5,39571455,Camptotheca acuminata,CYP76A75,KAI5664853.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_a34505c1b2dfa718,33514704,Salvia miltiorrhiza,CYP71D373,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a34fb17345c7c727,40391389,Salvia miltiorrhiza,SMCYP76AK3,A0A0B4VSW3,分层保留,无明确标识匹配,0,0
+PCYP_EVT_a35ee2f5e1143d75,36805479,Nelumbo nucifera,CYP80P1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a39967336f5198a5,32399509,Arabidopsis thaliana,MAX1,NP_565617.2,隔离待核,候选待核,1,1
+PCYP_EVT_a3d807593d415a3d,41684646,Nelumbo nucifera,CYP80A,XP_086418456.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_a41232c08b9b41cd,34525227,Sorghum bicolor,CYP711A13,XP_021304651.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_a41d58b81673c0da,26920948,Salvia miltiorrhiza,CYP76AK6,XP_057805479.1,隔离待核,候选待核,1,1
+PCYP_EVT_a43169afe68fc224,41303469,Malus domestica,CYP86A4,CAN6882932.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a434fab08ba00a62,39457379,Gentiana crassicaulis,CYP84A1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_a46421070ffa1418,34791486,Picea abies,F3'H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a470a371739d06bc,39749417,Sorghum bicolor,CYP79A92,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a4a64575b973fcd6,41237277,Zea mays,CYP71Z19,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a522fed74009fc97,24434551,Oryza sativa,MAX1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a539363aafd7d85f,35742835,Camellia oleifera,CYP72,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a54269ea953cc67e,40593652,Rehmannia chingii,CYP72H7,,分层保留,物种未精确命中,0,0
+PCYP_EVT_a555f6bee01f3764,36818367,Citrus clementina,CYP75B81,,隔离待核,暂不推荐,0,0
+PCYP_EVT_a55be1dcbb21d8bf,41016692,Centipeda minima,CYP716A2,NP_198460.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a56fdfa0329adb1b,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a5875940bcbb7299,41775165,Taiwania cryptomerioides,CYP720B76,,分层保留,物种未精确命中,0,0
+PCYP_EVT_a58bee68f1ac9b84,35334005,Alopecurus aequalis,CYP71R18,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a59375ecdd8f4070,10799553,Arabidopsis thaliana,CYP79A2,XP_009125594.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a606698220c7c09c,37446233,Setaria italica,CYP78B5,,隔离待核,暂不推荐,0,0
+PCYP_EVT_a6181185523ce7d2,35422828,Ilex asprella,CYP716A212,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a6355639f490d5ed,39526279,Ginkgo biloba,F3'H,XP_089225819.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_a637a0e66f8c8396,41237277,Zea mays,CYP71Z19,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a7007f0df371d0df,35382733,Siraitia grosvenorii,CYP75B2,XP_019243762.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a723314a07fb3cb3,35235057,Anthoceros agrestis,CYP98A147,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a74557a0ac2445b6,32399509,Arabidopsis thaliana,MAX1,NP_565617.2,分层保留,候选待核,1,1
+PCYP_EVT_a7b30d110534e241,32252891,Erysimum cheiranthoides,CYP83B1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_a7b9925eec87fa1d,41852568,Dendrobium officinale,CYP71D55,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a7c51865cf8e7813,35595763,Dahlia variabilis,CYP75B,XP_024976672.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a7dd652ba263461c,41016692,Centipeda minima,CYP716A3,,分层保留,物种未精确命中,0,0
+PCYP_EVT_a7f86923ac261b0c,30463523,Medicago sativa,CYP83G2,Q1WCN7,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a853fe7a500322b5,34671091,Taxus yunnanensis,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a8826bedc85fdb99,33637576,Aureobasidium pullulans,CYP71D13,,分层保留,物种未精确命中,0,0
+PCYP_EVT_a88ff73a7ff7bfac,39749417,Sorghum bicolor,CYP79A96,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a8aea9ffa9290c8a,30463523,Medicago sativa,CYP83G1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_a941178a0524e9c1,38255776,Nelumbo nucifera,CYP80G,XP_086418456.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_a95f34917ae698be,31921225,Barbarea vulgaris,CYP51H10,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_a9a551f20665873d,16785429,Sesamum indicum,CYP81Q1,,分层保留,候选待核,2,2
+PCYP_EVT_aa0a001aa7cdefc1,41803292,Solanum lycopersicum,CYP81Q32,,隔离待核,候选待核,3,3
+PCYP_EVT_aa3b5d103c0073e2,23575629,Artemisia annua,CYP71AV1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_aabe40fe6c69158b,27716802,Eleocharis dulcis,CYP84A33,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_aad71132f8bbeb33,23575629,Artemisia annua,CYP71AV1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_aae4801b12bfc8e7,40612603,Arnica montana,CYP71BL,,隔离待核,暂不推荐,0,0
+PCYP_EVT_ab0625b041e382f9,30911851,Panicum maximum,CYP71A23,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ab306a47108e3d8b,28603537,Aethionema arabicum,CYP79B3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ab306b3f37a81848,39072959,Terminalia arjuna,CYP716C89,,分层保留,物种未精确命中,0,0
+PCYP_EVT_ab428da01a74990d,16260753,Triticum aestivum,CYP71C8,Q58A29,外部支持,无明确标识匹配,0,0
+PCYP_EVT_ab59160334f01adf,36050299,Ginkgo biloba,CYP7005C1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_ab72caeaf243ccb9,39277789,Scutellaria baicalensis,CYP82D504C,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_ab8e80e42bf9ad7d,15157877,Taxus cuspidata,CYP725A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_ab9106ed03b319f5,39749417,Sorghum bicolor,CYP79A93,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_abc096b253516957,25453910,Medicago truncatula,CYP93E4,XP_025695218.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_abc797ee10e8dc52,37220540,Oryza sativa,CYP71Z21,KAB8109908.1,隔离待核,候选待核,1,1
+PCYP_EVT_abe6fdbe86aca0d1,39409614,Angelica sinensis,C3H,XP_025605428.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ac130f6853f21d1d,38283979,Centella asiatica,CYP716C11,,分层保留,物种未精确命中,0,0
+PCYP_EVT_ac2a329a6a3ac0c1,39202866,Dendrobium nobile,CYP71K14,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_ac95072e2b8258ec,37186600,Glycine max,C4H,NP_001237317.1,隔离待核,候选待核,1,1
+PCYP_EVT_acab1b1957d43b4c,37723202,Calotropis procera,CYP87A103,,分层保留,物种未精确命中,0,0
+PCYP_EVT_ace49c4cc56990e1,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_ad3bc3a85f22fac6,38282859,Dioscorea cirrhosa,CYP98A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ad3f129104680028,39973010,Salvia splendens,CYP76AH87B,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ad4867725bf9540c,36818367,Citrus clementina,CYP75B81,,分层保留,物种未精确命中,0,0
+PCYP_EVT_ada5f7c34134c3c8,40910014,Zea mays,CYP71Z18,KAB8087578.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_adb8648fc931252b,39277789,Scutellaria baicalensis,CYP82D511A,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_ae13c1a7c6975ce2,36212323,Oryza sativa,CYP76M,KAB8087568.1,隔离待核,候选待核,1,1
+PCYP_EVT_ae15fee0412af791,39350001,Salvia divinorum,CYP76B,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ae44aa24f1d75632,38156283,Scutellaria baicalensis,CYP75A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ae4b08e72535d13c,26976595,Salvia pomifera,CYP76AK8,KAL1540067.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_ae628456ecc29ac5,39277789,Scutellaria baicalensis,CYP82D511,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_ae65339b2f306d76,39072959,Terminalia arjuna,CYP716A432,,分层保留,物种未精确命中,0,0
+PCYP_EVT_aec8b6dc8d302f7e,15353584,Papaver somniferum,CYP80B1,Q9SP06,分层保留,无明确标识匹配,0,0
+PCYP_EVT_aede637061123743,36061436,Medicago truncatula,CYP716A2,NP_001391983.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_aeea1432fc916b6b,28165039,Centella asiatica,CYP716E41,,分层保留,物种未精确命中,0,0
+PCYP_EVT_aefe677b6d708cc1,39949809,Phellodendron amurense,CYP719B1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_af6ad0caa00a51db,37542826,Camptotheca acuminata,CYP716C82,KAL1567520.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_af768c0c14065e74,37542034,Salvia miltiorrhiza,CYP76AK18,XP_057805479.1,分层保留,候选待核,1,1
+PCYP_EVT_afe9874da0789fac,37542826,Camptotheca acuminata,CYP716A394,XP_057806563.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_b03f13a52cf2c641,30453976,Coleus forskohlii,CYP76AH15,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b0979f17b9f3ed92,30976052,Taraxacum koksaghyz,CYP716A263,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b099eeb064f3fed9,38540329,Kadsura coccinea,CYP98A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b0b90c7ab8e15ff4,39776411,Ficus carica,CYP71B129,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_b11a220d9cfd4421,37723202,Digitalis purpurea,DpCYP87A106,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b126a3f32ca6e3d3,36209069,Cistanche tubulosa,CYP98A3,KAG0482917.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b15d007636663336,36071973,Lithospermum officinale,CYP76B101,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b17c5783b2897c92,40437134,Glycine max,CYP82A2B,XP_003547786.3,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_b1bba40ada1e2d67,34903659,Berberis stolonifera,CYP80A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b1f2f8c87d92fc90,37186600,Glycine max,C4H,XP_057772574.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b2128fff046da20e,41536068,Aesculus wilsonii,CYP716E58,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b2201e60130911bc,40332225,Linum usitatissimum,CYP81Q,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b28e98fe9aab70ad,38477432,Menispermum dauricum,CYP80G8,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b294c9c7988d8df7,38069011,Brassica juncea,CYP81F2,NP_200532.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b2d142ecb5409f24,38282859,Dioscorea cirrhosa,CYP73A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b321b9e3b507dd39,35422828,Ilex asprella,CYP714E88,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b36a26417fd0b60d,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b36bbd612de36da2,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b3ee130d46c6bb85,33009791,Conyza blinii,CYP716A261,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b41ef11edf6fd443,27703160,Rosmarinus officinalis,CYP76AH1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b42c5c455a73b08f,39202866,Dendrobium nobile,CYP81DL1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b49968f179ddff67,30626333,Euscaphis konishii,F3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b49b4ffd99fc033f,29942076,Rauwolfia serpentina,CYP71AY4,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b4a70db8d26d6c8a,37422531,Digitalis lanata,CYP87A4,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b4aca35d78392859,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b4e29439492d6e5d,28165039,Centella asiatica,CYP716C11,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b4e409dce660e1fc,37186600,Glycine max,C4H,XP_069155602.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b4f0862dd6f5ed9f,36123741,Lysionotus pauciflorus,CYP82D-1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b50c56dc0b95f854,21388533,,CYP71AV1,,隔离待核,物种缺失,0,0
+PCYP_EVT_b5209a4ac0b0831c,36035661,Solanum lycopersicum,CYP71AV1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b542dac0247c0738,36092410,Fagopyrum tataricum,CYP75B1,CAH8312578.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_b563672da9b820f5,39125903,Astragalus mongholicus,CYP736A15,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b5bcc57b3163307f,41898819,Salvia miltiorrhiza,CYP72A7,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_b641de995fb5d305,28505373,Brachypodium distachyon,CYP73A93,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_b6442dc73fff1cbb,29942076,Rauwolfia serpentina,CYP71AY1,KAI5675102.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_b64fe6661e578689,37828920,Cymbidium goeringii,CYP75,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b6abd37c494ed8ba,26920948,Rosmarinus officinalis,CYP76AK6,XP_057805478.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b6b4c7526c94a53e,40826018,Houttuynia cordata,CYP80G2,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b6b4ec6acf0736e9,36589107,Malus toringo,CYP98A197,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b6c3e3b955f3c03c,35970910,Oryza sativa,CYP79A10,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b73d2f9024d256ef,34525227,Sorghum bicolor,CYP711A18,BBG28359.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b75812b596d9f017,16260753,Triticum aestivum,CYP71C9,A0A9R1K5W7,外部支持,无明确标识匹配,0,0
+PCYP_EVT_b78b94216707b04a,40067326,Amaranthus palmeri,CYP72A1182,XP_057540298.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b7978849f9f13a00,26976595,Rosmarinus officinalis,CYP76AK8,XP_057805479.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b7bf01b45c4fccc4,35742835,Camellia oleifera,CYP79,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b7c6eb945be96869,37446233,Setaria italica,CYP76C1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_b800802fb903f957,38156283,Scutellaria baicalensis,F3'H,XP_044477337.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b84d0560449230c3,,Brassica napus,,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b88fe62b07d4a5b7,34525227,Sorghum bicolor,CYP711A31,BBG28358.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b8a64da6aabefa75,36737755,Corydalis yanhusuo,CYP719A39M120S,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b8ced89f06225c0b,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b8f2725062670566,23378447,Medicago truncatula,CYP716A12,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b9085f811be2c031,38283979,Centella asiatica,CYP716A83,AOG74832.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_b91cfb61b50eedc5,22875608,Panax notoginseng,CYP716A53,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_b93950c1b9329d30,37542034,Salvia miltiorrhiza,SMCYP76AK2,AJD25182.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b990a14fdf0124c5,41096969,Coptis trifolia,CYP719A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_b997260470652ce5,34794392,Glycine max,CYP81E8,XP_003532672.1,隔离待核,候选待核,1,1
+PCYP_EVT_b9a727c7ed4a27de,26682704,Salvia miltiorrhiza,SMCYP76AK1,A0A125QZE2,外部支持,无明确标识匹配,0,0
+PCYP_EVT_b9a9cc7219aa56da,40338965,Medicago sativa,CYP79,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_b9dd7cf44d67e9ce,38069376,Oryza sativa,CYP71A1,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_ba0b8cde0ecde201,39972448,Mangifera indica,CYP73A13,XP_002319974.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_ba4c8e03e6174b82,39202866,Dendrobium nobile,CYP71W2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_ba5b86b5902b9fdd,40437134,Glycine max,CYP82A2A,XP_003547786.3,分层保留,标识不一致或多义,0,0
+PCYP_EVT_baa0772e51863369,40169603,Saposhnikovia divaricata,CYP736,,分层保留,物种未精确命中,0,0
+PCYP_EVT_baac96de9aee1a5c,41230737,Chrysanthemum indicum,CYP93B71,PWA49528.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_bab6d576d27a6d93,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_bad1eb0366332496,36818367,Citrus clementina,CYP75B81,,隔离待核,暂不推荐,0,0
+PCYP_EVT_bae5381e03b3bacd,41631139,Acer palmatum,F3'H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bb1364274d1ff850,39090438,,CYP73A,,隔离待核,物种缺失,0,0
+PCYP_EVT_bb28160fd60319c2,32079281,Citrus sinensis,CYP75B1,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_bb34ed0e4d497bf8,37422531,Digitalis lanata,CYP87A4,,分层保留,物种未精确命中,0,0
+PCYP_EVT_bb9f010a218ec1ce,40094587,Echinochloa oryzicola,CYP72A122,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bbac58431759c94a,24441736,Capsicum annuum,C3H,XP_025605428.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_bbb874f9dd29bd7b,37723202,Digitalis purpurea,CYP87A106,,分层保留,物种未精确命中,0,0
+PCYP_EVT_bbbfd4774518be8c,27337134,Hordeum vulgare,CYP71L1,CAM0877271.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_bbc361a10cc35d90,34615481,Panax notoginseng,CYP88D6,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bbce04eaa30de0b9,37186600,Pyrus bretschneideri,C4H,XP_048425052.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bbe5734566a4ba15,35422828,Ilex asprella,CYP93A220,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bc2e74d87dab546f,40078719,Salvia miltiorrhiza,CYP71D373,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_bc6de2fda27d21f2,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_bc7a30b011ee3235,37186600,Glycine max,C4H,XP_016493546.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_bc82e177b9cb03bf,37542826,Camptotheca acuminata,CYP716A395,XP_042037109.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_bc876514057b4d9d,30626333,Euscaphis konishii,F3H,XP_044477337.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bc9daf224f2f94f9,29229969,Narcissus pseudonarcissus,C3H,KAG0482917.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bd0f7f6c80c5e303,23575629,Artemisia annua,CYP71AV1,PWA40082.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_bd8b4d22982f5315,36466294,Bougainvillea glabra,CYP76C,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bd90a6f9322b1597,38226779,Salvia miltiorrhiza,CYP98A14,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_bd9d9c559c097134,37542034,Salvia miltiorrhiza,CYP76AK22,XP_057805479.1,隔离待核,候选待核,1,1
+PCYP_EVT_bd9dbd584dbd3a00,38156283,Scutellaria baicalensis,F3'H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bda28a20101ba97d,10468559,Arabidopsis thaliana,F5H,NP_195345.1,分层保留,候选待核,1,1
+PCYP_EVT_bdac71b9e9981212,42117402,Trifolium repens,CYP88D37,,分层保留,物种未精确命中,0,0
+PCYP_EVT_be27f8f1370fb807,28270693,Physcomitrella patens,CYP98A34,,隔离待核,暂不推荐,0,0
+PCYP_EVT_be6e6ba3eadf69f1,29942076,Rauwolfia serpentina,CYP71AY5,,分层保留,物种未精确命中,0,0
+PCYP_EVT_be8126357935126b,38840438,Gossypium hirsutum,CYP706B1,XP_016755590.2,隔离待核,候选待核,1,1
+PCYP_EVT_beb958c098088f66,38226779,Salvia miltiorrhiza,CYP98A14,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_beec407b9044bec1,23812755,Salvia miltiorrhiza,CYP76AH1,XP_057799342.1,已并入,暂不推荐,0,0
+PCYP_EVT_beef6321ffcafcab,39648448,Actinidia eriantha,CYP716A8,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_bf06c114053f6146,39571455,Camptotheca acuminata,CYP76A76,KAI5664853.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_bf2eb14de0b71a98,35595763,Dahlia variabilis,CYP75B,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bf4629b1c68e27f7,39949809,Phellodendron amurense,CYP719A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bf6e3188375f40bf,39749417,Sorghum bicolor,CYP79A96,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_bf7211efe00406a0,25966996,Portulaca umbraticola,CYP76AD1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_bff4018c1f7cfe4e,26683006,Beta vulgaris,CYP76AD1,A0A0U1YJA0,外部支持,物种未精确命中,0,0
+PCYP_EVT_c017b124d2f68b37,39090438,Physcomitrium patens,CYP73A1,XP_024981176.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_c061e1ff4e71ea62,38322336,Peucedanum praeruptorum,CYP736A366,WIL06381.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c06c281a0a789a6d,25453910,Medicago truncatula,CYP93E9,XP_068489032.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c10971ddcaae1cb0,36122905,Podophyllum hexandrum,CYP82D61,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c191701bed8574f5,29386648,Erigeron breviscapus,CYP706X,,分层保留,物种未精确命中,0,0
+PCYP_EVT_c1aaa1f3a226b7da,26111527,Pastinaca sativa,CYP71AJ6,,隔离待核,暂不推荐,0,0
+PCYP_EVT_c1b047f6ae200faf,36218384,Pueraria mirifica,CYP81E63,XP_003548043.4,分层保留,物种未精确命中,0,0
+PCYP_EVT_c1b42f3b74cb468b,37828920,Cymbidium goeringii,CYP75A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c2117930738a2bbc,37410356,Beta vulgaris,CYP76AD1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_c23cc7f86abf870d,42197605,Rhododendron simsii,CYP75A2,XP_015059023.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_c25da6c8afb2b750,41016692,Centipeda minima,CYP716A2,NP_198460.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c2680a58c46f2677,40714833,Solanum lycopersicum,CYP75B1,CAH8312578.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_c31804f7fc8cf8c2,39125903,Astragalus mongholicus,CYP72,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c36600e42a45d140,40383618,Stephania tetrandra,CYP80B,,分层保留,物种未精确命中,0,0
+PCYP_EVT_c37749298b28242a,31884882,Solanum tuberosum,CYP76A2L,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_c397ab69db433d76,33928347,Coleus forskohlii,CYP76AH16,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c3c526795fb61536,30002667,Manihot esculenta,CYP79D3,XP_057457091.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_c3e469825b2c08f5,36218384,Pueraria mirifica,CYP81E63,XP_003548043.4,分层保留,物种未精确命中,0,0
+PCYP_EVT_c49fc8beb1b4306f,23525075,Prunus persica,C3H,XP_007223265.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c4b91d7bd0d2439a,22303202,Arabidopsis thaliana,CYP75B1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_c4dd135318ad32b4,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_c52233a66c61861a,35235057,Anthoceros agrestis,CYP98A147,,分层保留,物种未精确命中,0,0
+PCYP_EVT_c54ae348782871b3,34671091,Taxus yunnanensis,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c5553997c7fbb61f,37446233,Setaria italica,CYP78B5,,隔离待核,暂不推荐,0,0
+PCYP_EVT_c57094edf99c3407,39202866,Dendrobium nobile,CYP76AD10,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_c574e76b9b81de6c,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_c5966883cdc218d9,38477432,Menispermum dauricum,CYP80G8,,分层保留,物种未精确命中,0,0
+PCYP_EVT_c5a7bcb4356cd4f4,41898819,Salvia miltiorrhiza,CYP72A15,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_c5e36c431b6a8680,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_c61fbabace177887,31884882,Solanum tuberosum,CYP76A2L,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_c6482ec6b4a700cf,41016692,Centipeda minima,CYP716A2,NP_198460.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c65779dd8c6cfc1b,29942076,Rauwolfia serpentina,CYP71AY1,KAI5675102.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c670e51ad33ce23b,37422531,Digitalis lanata,CYP87A4,,分层保留,物种未精确命中,0,0
+PCYP_EVT_c6964510d6d9f101,36805479,Nelumbo nucifera,CYP80Q2,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_c696c4afa885f1b3,22247270,Oryza sativa,CYP701A,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_c6fcadbf141f634d,36818367,Citrus clementina,CYP75B81,,分层保留,物种未精确命中,0,0
+PCYP_EVT_c74f983529248f5e,27337134,Hordeum vulgare,CYP71C113,CAM0877271.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_c759d438bd272138,41122484,Parastagonospora nodorum,NdsC,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c78ab7b28ffdba74,40094587,Echinochloa oryzicola,CYP81A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c7b66a895b31c86d,10468559,Arabidopsis thaliana,F5H,KAL4354919.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_c7c1a1e0cfd58180,35163188,Phaseolus vulgaris,F3'H,XP_068489847.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c7e87e2cf0beedb8,35841150,Thymus quinquecostatus,CYP71D,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c80a5ddf5ca11496,36737755,Corydalis yanhusuo,CYP719A39P425A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c81810eb72f3c802,21045121,Manihot esculenta,CYP71E7,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_c8313e926d3b1498,37422531,Digitalis lanata,CYP87A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c846573c241915f5,37186600,Camellia sinensis,C4H,XP_082762164.1,隔离待核,候选待核,1,1
+PCYP_EVT_c86b0e9bb1775443,33747015,Alopecurus myosuroides,CYP81A2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c8720890c6f5d319,10557230,Glycine max,CYP93C2,XP_057419335.1,隔离待核,暂不推荐,0,0
+PCYP_EVT_c8ade45857381ede,41631140,Citrus jambhiri,CYP707,,分层保留,物种未精确命中,0,0
+PCYP_EVT_c8cbde3d3502437f,29942076,Rauwolfia serpentina,CYP71AY5,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c93ec8f360830c40,25939370,Veratrum maackii,CYP90G1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c9454ca4d10fe407,33193472,Eruca sativa,CYP79,,分层保留,物种未精确命中,0,0
+PCYP_EVT_c97d2cc627a7ff0f,36737755,Corydalis yanhusuo,CYP719A42L294D,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_c9d0ec0681c7ce10,32252891,Erysimum cheiranthoides,CYP79F1,CAN6885794.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ca28d067f668c1e2,37697363,Cinnamomum camphora,CYP716A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_cab1200de8f31861,25453910,Medicago truncatula,CYP93E7,XP_050913005.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_cae0c7e202444120,29229969,Taxus mairei,C3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_cb1c5b767ee0d436,36912984,Sorghum sudanense,CYP79A1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_cbf7fdacd3d54bd3,30626333,Euscaphis konishii,F3H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_cc25d08f126da71e,39860129,Stephania yunnanensis,CYP80G6,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_cc63a3dac5c21369,32867203,Triticum aestivum,F3'H,XP_044477337.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_cd151e59d92ebc42,36880371,Olea europaea,CYP716C67,,隔离待核,暂不推荐,0,0
+PCYP_EVT_cd41831ee193108a,39949809,Phellodendron amurense,CYP72,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_cd5ff674fd260299,16359558,Malus domestica,C4H,GMD29165.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_cd690bf3ed1b7917,37723202,Calotropis procera,CYP87A103,,外部支持,物种未精确命中,0,0
+PCYP_EVT_cd86310a04909a0d,39409070,Andrographis paniculata,CYP72,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_cd86b6a5410ca184,27518577,Fragaria vesca,F3'H,XP_044477337.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_cd93e04f97433800,32024414,Sorghum bicolor,CYP71A1,,隔离待核,候选待核,21,5
+PCYP_EVT_cdac0e034f5509f7,31892821,Avicennia marina,CYP716C53,XP_011096738.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_ce2f1d306e851bcd,36737755,Corydalis yanhusuo,CYP719A39M120S,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ce70139f4414a39c,10681464,Arabidopsis thaliana,CYP79B2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_cea32c2c43e311b8,39277789,Scutellaria baicalensis,CYP82D511,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_ceb52b2aa74f91f2,16359558,Malus domestica,C4H,XP_057483011.2,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_cec650bd191aa2a9,27337134,Hordeum vulgare,CYP71C103,CAM0908025.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_cf5f78a23ca563c3,39202866,Dendrobium nobile,CYP71K6,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_cf757880181ced67,40338965,Medicago sativa,CYP83B1,,隔离待核,仅相似名称,0,0
+PCYP_EVT_cf8282de08bc6dde,29784821,Gossypium hirsutum,CYP706B1,XP_016755590.2,分层保留,候选待核,1,1
+PCYP_EVT_cfe4dd4722729de1,18230623,Coptis japonica,CYP80G2,XP_086452935.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_cfe75123238553bc,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_cfea8158476bb343,27716802,Eleocharis dulcis,CYP706A12,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d044ec2f4a104add,39749417,Sorghum bicolor,CYP79A94,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_d04df127bc7d0338,41768060,Cymbidium haematodes,F3'H,XP_044477337.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_d096698fcd404152,36737755,Corydalis yanhusuo,CYP719A39,,分层保留,物种未精确命中,0,0
+PCYP_EVT_d0dcda3122ff071e,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_d0f65bb69205c6ea,37828920,Cymbidium goeringii,CYP75B1,CAH8312578.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d117cc7188ad2cf5,18094749,Vitis vinifera,F3'H,XP_002263965.2,隔离待核,暂不推荐,0,0
+PCYP_EVT_d194f0d65bf42b99,41681620,Pogostemon cablin,CYP93,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d1de76dc36331900,34917102,Citrus sinensis,CYP83B1,,隔离待核,仅相似名称,0,0
+PCYP_EVT_d1ed07419510c2cf,39648448,Actinidia eriantha,CYP716A9,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_d1fc3fb6ec44cf72,25453910,Medicago truncatula,CYP93E8,XP_050913005.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_d216f7ac462078df,34731224,Hosta ventricosa,CYP73A100,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d233486f8dbf8052,28505373,Brachypodium distachyon,CYP73A48,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_d2632cdf6b4934e6,39052981,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_d28e6689fec78c6d,26801524,Arabidopsis thaliana,CYP716A2,NP_198460.1,分层保留,候选待核,1,1
+PCYP_EVT_d2be142eba64b164,39953393,Camellia sinensis,F3H,XP_028112285.1,隔离待核,候选待核,1,1
+PCYP_EVT_d2d0206c4deb5a1e,39409614,Angelica sinensis,CYP71A12,NP_180633.3,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d315e8ec3d115e7f,26682704,Salvia miltiorrhiza,SMCYP76AH3,A0A0Y0GRS3,外部支持,无明确标识匹配,0,0
+PCYP_EVT_d35fbbf9661ae7d3,40383618,Stephania tetrandra,CYP80B,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d36bfa7fb7b0740e,22215681,Oryza sativa,CYP76M14,KAB8087568.1,隔离待核,暂不推荐,0,0
+PCYP_EVT_d384560fd6577a4b,30171007,Phanerochaete chrysosporium,CYP102A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d3f0b4dcb6807b7e,39090438,Physcomitrium patens,CYP73A51,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_d40a31a2bda6d845,39749417,Sorghum bicolor,CYP79A93,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_d42975b7ce0ec2b5,38540329,Kadsura coccinea,CYP71CU1,ALG05134,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d43d5bf3fc8ccb50,38477432,Menispermum dauricum,CYP80G8,,分层保留,物种未精确命中,0,0
+PCYP_EVT_d4574a552f06bc04,38540329,Kadsura coccinea,CYP71CU1,ALG05134,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d47744ff243339d5,40094587,Echinochloa oryzicola,CYP81A9,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d4d33c9815c2e522,22128119,Glycyrrhiza uralensis,CYP72A63,XP_085593388.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d4f03b0db7af09e5,41016692,Centipeda minima,CYP716A3,,分层保留,物种未精确命中,0,0
+PCYP_EVT_d5127c72f30296a4,38498451,Erysimum cheiranthoides,CYP79F,,分层保留,物种未精确命中,0,0
+PCYP_EVT_d55d6e1b7789f253,39277789,Scutellaria baicalensis,CYP82D511,KAK6150743.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_d5d82faf458ffbe7,11172076,Arabidopsis thaliana,CYP88A,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_d5d9737053d192f0,42131873,Origanum vulgare subsp. hirtum,CYP76S40,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d5e52d98757f1b0e,28969795,Lupinus angustifolius,CYP93C,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_d61f7d73179e3758,36466294,Bougainvillea glabra,CYP716A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d68ae3edc5c5a0b6,38477432,Menispermum dauricum,CYP80G8P,,分层保留,物种未精确命中,0,0
+PCYP_EVT_d6aec9cfbf194a44,28290983,Coleus forskohlii,CYP76AH11,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d704d026f597cef8,36805479,Nelumbo nucifera,CYP719A22,,外部支持,无明确标识匹配,0,0
+PCYP_EVT_d71ae0586cc36611,41821502,Gynostemma pentaphyllum,CYP88-17,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d7a3dea21d64a49e,37828920,Cymbidium goeringii,CYP75A（F3'5'H）,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d7a637b95af711c0,39776411,Ficus carica,CYP71B129,,隔离待核,暂不推荐,0,0
+PCYP_EVT_d7d736d78a37aab9,38477432,Menispermum dauricum,CYP80G10,,分层保留,物种未精确命中,0,0
+PCYP_EVT_d7ec787920939203,16359558,Malus domestica,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_d801c057b970aebe,31888085,Hosta plantaginea,CYP450-C120890,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d816065a1e4c7c38,37542826,Camptotheca acuminata,CYP716A395,XP_042037109.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_d845de4e6ad3a158,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_d88ddcb6f9179019,37446233,Setaria italica,"CYP71, CYP72, CYP73, CYP81, CYP749",,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_d8e8716f3d7e0e05,41016692,Centipeda minima,CYP716A2,NP_198460.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d934535408c719af,39090438,,CYP73A,XP_010252045.1,隔离待核,物种缺失,0,0
+PCYP_EVT_d94347419ec62890,9790908,Glycyrrhiza echinata,CYP81E1,NP_001296643.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d94a791003c1e052,27214242,Malus domestica,CYP716A175,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_d9510a287239bd29,37025136,Rhododendron sanguineum var. haemaleum,CYP736A117,,分层保留,物种未精确命中,0,0
+PCYP_EVT_d959f3abdb92cecf,36818833,Mitragyna speciosa,MSCYP72056,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d969eb7e5856767a,40004237,Salvia miltiorrhiza,CYP71D373,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_d99c47d4e6685302,40824768,Aquilaria sinensis,CYP82G1,CAH8350384.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_d9b3986526b19bd0,34925390,Gossypium hirsutum,CYP76A2,,隔离待核,候选待核,3,3
+PCYP_EVT_d9bc26ee453fd9d7,27458469,Coleus forskohlii,CYP93B,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_d9c5140ff7e937b5,38477432,Menispermum dauricum,CYP80B13,,分层保留,物种未精确命中,0,0
+PCYP_EVT_d9cc536e2b44f79f,40437134,Glycine max,CYP71D8B,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_da277ef15e64b413,32508864,Ilex asprella,CYP716A210,,分层保留,物种未精确命中,0,0
+PCYP_EVT_da53de56557cc752,39090438,Physcomitrium patens,CYP73A5,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_da6394238bdad18d,16192354,Nicotiana tabacum,CYP82E4,,隔离待核,候选待核,1,1
+PCYP_EVT_daaeca23536e3370,36008399,Tripterygium wilfordii,CYP71BE84,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_dac2ac5afcaaac4a,39090438,,CYP73A,,隔离待核,物种缺失,0,0
+PCYP_EVT_dae0dbc2d168bee2,42211345,Xylaria grammica,PatI,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_dafeacc2ab9c8030,33959967,Arabidopsis thaliana,CYP79A61,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_db27bd453623800d,38226779,Salvia miltiorrhiza,CYP98A14,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_db46f6afa96f065f,25563968,Brassica napus,CYP81F4,XP_013656599.2,隔离待核,物种未精确命中,0,0
+PCYP_EVT_db5d3cd77f0040e2,39125903,Astragalus mongholicus,CYP72A69,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_dba7eec14f20cda8,40115767,Medicago truncatula,CYP716A12,XP_085562389.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_dbd10ebfb3cf2ecd,40427717,,CYP706A5,,隔离待核,物种缺失,0,0
+PCYP_EVT_dc4fdf6e00dbe6f1,37422531,Digitalis lanata,CYP87A4,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_dcb2b54ed8491de1,40115767,Medicago truncatula,CYP716A12,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_dcd7d59d4c19712c,37723202,Digitalis purpurea,CYP87A106,,外部支持,物种未精确命中,0,0
+PCYP_EVT_dcda96cf4686e2f8,39125903,Astragalus mongholicus,CYP82A9,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_dcee463f5681f48a,39612339,Phellodendron amurense,CYP71BG29,,分层保留,物种未精确命中,0,0
+PCYP_EVT_dcf91225715181e3,34615481,Panax notoginseng,CYP716A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_dd0cb9aadcfe5270,36376429,Medicago truncatula,CYP93C2,XP_013448592.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_dd10659faed24fd3,32404131,Aralia elata,CYP72A763,,分层保留,物种未精确命中,0,0
+PCYP_EVT_dd27ab96ce50e90c,26890886,Beta vulgaris,CYP76AD15,XP_021776187.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_dd53daeaa952e6a5,39202866,Dendrobium nobile,CYP71K17,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_dd91479b8bb50a1f,39090438,,CYP73A,,隔离待核,物种缺失,0,0
+PCYP_EVT_dd9bf40b8eb4b9e1,41768069,Cymbidium ensifolium,F3'H,XP_044477337.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ddc15554515da96b,38322336,Peucedanum praeruptorum,CYP736A366,WIL06381.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_dde3bde0830e43f3,40941863,Oryza sativa,CYP72A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_de39735225b9ac8b,38540329,Kadsura coccinea,CYP98A (C3H),,隔离待核,物种未精确命中,0,0
+PCYP_EVT_de8c9d9b9e8e7a84,41016692,Centipeda minima,CYP716A3,,分层保留,物种未精确命中,0,0
+PCYP_EVT_de8e6fd9a1ef3977,26683006,Beta vulgaris,CYP76AD1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_de9629fa8e83b2f7,30947685,Brassica alboglabra,CYP81F1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_deafb8a73410f93a,27703160,Rosmarinus officinalis,CYP76AH4,XP_057799342.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_debb8d8bda414556,40437134,Glycine max,CYP71D8A,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_dedebb6cc5c6abed,37307421,Sorghum bicolor,CYP711A19,XP_002453551.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_df03ca8a34d37956,16785429,Sesamum indicum,CYP81Q1,,分层保留,候选待核,2,2
+PCYP_EVT_df16b4b66eea5918,32867203,Croton tiglium,F3'H,,分层保留,物种未精确命中,0,0
+PCYP_EVT_df2c64c0e4223d62,35432409,Phaseolus vulgaris,CYP75A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_df43d61036d7d741,40332225,Linum usitatissimum,CYP80C,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_df88d886fb5c0c55,41713248,Tripterygium wilfordii,CYP82D213,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_df92b22dabe06f8d,26904055,Barbarea vulgaris,CYP81F1V2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_dfc9db5d8c7ada50,38862926,Sorghum bicolor,C4H,XP_002461939.1,隔离待核,候选待核,1,1
+PCYP_EVT_dfd3a47ffa01cb3f,26801524,Arabidopsis thaliana,CYP716A2,NP_198460.1,隔离待核,候选待核,1,1
+PCYP_EVT_e034dae71fb50449,38290048,Arabidopsis seeds,CYP72A9,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e048be3ec6757b01,26890886,Beta vulgaris,CYP76AD3,XP_057523307.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_e06ce974bb2d0cea,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e0bd65e3de645381,26920948,Salvia pomifera,CYP76AH24,XP_057799343.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e0e704bc79ff1ed0,27145837,Hypericum calycinum,CYP81AA2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e115cc6f5ee29ad3,37211560,Veratrum maackii,CYP76A2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e127314b6b8efea2,36123741,Lysionotus pauciflorus,CYP82D-8,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e12a349b5bdd9920,9618461,Arabidopsis thaliana,F5H,NP_195345.1,隔离待核,暂不推荐,0,0
+PCYP_EVT_e1802a24dfa3e432,39409070,Andrographis paniculata,CYP71,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e18e4795f0218851,38816492,Wolfiporia cocos,WCCYP64-1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_e1900b0e8a1ccc1d,36218384,Pueraria mirifica,CYP81E63,XP_003548043.4,分层保留,物种未精确命中,0,0
+PCYP_EVT_e1cf100739c07fb1,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e201db7d9cd7729e,38598867,Leucojum aestivum,CYP73A,XP_010252045.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e216106bf43bbe1f,39090438,Physcomitrium patens,CYP73A94,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e225fed2475a1955,37542034,Salvia miltiorrhiza,CYP76AK6,XP_057805479.1,分层保留,候选待核,1,1
+PCYP_EVT_e22607b524b14a8d,40094587,Echinochloa oryzicola,CYP81A24,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e226decafa3b18a5,40338965,Medicago sativa,CYP79A2,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e2729f1c1f90c21c,35433265,Centella asiatica,CYP716C11,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e2df2076792ec648,34903659,Berberis stolonifera,CYP80A1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e2df8579741ade78,38477432,Menispermum dauricum,CYP80G10,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e315a9b31419c976,39860129,Stephania yunnanensis,CYP80Q5-1,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_e3316f8d29a7eca3,39285339,Pinus tabulaeformis,CYP84A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e3586c3a7a637ce9,39302908,Fritillaria thunbergii,CYP716A141,GEU67080.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e3586d2706706cce,39953393,Camellia sinensis,CYP75A,XP_028110857.2,隔离待核,候选待核,1,1
+PCYP_EVT_e42c3888817e295e,11718718,Catharanthus roseus,CYP76B6,XP_028074398.2,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e43b75b225ae804f,36818833,Mitragyna speciosa,MSCYP72056,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e460a1a609e8aefc,10468559,Arabidopsis thaliana,F5H,KAL4354919.1,分层保留,无明确标识匹配,0,0
+PCYP_EVT_e460a9dc9cc9e4ed,39596094,Brassica oleracea,CYP98A8,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e49aedbca18954eb,35422828,Ilex asprella,CYP716A212,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e4ef7944848a8ce3,22768325,Oryza sativa,CYP81A6,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e50b4f12c7d2d5f1,39464284,Vitis vinifera,CYP76,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e537edca1d827d6f,21821776,Medicago truncatula,CYP716A12,Q2MJ20,外部支持,物种未精确命中,0,0
+PCYP_EVT_e54e92fda3955c77,35154172,Prunus pedunculata,CYP79D16,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e55cdf996f5d9115,39065473,Platycodon grandiflorus,CYP716BWV3,GEY91692.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_e57402c52253d4d9,36050299,Ginkgo biloba,CYP720B31,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e58a77edc9cccdde,41536068,Aesculus wilsonii,CYP716A319,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e58fb66625c7fbf4,25453910,Medicago truncatula,CYP93E8,XP_050913005.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e594a98f7caf324c,34615481,Panax notoginseng,CYP72A154,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e59f92ee5bf5de4e,31652784,Physcomitrella patens,CYP71AV1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e5afdcd7d7496ddb,39973010,Salvia splendens,CYP76AH39,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e5e8de85d3fc57ff,25888223,Eleutherococcus senticosus,CYP716A47-LIKE,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e64decf2d45bcd1e,37836103,Centella asiatica,CYP716A83,AOG74832.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e6c44ea3482eb9a9,36805479,Nelumbo nucifera,CYP80Q1,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_e6c9168e39169976,36737755,Corydalis yanhusuo,CYP719A41,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e7004af205f9ea22,39953393,Camellia sinensis,CYP75B,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e71ba1758380c41c,37828920,Cymbidium goeringii,CYP75A31（F3'5'H）,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e739789ae437cad1,38156283,Scutellaria baicalensis,F3'H,XP_044477337.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e747ad602e51e2a0,38540329,Kadsura coccinea,CYP71BE54,ALG05141,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e7a3ac0465a21e80,40269101,Angelica dahurica,CYP71AZ18,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e7d3ae445b5aa8e8,30976052,Taraxacum koksaghyz,CYP716A263,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e83dd40887a4b293,35235057,Anthoceros agrestis,CYP98A147,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e86a58225c8ec2dd,37186600,Glycine max,C4H,GMD29165.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e89674ab3aab2189,28290983,Coleus forskohlii,CYP76AH16,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e8f4263d5a27e408,10468559,Arabidopsis thaliana,F5H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e920cef0a2ae776c,35432409,Phaseolus vulgaris,CYP75A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e94ca0c1185327a8,41345166,Eupatorium lindleyanum,F3'H,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e96eb7bb70635745,39648448,Actinidia eriantha,CYP716A2,NP_198460.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e97faad3ac241b55,36737755,Corydalis yanhusuo,CYP719A38,,分层保留,物种未精确命中,0,0
+PCYP_EVT_e990e374a61ec84b,27703160,Rosmarinus officinalis,CYP76AH23,XP_057799342.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_e9a926100cecc024,22128119,Glycyrrhiza uralensis,CYP72A63,XP_085593388.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e9aa8653aa232ef8,26361733,Sorghum bicolor,CYP83B1,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_e9abb18dc5d158d0,35742835,Camellia oleifera,CYP81,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_e9babb7ee1326f0c,39596094,Brassica oleracea,CYP98A8,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_e9d14b277a657543,38891251,Glycine max,CYP72A154,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_ea3e04e3b53cda9c,34615481,Panax notoginseng,CYP93E1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_eaa82e3073ca1018,39090438,Physcomitrium patens,CYP73A92,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_eac29d572f339b71,38069011,Brassica juncea,CYP81F3,XP_009136769.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_eae904b0455f929a,10430874,Taxus mairei,CYP51,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_eb158cb53d6b4f8b,40891552,Salvia miltiorrhiza,CYP71DS,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_eb2957fdebd6bc80,32399509,Arabidopsis thaliana,MAX1,NP_565617.2,分层保留,候选待核,1,1
+PCYP_EVT_eb317ae0fc6bcf25,16458889,Artemisia annua,CYP71AV1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_eb550df7547e2f3c,10468559,Arabidopsis thaliana,F5H,XP_008372753.2,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_eb64c262a4910cb1,37186600,Glycine max,C4H,KAL4387326.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_eb793311b008385e,30609669,Trigonella foenum-graecum,CYP72,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_eb870b02970c6c75,39072959,Terminalia arjuna,CYP716A432,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ebed292d3c42835b,37828920,Cymbidium goeringii,CYP75B5,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ec19c9324029fe13,36880371,Olea europaea,CYP716C67,,分层保留,物种未精确命中,0,0
+PCYP_EVT_ec2a573aab7688bd,41016692,Centipeda minima,CYP716A2,NP_198460.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_eca359bb704b1bd4,38229566,Digitalis purpurea,CYP87A126,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ecbfd491b3bd7192,36212323,Oryza sativa,CYP71Z,KAB8109908.1,隔离待核,候选待核,1,1
+PCYP_EVT_ecc7b4f957de5396,37446233,Setaria italica,CYP71A10,,隔离待核,暂不推荐,0,0
+PCYP_EVT_ed1b95bfa709af7a,40094587,Echinochloa oryzicola,CYP81A63,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ed47046e3d575faf,38156283,Dahlia variabilis,CYP75B,XP_024976672.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ed516e6a30ddf65b,24359620,Artemisia annua,CYP81B1,PWA88028.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_ed5d770a109fd43f,41821502,Gynostemma pentaphyllum,CYP88-25,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_eda0d403e3d0bac2,41392408,Medicago sativa,CYP84A4,XP_085569580.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_edcfd5b540115c19,36291118,Brassica alboglabra,CYP79B1,,分层保留,物种未精确命中,0,0
+PCYP_EVT_ee37272c34dc2e62,28165039,Centella asiatica,CYP716A83,AOG74832.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_eec168f9eef8ae61,37723202,Digitalis purpurea,DpCYP87A106,,分层保留,物种未精确命中,0,0
+PCYP_EVT_eec280f156fd9335,26471326,Triticum aestivum,CYP71Z18,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_eeddec6c02806950,8097885,Helianthus tuberosus,CYP73,XP_024981176.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_ef2e572139ad2dd2,36805479,Nelumbo nucifera,CYP719A22,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_ef32883d0a164d1a,24359620,Artemisia annua,CYP76B1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ef4a67d7e772e24c,36737755,Corydalis yanhusuo,CYP719A42,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_efe4780e20ff40d8,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_efee06a8d50ff655,37542034,Salvia miltiorrhiza,CYP76AK8,XP_057805479.1,隔离待核,候选待核,1,1
+PCYP_EVT_f0282d4f5c9495fc,38477432,Menispermum dauricum,CYP80G8,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f03bd4c875c206b7,40269101,Angelica dahurica,CYP83F95,,分层保留,物种未精确命中,0,0
+PCYP_EVT_f0444ccce958ad17,40332225,Linum usitatissimum,CYP71D,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f063896339d7dbe5,28270693,Physcomitrella patens,CYP98A34,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f08799b71e6e29ad,41230737,Chrysanthemum indicum,CYP93B71,PWA49528.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_f087b2590d13f368,39409070,Andrographis paniculata,CYP76AH,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f0f3bbe425e4e444,41096969,Coptis trifolia,CYP80G,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f0f793f8069be0f7,27619402,Hevea brasiliensis,CYP79D1,,隔离待核,暂不推荐,0,0
+PCYP_EVT_f1203189398b8d75,39072959,Terminalia arjuna,CYP716A233,,分层保留,物种未精确命中,0,0
+PCYP_EVT_f1803b0f4c7a74cd,39776411,Ficus carica,CYP71B130,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_f18c0473204bef57,39972448,Mangifera indica,CYP98A2,NP_001235563.1,隔离待核,标识不一致或多义,0,0
+PCYP_EVT_f18e18fb5fbbd6e6,38477432,Menispermum dauricum,CYP80Q12,,分层保留,物种未精确命中,0,0
+PCYP_EVT_f1b1926d16921b3c,36605968,Sinomenium acutum,CYP719A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f1c1b9f1dba93ac7,41888673,Camellia luteoflora,CYP71A4,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f1c8a49be6c085d3,31884882,Solanum tuberosum,CYP76A2L,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_f1e7832a2599d557,34067387,,CYP98A14,,隔离待核,物种缺失,0,0
+PCYP_EVT_f1fec32d5b2024be,35647480,Brassica napus,CYP71B7,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f28dfffb0a918657,41225897,Sesuvium portulacastrum,C3H,XP_025605428.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_f2d698c3affbded6,37723202,Calotropis procera,CYP87A103,,分层保留,物种未精确命中,0,0
+PCYP_EVT_f2f9d05d7f467850,41606484,Eschscholzia californica,CYP80B2,O64900,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f314acfdfe685207,34671091,Taxus yunnanensis,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f31ce0f25bfd7e79,40338965,Medicago sativa,CYP83A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f33806d404288d16,39903108,Ginkgo biloba,CYP720B31,,分层保留,物种未精确命中,0,0
+PCYP_EVT_f3a7d627be4608d5,39749417,Sorghum bicolor,CYP79A93,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f3ab56d5d8bfe991,37186600,Glycine max,C4H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f3dee9b602d355fd,32132540,Papaver somniferum,CYP82Y2,P0DKI7,分层保留,无明确标识匹配,0,0
+PCYP_EVT_f3fe811c63e62d92,23575545,Nicotiana tabacum,CYP80A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f417f5b54e5e6f30,37780500,Origanum vulgare subsp. hirtum,CYP71D181,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f441a8213472e572,10468559,Arabidopsis thaliana,F5H,XP_006340697.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f4ca741201dcef8f,26017568,Zea mays,CYP79A61,,分层保留,物种未精确命中,0,0
+PCYP_EVT_f5676f06f0eadb8f,27458469,Coleus forskohlii,CYP706C,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f5874a0d360d6b7c,39302908,Fritillaria thunbergii,CYP716A141,GEU67080.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f58ddd6f5a318825,39302908,Fritillaria thunbergii,CYP72A208,,分层保留,物种未精确命中,0,0
+PCYP_EVT_f61aea2071a574b1,37914713,Triticum aestivum,CYP71C164,XP_044363023.1,隔离待核,候选待核,1,1
+PCYP_EVT_f62123d585a90059,32508864,Ilex asprella,CYP716A210,,分层保留,物种未精确命中,0,0
+PCYP_EVT_f63196b9b983e8a2,28290983,Coleus forskohlii,CYP76AH15,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f659496cf39a2eab,10468559,Arabidopsis thaliana,CYP84,XP_004232458.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f68e2b0c0075ebae,37211560,Veratrum maackii,CYP90G1-1,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f698011c10a4dcb1,40094587,Echinochloa oryzicola,CYP71AK2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f6d59d8efef1a23a,32252891,Erysimum cheiranthoides,CYP81F3,XP_009136769.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_f6d81480c6323031,37446233,Setaria italica,CYP71,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f722d7967ea375a6,33959967,Arabidopsis thaliana,CYP79A61,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f74d872e25a14603,36818367,Citrus clementina,CYP75B81,,隔离待核,暂不推荐,0,0
+PCYP_EVT_f7762d43d1e6da8a,35742835,Camellia oleifera,CYP87,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f7858bf3a38ddad2,37025136,Rhododendron sanguineum var. haemaleum,CYP71A8,,分层保留,物种未精确命中,0,0
+PCYP_EVT_f792d6dcbf1fcd3d,40094587,Echinochloa oryzicola,CYP72A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f795ff738c4853e3,39648448,Actinidia eriantha,CYP716A8,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f7b8d0d152145b54,38540329,Kadsura coccinea,CYP719A23,AGC29953,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f7d9de019cbd8c24,30661245,Barbarea vulgaris,CYP72A561P,KFK38818.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f84368a97f1eb30a,28290983,Coleus forskohlii,CYP76AH8,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f88310e75f43c977,38540329,Kadsura coccinea,CYP73A (C4H),,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f8869ed1886b139a,42075362,Ziziphus jujuba,F3'H,XP_044477337.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f8d776704faad990,38872084,Nicotiana tabacum,CYP71D16,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f90b36cea9d7420e,39511492,Solanum melongena,CYP73A1,XP_024981176.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f935571f16d63334,27619402,Hevea brasiliensis,F3'H,XP_021665020.2,隔离待核,候选待核,1,1
+PCYP_EVT_f93784a1f3af941f,40067326,Amaranthus palmeri,CYP81A9,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f93c867b34577542,41897800,Eriobotrya japonica,CYP716C2,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f944363874c28d33,39202866,Dendrobium nobile,CYP71P1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_f97b8faf0ea4f91c,37220540,Oryza sativa,CYP71Z2,KAB8087578.1,分层保留,候选待核,1,1
+PCYP_EVT_f97de0d54b4ae3b1,35742835,Camellia oleifera,CYP73,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f99e2357aaf9bb05,39363925,Petunia inflata,CYP73A412,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_f9e697a3a9f20076,39090438,,CYP73A,,隔离待核,物种缺失,0,0
+PCYP_EVT_fa0171e56409d3cc,41016692,Centipeda minima,CYP716A2,NP_198460.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fa13f0974cec0b33,15178487,Taxus cuspidata,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fa61ec313aeada57,41888673,Camellia luteoflora,CYP84A1-LIKE,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fa8acad5a7eb3391,30626333,Euscaphis konishii,F3H,XP_004248085.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fa993e7482c6c974,27703160,Rosmarinus officinalis,CYP76AK6,XP_057805478.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_faa7bad0150cd940,27703160,Rosmarinus officinalis,CYP76AK6,XP_057805478.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_fab0a7711ea4d14d,30626333,Arabidopsis thaliana,F3H,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_fac3e1d4b9efd15a,38156283,Dahlia variabilis,CYP75B,XP_024976672.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fb0325598b49754a,36701382,Paeonia lactiflora,CYP82A3,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fb404951e07fa7c7,39072959,Terminalia arjuna,CYP716C88,,分层保留,物种未精确命中,0,0
+PCYP_EVT_fb7323926fd00c6e,41898819,Salvia miltiorrhiza,C4H,XP_057772574.1,隔离待核,候选待核,1,1
+PCYP_EVT_fb9f1697ce28a3e3,39945326,Salvia rosmarinus,CYP98A,,隔离待核,暂不推荐,0,0
+PCYP_EVT_fbbeda7ced433891,39202866,Dendrobium nobile,CYP706A1,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_fc38c6a24613a285,25888223,Eleutherococcus senticosus,CYP716A52V2-LIKE,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fc9a9790475c6d7c,39749417,Sorghum bicolor,CYP79A95,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_fce3e508c78fdcdf,11050228,Mentha spicata,CYP71D15,Q9XHE6,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fd30eb5fc807e4c4,35742835,Camellia oleifera,CYP716,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fd32a6a8ed6cd187,36880371,Olea europaea,CYP72A67,,隔离待核,暂不推荐,0,0
+PCYP_EVT_fd93229f39d1927a,39749417,Sorghum bicolor,CYP79A89,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_fe0a494a6ed71fc8,16359558,Malus domestica,C4H,NP_001237317.1,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_fe2dfc7a0296a3ea,39811994,Andrographis paniculata,CYP72F1,,分层保留,无明确标识匹配,0,0
+PCYP_EVT_fe30f4c9ffd06f0d,41783154,Digitalis purpurea,CYP87A,,分层保留,物种未精确命中,0,0
+PCYP_EVT_fe47648de7fc0d75,39409614,Angelica sinensis,CYP71D95,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fe77de380d7d5dbd,23378447,Medicago truncatula,CYP716A12,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_fe7fde7cc16db8b4,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_fe99a209288a2622,25453910,Medicago truncatula,CYP93E6,NP_001289203.1,分层保留,物种未精确命中,0,0
+PCYP_EVT_ff3c8a1331c546fc,30976052,Taraxacum koksaghyz,CYP716A263,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ff500ddce8157bfd,37446233,Setaria italica,"CYP71, CYP72, CYP73, CYP81, CYP749",,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_ff8ced5526ab5b69,38016103,Arabidopsis thaliana,CYP82C4,,隔离待核,暂不推荐,0,0
+PCYP_EVT_ff9acd4bbc53bd61,42197602,Schizonepeta tenuifolia,CYP71D,NP_001312885.1,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ffb739599d3055a7,,Nicotiana attenuata,,,隔离待核,无明确标识匹配,0,0
+PCYP_EVT_ffbfcd2d44efd7cf,34615481,Panax notoginseng,CYP716A12,,隔离待核,物种未精确命中,0,0
+PCYP_EVT_ffe6c00e6832809e,38979516,Erigeron breviscapus,CYP82D4,,分层保留,物种未精确命中,0,0
+PCYP_NEW_39043959_01,39043959,Saponaria officinalis,SoCYP716A378,,已并入,暂不推荐,0,0
+PCYP_NEW_39043959_02,39043959,Saponaria officinalis,SoCYP716A379,,隔离待核,物种未精确命中,0,0
+PCYP_NEW_39043959_03,39043959,Saponaria officinalis,SoCYP716A379,,已并入,暂不推荐,0,0
+PCYP_NEW_39043959_04,39043959,Saponaria officinalis,SoCYP72A984,,已并入,暂不推荐,0,0
+PCYP_legacy_00f3ed2d9f,40029908,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_01551f8809,31467032,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0259695417,17872948,Oryza sativa,CYP99A2,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_02da7fbd29,30339834,Crataegus pinnatifida,CYP749A63,A0A4P2PRK0,分层保留,物种未精确命中,0,0
+PCYP_legacy_03fa222987,23620594,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_04995e6b90,28165039,Aquilegia coerulea,CYP716A110,,分层保留,物种未精确命中,0,0
+PCYP_legacy_066afffaf2,16369540,Oryza sativa,CYP90B2,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_06fd153d24,30582769,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_082de97451,19635410,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_083872fa8f,39963051,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_08c848139e,16369540,Oryza sativa,CYP90B2,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_09c5d77159,36815048,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_09e00b77ba,29602787,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0a006bc0d0,11437378,Arabidopsis thaliana,CYP51G1,,分层保留,候选待核,1,1
+PCYP_legacy_0a37f7b0e8,29186777,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0a3c8192cd,33082970,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0a3ea5a9bc,29881687,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0a51262bc8,40056075,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0b682d91b1,20843794,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0c357358fd,30967567,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0c566bdede,17102129,Nicotiana tomentosiformis,CYP82E4,,分层保留,物种未精确命中,0,0
+PCYP_legacy_0ca350f20e,27662898,Zea mays,CYP92C5,,分层保留,物种未精确命中,0,0
+PCYP_legacy_0df6f33047,36805479,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0e1ac97bb3,1732208,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0e1cf0f16c,26246267,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0e50c5d50c,27296645,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0e7d331f75,17573535,Arabidopsis thaliana,CYP71A13,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_0ea697eb62,29881687,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0eb2816ec9,26903528,Siraitia grosvenorii,CYP87D18,,分层保留,物种未精确命中,0,0
+PCYP_legacy_0f04ad461c,20843794,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_0faf81d9c2,37467272,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_10036dba1d,22846333,Oryza sativa,CYP90D2,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_106216e1a6,40029908,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_1119bd6714,26583022,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_122cd005af,21175892,Oryza sativa,CYP99A3,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_12eba557b1,25829465,Thuja plicata,CYP750B1,,分层保留,物种未精确命中,0,0
+PCYP_legacy_1397305d39,27272333,Jatropha curcas,CYP726A20,,分层保留,物种未精确命中,0,0
+PCYP_legacy_149ec46c74,17905887,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_14a532d521,34946155,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_14ca8fb366,39979323,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_152251964b,35287355,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_15f6d99d92,42244660,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_16000392d9,26903528,Siraitia grosvenorii,CYP87D18,,分层保留,物种未精确命中,0,0
+PCYP_legacy_16b70b7530,36815048,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_185a3b941a,9601090,Vicia sativa,CYP94A1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_1894a60ad0,15271351,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_19412e59d7,40435688,Aralia elata,CYP716A433,,分层保留,物种未精确命中,0,0
+PCYP_legacy_198496708d,9601090,Vicia sativa,CYP94A1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_1bc24e41c7,31208248,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_1c563fd827,11463295,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_1c65217b5d,27017303,Ajuga reptans,CYP71D443,,分层保留,物种未精确命中,0,0
+PCYP_legacy_1c8306c871,40029908,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_1d2cb22993,41295173,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_1ddd3b0243,29758164,Helianthus annuus,CYP71DD6,,分层保留,物种未精确命中,0,0
+PCYP_legacy_1e56d6afd6,40029908,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_1fdd51a6b2,11472927,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_2068c9e2bb,39032655,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_20c88ff96d,26817843,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_20e32814e8,36743583,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_21210f4d74,9601090,Vicia sativa,CYP94A1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_21e75cc019,30297456,Eucalyptus cladocalyx,CYP706C55,,分层保留,物种未精确命中,0,0
+PCYP_legacy_22d372e97b,28763022,Camellia sinensis,,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_23b752bc77,37007471,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_23daac8178,29086444,Inula hupehensis,CYP71BL6,,分层保留,物种未精确命中,0,0
+PCYP_legacy_241c469e96,23978092,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_24e38de37e,35476217,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_24f9ee58ed,12810855,Nicotiana tabacum,CYP51,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_25241a7351,25724638,Arabidopsis thaliana,CYP705A1,,隔离待核,暂不推荐,0,0
+PCYP_legacy_262c51ac6b,36815048,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_266d8d38d8,32699417,Gloriosa superba,CYP71FB1,A0A7D5Q3W9,外部支持,暂不推荐,0,0
+PCYP_legacy_267b9f463f,15016564,Capsicum chinense,CYP92A,,分层保留,物种未精确命中,0,0
+PCYP_legacy_275c55cb26,22846333,Oryza sativa,CYP90D3,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_2822918d2e,31923187,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_29102e0a2b,11943155,Lithospermum erythrorhizon,CYP98A6,Q8GSQ6,外部支持,暂不推荐,0,0
+PCYP_legacy_29a4541360,34600534,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_29fd756b3f,30030374,Tabernanthe iboga,I10H,,分层保留,物种未精确命中,0,0
+PCYP_legacy_2a3d22e845,29728383,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_2a953d41c6,28258968,Persicaria hydropiper,CYP76AJ1,,分层保留,物种未精确命中,0,0
+PCYP_legacy_2b71195d0b,36362105,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_2ca7e1c4f2,40435688,Aralia elata,CYP716A433,,分层保留,物种未精确命中,0,0
+PCYP_legacy_2d28521bf7,34827706,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_2e7c003720,20843794,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_2f0bdec6a0,20843794,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_2f3fd422dd,23416995,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3051e9f973,29186777,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_30f818f734,10430877,Liquidambar styraciflua,CAld5H,,分层保留,物种未精确命中,0,0
+PCYP_legacy_31cd52d2f8,10567704,Petunia hybrida,CYP75A1,,分层保留,物种未精确命中,0,0
+PCYP_legacy_32875ffcc8,18787124,Parthenium argentatum,CYP74A2,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_329e410588,33728922,Arnebia euchroma,DSH1,A0A8A6LLE0,分层保留,物种未精确命中,0,0
+PCYP_legacy_32ec6ae0ce,27272333,Jatropha curcas,CYP726A35,,分层保留,物种未精确命中,0,0
+PCYP_legacy_331aaeea7b,11472927,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_336b76aa03,39569755,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_33a35ab323,9235894,Zea mays,CYP71C1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_33c27efbee,22846333,Oryza sativa,CYP90D2,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_346c0ee1e6,34264303,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_354bf1a318,39951519,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_35573d8fb7,39963051,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3680adb2b1,40029908,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_37cd26ad26,17085514,Nicotiana tabacum,CYP74D3,,分层保留,未通过试筛条件,0,0
+PCYP_legacy_380b4db026,27272333,Jatropha curcas,CYP726A35,,撤销留档,暂不推荐,0,0
+PCYP_legacy_3afab96f2e,40029908,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_3b02d39ef7,35670759,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3b0df7c357,15629944,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3b6fb2cc63,11358528,Nicotiana tabacum,CYP94A5,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_3c37743ad1,39979323,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3c7769f832,42216500,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3c995a848f,39569755,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3ca85830d9,40435688,Aralia elata,CYP716A433,,分层保留,物种未精确命中,0,0
+PCYP_legacy_3cabd0fec2,16612385,Artemisia annua,CPR1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_3cfbfd5b15,30339834,Crataegus pinnatifida,CYP716C49,,外部支持,暂不推荐,0,0
+PCYP_legacy_3d008a3970,35581314,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3df07ac862,33082970,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3e91296267,23978092,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3ef6aa6bb5,39589357,Chlamydomonas reinhardtii,CYP09,,分层保留,物种未精确命中,0,0
+PCYP_legacy_3f51e915f3,29881685,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_3f964161e0,20520714,Ectocarpus siliculosus,CYP5164B1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_3fad1ad699,30469317,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_40e8a459ad,22846333,Oryza sativa,CYP90D3,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_420d445388,34712837,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_42e39fc2cf,31923187,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_42e42f844f,19933331,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_42fb1e3be6,30810776,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_432ee4c081,17872948,Oryza sativa,CYP99A3,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_43e8bb01aa,37932529,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_445f06fa7f,29086444,Inula hupehensis,CYP71BL6,,分层保留,物种未精确命中,0,0
+PCYP_legacy_44a8e14b02,36043399,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_455bbe2857,36204203,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_458bce6256,39190181,Salvia miltiorrhiza,CYP7176,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_45dd6b535b,11299372,Cichorium intybus,CiGAO,,隔离待核,暂不推荐,0,0
+PCYP_legacy_462e02423b,21144838,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_474a56b502,23416995,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_4789ca513e,9214775,Catharanthus roseus,CPR,Q05001,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_478cc03aee,41469473,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_478e507c27,40435688,Aralia elata,CYP716A296,,分层保留,物种未精确命中,0,0
+PCYP_legacy_48039acb11,20148030,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_493ed24fa1,39979323,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_494865c053,22846333,Oryza sativa,CYP90D2,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_499095d996,39252390,Camptotheca acuminata,CYP72A729,,分层保留,物种未精确命中,0,0
+PCYP_legacy_49a3a8c105,33202900,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_4a637a0311,34827706,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_4aded5b7a0,9601090,Vicia sativa,CYP94A1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_4bf30fdb0e,20132953,Glycine max,CYP93B16,,分层保留,候选待核,1,1
+PCYP_legacy_4c6dee6a90,40029908,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_4ca1ce5ae2,31309269,Rosmarinus officinalis,CYP716A155,,分层保留,物种未精确命中,0,0
+PCYP_legacy_4d173cd681,23342093,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_4da9ab46dd,35235057,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_4e7e752818,40435688,Aralia elata,CYP716A296,,分层保留,物种未精确命中,0,0
+PCYP_legacy_4eff15f974,23416995,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_4f2060edad,36743583,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_4f2a7c82bb,24513861,Papaver somniferum,CYP719A25,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_5041bc20bb,9864343,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_518090d8aa,19098286,Pastinaca sativa,CYP71AJ4,,分层保留,物种未精确命中,0,0
+PCYP_legacy_519d6b8687,10567704,Eustoma exaltatum,CYP75A7,,分层保留,物种未精确命中,0,0
+PCYP_legacy_51f4d31a2a,40435688,Aralia elata,CYP716A296,,分层保留,物种未精确命中,0,0
+PCYP_legacy_52398465bd,21115006,Cichorium intybus,CYP71AV8,E1B2Z9,分层保留,物种未精确命中,0,0
+PCYP_legacy_53dd41fb84,14749523,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_546523e31d,11396930,Mentha piperita,CYP71A500,,隔离待核,暂不推荐,0,0
+PCYP_legacy_5494c315e7,36815048,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_54cc20cbdc,26817843,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_554ffca20b,41615816,Ficus microcarpa,CYP716A520,,分层保留,物种未精确命中,0,0
+PCYP_legacy_558631256d,36805479,Nelumbo nucifera,CYP80Q1,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_55c2f047bd,11472927,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_5726f203af,17250743,Eschscholzia californica,CYP719A3,,分层保留,物种未精确命中,0,0
+PCYP_legacy_57a5d112f4,28012567,Eleutherococcus senticosus,CYP716A244,A0A1P8W705,分层保留,物种未精确命中,0,0
+PCYP_legacy_57f289e51c,39595983,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_58002935a7,25502595,Ricinus communis,CYP726A14,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_5822e0b087,23416995,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_58e9e579bd,27272333,Jatropha curcas,CYP726A20,,撤销留档,暂不推荐,0,0
+PCYP_legacy_5a5a51dcc4,1732208,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_5a6f78b39a,25335755,Populus trichocarpa,CYP71B40v3,,分层保留,物种未精确命中,0,0
+PCYP_legacy_5a72b88cf4,20889498,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_5ade07f9f0,25631288,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_5bb607a863,30513965,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_5c0f4a4e40,28654178,Rauvolfia serpentina,CYP82S18,,分层保留,物种未精确命中,0,0
+PCYP_legacy_5c93324c5a,33424788,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_5d25101ba9,8416893,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_5ecb3eab6a,8380416,Berberis stolonifera,CYP80A1,,隔离待核,暂不推荐,0,0
+PCYP_legacy_5fb6610b10,34264303,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_60722fa5ad,14599518,Mentha gracilis,CYP71D18,,分层保留,物种未精确命中,0,0
+PCYP_legacy_61363788b6,27296645,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_62bf711f0d,35046016,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_632df83645,16291670,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_634ba9041f,41615816,Ficus microcarpa,CYP716A520,,分层保留,物种未精确命中,0,0
+PCYP_legacy_63a0f9e489,35581314,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6423bdadcf,24099172,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_642da44bb4,18234666,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_644d5c6a55,30166436,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6476b16605,23416995,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_64d0de154b,37186600,Glycine max,GmC4H14,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_65ec92c83a,29196293,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_65f5c396bd,15629944,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6756865417,41295173,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_6792cee5cf,24843076,Oryza sativa,CYP93G1,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_67a61d2545,23053415,Oryza sativa,CPR1,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_689c07b91f,28763022,Camellia sinensis,,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_68f47e19f1,25502595,Ricinus communis,CYP726A14,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_6932a77ca9,23118227,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6968d24124,9601090,Vicia sativa,CYP94A1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_6999628bec,14599518,Mentha gracilis,CYP71D95,,分层保留,物种未精确命中,0,0
+PCYP_legacy_69f144128c,40751773,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6aefff9164,31923187,Oryza sativa,OsKO1,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_6b253b9672,28667013,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6cc9eb62f0,31309269,Rosmarinus officinalis,CYP716A155,,分层保留,物种未精确命中,0,0
+PCYP_legacy_6d77dfd621,39524411,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6dc80b2fbd,17213671,Petunia hybrida,CYP76B9,,分层保留,物种未精确命中,0,0
+PCYP_legacy_6dce2cb76a,31437318,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6e2fe7a82a,8756596,Arabidopsis thaliana,CYP74A,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_6e6dca23ae,37286363,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6ed561b905,22547618,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6f1e075426,33728922,Arnebia euchroma,DSH2,A0A8A6LE54,分层保留,物种未精确命中,0,0
+PCYP_legacy_6fd41d4688,37186600,Glycine max,GmC4H20,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_6fe457d228,26847395,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_6fe742c6d9,39963051,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_710e000e19,36411834,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_7178177cfb,26817843,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_7209b590ff,12351158,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_7273737013,24798002,Oryza sativa,CYP703A3,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_73f46707f6,37812727,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_74149f51e5,42083269,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_74a5a77655,27662898,Zea mays,CYP92C5,,隔离待核,暂不推荐,0,0
+PCYP_legacy_77c2aad0dd,27662898,Zea mays,CYP92C6,,分层保留,物种未精确命中,0,0
+PCYP_legacy_77c9ccbb85,31324795,Paris polyphylla,CYP90G4,,分层保留,物种未精确命中,0,0
+PCYP_legacy_77de2bbdd3,36805479,Nelumbo nucifera,CYP80Q2,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_78512bb67a,21364326,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_785f222f5c,31788712,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_7988bca4a1,36045295,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_7ae9a3debf,41615816,Ficus microcarpa,CYP716A520,,分层保留,物种未精确命中,0,0
+PCYP_legacy_7b8e518df8,9601090,Vicia sativa,CYP94A1,,分层保留,物种未精确命中,0,0
+PCYP_legacy_7bc5fe0a8e,39963051,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_7c5168919d,41473153,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_7e656f005c,16369540,Oryza sativa,CYP90B2,,隔离待核,暂不推荐,0,0
+PCYP_legacy_7e6d20034e,29255253,Sesamum indicum,CYP92B14,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_7eb03d9a87,22952225,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_7eed55b23d,38712793,Taxus x,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_7f3d1cc4c1,32077051,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_8065a8e6b4,32290339,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_808758b7b3,26817843,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_818a97d771,29255253,Sesamum indicum,CYP92B14,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_8331b25c0c,24220631,Populus trichocarpa,CYP79D6,,分层保留,物种未精确命中,0,0
+PCYP_legacy_83e3d51c28,23261061,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_852823a8e1,39522159,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_85bc87ba05,29186777,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_85ce3b20f7,28196976,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_8609aa103c,9720921,Glycine max,CYP93A1,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_860a1b8c6c,23416995,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_86106286de,41295173,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_8677970f86,9601090,Vicia sativa,CYP94A1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_87c8aa0afd,23716060,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_88e8e22ee6,36313313,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_8962e43b35,36066305,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_8afd6b53ca,17250743,Eschscholzia californica,CYP719A3,,分层保留,物种未精确命中,0,0
+PCYP_legacy_8b592bc4f0,22952225,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_8bb3a36ba0,20520714,Ectocarpus siliculosus,CYP5164B1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_8c21e9975e,23118227,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_8d5c14bc11,30810776,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_8e20359efc,39963051,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_8e330c1ffc,18234666,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_8e73172c01,26246267,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_8f34f4bf95,24530525,Callitropsis nootkatensis,CYP706M1,V9N2L5,分层保留,物种未精确命中,0,0
+PCYP_legacy_8f403546eb,17213671,Petunia hybrida,CYP76B9,,隔离待核,暂不推荐,0,0
+PCYP_legacy_8f415bde5b,11696374,Solanum tuberosum,CYP74D2,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_8f8af6d695,26847395,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_90c0d764de,17905887,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_91663d2772,15705958,Oryza sativa,CYP724B1,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_917c177377,17250743,Eschscholzia californica,CYP719A3,,分层保留,物种未精确命中,0,0
+PCYP_legacy_919fc74fc2,39569755,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_922cc466fe,19098286,Apium graveolens,CYP71AJ2,,分层保留,物种未精确命中,0,0
+PCYP_legacy_92cbdb74e3,31324795,Trigonella foenum,CYP90B50,,分层保留,物种未精确命中,0,0
+PCYP_legacy_946a6c3b8f,31309269,Rosmarinus officinalis,CYP716A155,,分层保留,物种未精确命中,0,0
+PCYP_legacy_961a58b4ac,35476217,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_9644848c2b,30498024,Arnebia euchroma,CYP76B74,A0A3Q9R4N5,分层保留,物种未精确命中,0,0
+PCYP_legacy_96ae32047e,37467272,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_96e74b2bc4,15710611,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_979dc57364,29086444,Inula hupehensis,CYP71BL6,,隔离待核,暂不推荐,0,0
+PCYP_legacy_97d5cad39f,16024588,Arabidopsis thaliana,CYP85A2,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_985aea3f3c,37467272,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_986078c158,21115006,Cichorium intybus,CYP71AV8,E1B2Z9,分层保留,物种未精确命中,0,0
+PCYP_legacy_98ba4a6e8c,27296645,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_98e55d44fe,28165039,Platycodon grandiflorus,CYP716A141,,分层保留,物种未精确命中,0,0
+PCYP_legacy_99fb173d6b,37186600,Glycine max,GmC4H2,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_9b5c5cab3b,23978092,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_9bcedc76d5,30693007,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_9c093573c9,22952225,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_9c1436c898,23118227,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_9c2c3667f3,24104568,Catharanthus roseus,CYP72C,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_9c74100a5a,16720272,Hyoscyamus niger,CYP80F1,,分层保留,物种未精确命中,0,0
+PCYP_legacy_9ced0b1b12,27338341,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_9cf9b828ee,25430763,Cucumis sativus,CYP88L2,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_9d3a48dacd,35476217,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_9d8d98e215,32332088,Sorghum bicolor,CPR,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_9db0b050cb,31009114,Catharanthus roseus,CYP71BJ1,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_9dce093871,30268044,Paris polyphylla,CYP90B27,,分层保留,物种未精确命中,0,0
+PCYP_legacy_9e2c1edf6d,26928800,Fallopia sachalinensis,CYP71AT96,A0A140JTH9,分层保留,物种未精确命中,0,0
+PCYP_legacy_9e3dff31d1,30759214,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_9ec95b75d9,22846333,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_9f234ab74d,34712837,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_a04dc53560,17213671,Petunia hybrida,CYP76B9,,分层保留,物种未精确命中,0,0
+PCYP_legacy_a1c65432a7,22846333,Oryza sativa,CYP90D3,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_a1ef74a673,40269101,Angelica sinensis,CYP736A,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_a2ed4187c2,28763022,Camellia sinensis,,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_a303e7bee0,22952225,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_a3b64233e0,10859201,Solanum lycopersicum,AOS2,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_a683bd22d6,8756596,Arabidopsis thaliana,CYP74A,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_a9f2fbb7a0,42391646,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_aa7971e18e,23335967,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_ab00795336,40435688,Aralia elata,CYP716A354,,分层保留,物种未精确命中,0,0
+PCYP_legacy_ab64311034,11463295,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_ac88f16a9d,22846333,Oryza sativa,CYP90D3,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_ad4c5e27c1,1732208,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_ad8e3c5873,11943155,Lithospermum erythrorhizon,CYP98A6,,分层保留,物种未精确命中,0,0
+PCYP_legacy_adba1487de,25829465,Thuja plicata,CYP76AA25,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_ae309345f7,41150740,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_ae5d07b61f,37467272,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_af489484a8,40029908,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_af6c71aa24,30339834,Crataegus pinnatifida,CYP716C49,,分层保留,物种未精确命中,0,0
+PCYP_legacy_af7ed3ebd3,23716060,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_afd9cf35f6,24009336,Arabidopsis thaliana,CYP714A2,Q6NKZ8,外部支持,暂不推荐,0,0
+PCYP_legacy_b0efa989a1,40029908,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_b14b17005e,25335755,Populus trichocarpa,CYP71B41v2,,分层保留,物种未精确命中,0,0
+PCYP_legacy_b17911bd61,22846333,Oryza sativa,CYP90D2,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_b1ad79286d,20889498,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b20bd8fae6,29881687,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b2e211083e,24104568,Catharanthus roseus,CYP72C,,隔离待核,暂不推荐,0,0
+PCYP_legacy_b33be8cdda,26215140,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b34ea9d9ad,39524739,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b3606dd587,23342093,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_b3d534fa90,28165039,Centella asiatica,CYP716A86,,分层保留,物种未精确命中,0,0
+PCYP_legacy_b4157be246,40029908,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b4236b22ce,7479795,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b474234f6f,32899410,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b63455ae36,36743583,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b6a41da7bb,34022922,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b6e5197d81,27200002,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b727fee4ff,24009336,Arabidopsis thaliana,CYP714A1,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_b7322dd99f,23053415,Oryza sativa,CPR3,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_b816c2cc7d,19846552,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_b925fbd6af,21985968,Oryza sativa,CYP71Z6,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_b97c85e9b5,16169959,Solanum chacoense,CYP51G1,Q673E9,外部支持,暂不推荐,0,0
+PCYP_legacy_b9d4fbdd09,40435688,Aralia elata,CYP716A354,,分层保留,物种未精确命中,0,0
+PCYP_legacy_baba9ba9e9,23716060,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_bb2621cf9a,31923187,Oryza sativa,OsKO1,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_bc2088eadd,34439873,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_bc208c541a,26215140,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_bca2d3ec11,15240257,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_be652e2e22,30030374,Tabernanthe iboga,I10H,,分层保留,物种未精确命中,0,0
+PCYP_legacy_bf37a9ba89,26972831,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_bf91bd2683,36743583,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c030e0d8e4,22547618,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c13cc3dcb5,9601090,Vicia sativa,CYP94A1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_c145ac33c3,14605216,Arabidopsis thaliana,CYP734A1,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_c15687fbf7,23416995,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c19100990f,35476217,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c1db65ddcd,26082402,Oryza sativa,CYP75B4,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_c1dd6820b0,20843794,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c24dc64117,14605216,Arabidopsis thaliana,CYP734A1,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_c25f7fb093,36362105,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c284cd6a50,39032655,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c36287afae,30171007,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c418eb67c5,31009114,Catharanthus roseus,V19H,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_c483e96e58,22846333,Oryza sativa,CYP90D2,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_c5b18484fe,26030746,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c5e594834b,30759214,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c6ab916269,29081786,Tripterygium wilfordii,TwKO,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_c745b205f0,27338341,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c85feba7d8,26972831,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c86d5b063b,23118227,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c88d56825c,9990098,Solanum lycopersicum,DWARF (tomato CYP85A1),,分层保留,无明确标识匹配,0,0
+PCYP_legacy_c8d9633a0d,26970512,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c9914020e2,35859988,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_c9d14911fa,26903528,Siraitia grosvenorii,CYP87D18,,分层保留,物种未精确命中,0,0
+PCYP_legacy_ca31057599,23978092,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_ccb5302860,36830734,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_cdc7e39b27,29186777,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_cf8c5501fb,31309269,Rosmarinus officinalis,CYP716A155,,分层保留,物种未精确命中,0,0
+PCYP_legacy_d02dce7336,11472927,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d09e391cfa,11889110,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d0ef8a5a7c,18787124,Parthenium argentatum,CYP74A2,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_d11510b3c3,34439873,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d1d0346055,40029908,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d249423119,9500987,Arabidopsis thaliana,CYP86A1,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_d32294aba3,25502595,Ricinus communis,CYP726A14,B9RHW4,外部支持,无明确标识匹配,0,0
+PCYP_legacy_d3658fd494,30339834,Crataegus pinnatifida,CYP716C49,,外部支持,暂不推荐,0,0
+PCYP_legacy_d407cd67e4,21450689,Solanum lycopersicum,CYP97A29,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_d41fb78cc3,40029908,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_d53549253a,34263356,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d5374dabe4,18234666,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d594cbc5e8,39524411,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d5fd2e1eaf,2241905,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d6e9207628,21450689,Solanum lycopersicum,CYP97C11,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_d71c01f697,29232922,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d755541a64,11463295,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d7bb519fa6,22547618,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d843441554,35476217,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d94a2f0c94,17102129,Nicotiana tomentosiformis,CYP82E3,,分层保留,物种未精确命中,0,0
+PCYP_legacy_d95ffc5ba9,24530525,Callitropsis nootkatensis,CYP706M1,V9N2L5,分层保留,物种未精确命中,0,0
+PCYP_legacy_d9bba5ac12,26847395,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_d9e70762c4,16369540,Oryza sativa,CYP90B2,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_da5f1c7dcf,35085556,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_db2263a45b,21876149,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_db53a8c9c0,22846333,Oryza sativa,CYP90D3,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_dbe3d13712,30810776,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_dc2848724a,38098787,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_dc4773ef87,32332088,Sorghum bicolor,CYP73A33,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_dcdbc45e29,35476217,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_ddf35c09e3,15710611,Solanum lycopersicum,CYP85A3,,隔离待核,候选待核,1,1
+PCYP_legacy_de20a7caf5,34827706,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_de6ba4dba9,34263356,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_df15cd62ec,30405138,Tanacetum parthenium,TpKLS,,分层保留,物种未精确命中,0,0
+PCYP_legacy_e0a07fbd19,34827706,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_e0b969da13,35296652,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_e2977902fb,35476217,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_e36585a5a2,8416893,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_e515be7204,30810776,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_e51612f176,34712837,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_e6a19d0711,40435688,Aralia elata,CYP716A355,,分层保留,物种未精确命中,0,0
+PCYP_legacy_e7014719b8,33255720,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_e731f64d01,33145893,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_e7be9f8fb0,30810776,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_e85d6702ba,30171007,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_e9212c779c,23053415,Oryza sativa,CPR2,,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_e931c73131,18230623,Coptis japonica,CYP80G2,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_e9644c4a7b,40435688,Aralia elata,CYP716A354,,分层保留,物种未精确命中,0,0
+PCYP_legacy_e9870cab1f,28012567,Eleutherococcus senticosus,CYP716A244,A0A1P8W705,分层保留,物种未精确命中,0,0
+PCYP_legacy_ea7b08342a,20699011,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_eae48d7830,26972831,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_eb1a9104be,9601090,Vicia sativa,CYP94A1,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_ec8f8d74e9,37467272,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_ed52989765,38712793,Taxus x,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_ee1d5264a3,35085556,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_ee49b396cd,37932529,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_eee9cf128a,40029908,,,,隔离待核,暂不推荐,0,0
+PCYP_legacy_f02a159ec3,30171007,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_f0cd512a91,30759214,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_f22a997ccd,23416995,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_f263739bf7,19098286,Pastinaca sativa,CYP71AJ3,,分层保留,物种未精确命中,0,0
+PCYP_legacy_f267021127,29950589,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_f27b22afb5,24513861,Papaver somniferum,CYP719A20,D3JXF8,隔离待核,无明确标识匹配,0,0
+PCYP_legacy_f4486b1f2b,38712793,Taxus x,CYP725A,,隔离待核,物种未精确命中,0,0
+PCYP_legacy_f536f7846f,26817843,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_f5fd4b6c64,28165039,Platycodon grandiflorus,CYP716A140,,分层保留,物种未精确命中,0,0
+PCYP_legacy_f6327937fc,16024588,Arabidopsis thaliana,CYP85A2,,分层保留,无明确标识匹配,0,0
+PCYP_legacy_f880b8a47e,35085556,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_f8ef89b398,36805479,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_f92142db5f,28165039,Centella asiatica,CYP716A83,,分层保留,物种未精确命中,0,0
+PCYP_legacy_f9a71e4519,25631288,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_fa5ddeca9d,29881685,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_fd08fd7b7b,20801466,Gossypium arboreum,CYP706B1,,隔离待核,暂不推荐,0,0
+PCYP_legacy_fd21bc247b,39979323,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_fd24111b5a,9990098,Solanum lycopersicum,DWARF (tomato CYP85A1),,分层保留,无明确标识匹配,0,0
+PCYP_legacy_fd603fbf46,23416995,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_fdd0fd271a,23978092,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_fe872015a8,11463295,,,,隔离待核,物种缺失,0,0
+PCYP_legacy_ff2e07bd47,26583022,,,,隔离待核,物种缺失,0,0

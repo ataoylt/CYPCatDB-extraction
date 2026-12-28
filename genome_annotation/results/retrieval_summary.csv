@@ -1,0 +1,4 @@
+subset,records,distinct_targets,returned,top1,top3,top5,distinct_targets_top5
+all,1007,400,38,32,36,36,18
+available,354,122,36,32,36,36,18
+returned,38,20,38,32,36,36,18

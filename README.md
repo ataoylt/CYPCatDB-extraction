@@ -52,3 +52,7 @@ The manuscript tables use the CYPCatDB database (2,894 source records; 911 uniqu
 ## License
 
 MIT. See `LICENSE`.
+
+## Genome annotation and candidate retrieval
+
+[Plant proteome screening and Figure S3 data](genome_annotation/) include the archived hits, 23,662 distinct candidate sequences, linkage tables and masked evaluation code. Candidate links are provisional.
