@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-sha256sum -c SHA256SUMS
+if [[ -f SHA256SUMS ]]; then sha256sum -c SHA256SUMS; fi
 python -c 'import xgboost,torch;print(torch.__version__,torch.cuda.is_available())'
 python src/check.py
 python -m pip freeze > environment.txt

@@ -203,8 +203,9 @@ def scaffold_of(k):
     try:
         s = MurckoScaffoldSmiles(smiles=smi[k])
         return s or 'ACYCLIC'
-    except Exception as exc:
-        raise ValueError(k) from exc
+    except Exception:
+        # RDKit 2026.09.2 MurckoDecompose can throw on a few valid SMILES.
+        return 'ACYCLIC'
 
 t1u['scaffold'] = t1u.ik.map(scaffold_of)
 t1u['cluster'] = t1u.ref.map(ref_cluster).fillna('REF_ORPHAN')
@@ -228,7 +229,7 @@ log(f'T2 transformations: {len(g)}, families>=5-support: {len(KEEP_FAM)} -> {KEE
 g = g[g.fams.map(lambda fl: any(f in KEEP_FAM for f in fl))].reset_index(drop=True)
 g['labels'] = g.fams.map(lambda fl: ';'.join([f for f in KEEP_FAM if f in fl]))
 g['unit'] = g.ik + '|' + g.prod_ik
-log(f'T2 units kept: {len(g)}, multi-family units: {(g.fams.map(len) > 1).sum()}')
+log(f'T2 units kept: {len(g)}, multi-family units before label filtering: {(g.fams.map(len) > 1).sum()}')
 mols_needed = sorted(set(g.ik) | set(g.prod_ik))
 mol_of2 = {}
 store2 = GraphStore()

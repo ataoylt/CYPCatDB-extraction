@@ -1,23 +1,32 @@
 id	reason	atoms
 PCYP_EVT_007036d4d2174b22	ok	[1]
 PCYP_EVT_00cb82ebbc15cc66	ok	[8]
+PCYP_EVT_01526da5cef8b219	site_ambiguity	
+PCYP_EVT_01ac7de00a3207f9	site_ambiguity	
 PCYP_EVT_01b38608c4e07e09	ok	[1]
 PCYP_EVT_01fb2a455b44ed87	ok	[14]
 PCYP_EVT_0288f72c4a0209b1	ok	[6]
+PCYP_EVT_03fa8428eddbfc49	ok	[7]
 PCYP_EVT_040c81b38c40c597	ambiguous_mapping	
 PCYP_EVT_04bd0e235e8e4bf4	site_ambiguity	
+PCYP_EVT_04f173882f7b1657	ok	[9]
 PCYP_EVT_0519010abca028da	ok	[11]
 PCYP_EVT_0583ae723bad9b47	ok	[1]
 PCYP_EVT_0685b4fc18238491	site_ambiguity	
 PCYP_EVT_069dbb2956017634	site_ambiguity	
+PCYP_EVT_07a174f392455aa2	ok	[4]
 PCYP_EVT_07b9f09c2c162a84	site_ambiguity	
+PCYP_EVT_081a02ef68041912	ok	[7, 10, 17]
+PCYP_EVT_08474fe903ea052d	ok	[15]
 PCYP_EVT_0871734940df341e	site_ambiguity	
 PCYP_EVT_08ff503b30d7fab2	site_ambiguity	
+PCYP_EVT_0913d1ce4f30e394	ambiguous_mapping	
 PCYP_EVT_0919c72a6929088e	ok	[4]
 PCYP_EVT_0930093a1302ec80	ok	[19]
 PCYP_EVT_096642c9329e8321	ambiguous_mapping	
 PCYP_EVT_09cba5978d20c5d3	ok	[4]
 PCYP_EVT_0a092253e2fa1d71	ok	[18]
+PCYP_EVT_0a19412cfb16c4a3	ok	[4]
 PCYP_EVT_0ad3868cf99000e7	ok	[1, 2]
 PCYP_EVT_0b36a443c76c07cb	site_ambiguity	
 PCYP_EVT_0b687b6cbdaf836b	ok	[5]
@@ -30,6 +39,7 @@ PCYP_EVT_0d3378105d819541	site_ambiguity
 PCYP_EVT_0f015993612fa0ec	ok	[1]
 PCYP_EVT_0f3c123c4e164d3e	ok	[7]
 PCYP_EVT_0fcd9e4ebb7d2712	ok	[7]
+PCYP_EVT_1017a232b834e3ab	site_ambiguity	
 PCYP_EVT_10b9807fba28ca0d	ok	[14]
 PCYP_EVT_10ceb237e6020b4b	ok	[7]
 PCYP_EVT_110f72d42f01495f	ok	[11]
@@ -37,17 +47,23 @@ PCYP_EVT_11bfcce77b9d52c5	ok	[6]
 PCYP_EVT_11c57018a98a34f9	ok	[2]
 PCYP_EVT_120ba862f6f61c45	ok	[2, 3]
 PCYP_EVT_12ac57b13cca7d17	site_ambiguity	
+PCYP_EVT_12b82510a8beff6c	ok	[8]
 PCYP_EVT_147c7a5c80fcf1be	site_ambiguity	
 PCYP_EVT_1497dda15f956f8d	ok	[11]
 PCYP_EVT_14c1e5b03ee3fe85	ok	[3]
 PCYP_EVT_1543600e7e2dd7e9	site_ambiguity	
+PCYP_EVT_163ffbd5c19a27ea	ok	[3, 4, 8, 20, 21]
 PCYP_EVT_1749833ecdb4d88c	ok	[13]
+PCYP_EVT_17681e7b0586a404	ok	[7, 10, 17]
 PCYP_EVT_1826941871e3d112	site_ambiguity	
+PCYP_EVT_182f8486d3cd3ad3	ok	[9]
 PCYP_EVT_185c0fd9fe1828f1	ok	[7]
+PCYP_EVT_19e86f617770373b	ok	[25]
 PCYP_EVT_1a4b1958594dd8d1	ok	[21]
 PCYP_EVT_1ac6f34e344de602	ok	[6]
 PCYP_EVT_1b39e6e89f234730	ok	[6]
 PCYP_EVT_1c81ba7e2fec619e	ok	[2, 3]
+PCYP_EVT_1caf4585adffbe3f	ok	[7]
 PCYP_EVT_1cd701cb18342a28	site_ambiguity	
 PCYP_EVT_1cec51aedcd0cb0e	ok	[15]
 PCYP_EVT_1ebd05506beb5e26	site_ambiguity	
@@ -64,13 +80,21 @@ PCYP_EVT_241f99f6d5965cbe	ok	[1, 2, 9, 10, 11, 16]
 PCYP_EVT_2480906fb3d70d0c	ok	[6]
 PCYP_EVT_24cc432015807d10	site_ambiguity	
 PCYP_EVT_2503d821acb5011a	site_ambiguity	
+PCYP_EVT_2631d7f8283bf917	site_ambiguity	
 PCYP_EVT_265172fced0f94d0	site_ambiguity	
+PCYP_EVT_26926da7ed92fc24	ok	[6, 7]
+PCYP_EVT_283de6cf284686fc	ok	[2]
+PCYP_EVT_28c8396dfb223569	ok	[2]
 PCYP_EVT_2995cdc02f31f3e5	ok	[7]
+PCYP_EVT_299e45347683499b	ok	[6]
+PCYP_EVT_2b12c7741a870088	ambiguous_mapping	
 PCYP_EVT_2b3816dbfea00cc8	ok	[20]
 PCYP_EVT_2b8c26ad589f0547	ok	[20]
 PCYP_EVT_2ba610e0f30eb12e	site_ambiguity	
+PCYP_EVT_2bbeba7374d1bfe8	ok	[1, 2, 6, 9, 10, 11, 13, 15, 16]
 PCYP_EVT_2bd6febb768fb80e	ok	[8]
 PCYP_EVT_2c13cca68b333ff9	site_ambiguity	
+PCYP_EVT_2c3ba54130814a64	ok	[4]
 PCYP_EVT_2df1a77cf3bf0296	ok	[1, 2, 6, 9, 10, 11, 13, 15, 16]
 PCYP_EVT_2e0d8dbf24cb7c9c	ok	[6]
 PCYP_EVT_2e1ae33150e866d2	ok	[8]
@@ -78,12 +102,16 @@ PCYP_EVT_2e1cc33df4f39770	ok	[1]
 PCYP_EVT_2e32108b5b359852	ok	[12]
 PCYP_EVT_2e6fcbabf1b12b5a	ok	[13]
 PCYP_EVT_2e7b8301d47d5681	ok	[4]
+PCYP_EVT_2e95c8d4ac0a665d	ok	[4]
 PCYP_EVT_2ec71382283de235	ok	[23]
+PCYP_EVT_2f5488939e02dc83	ok	[2]
 PCYP_EVT_2f5fce172414feec	ok	[18]
 PCYP_EVT_2f891d4f351a21bd	site_ambiguity	
 PCYP_EVT_2fcc2df550ff5744	ok	[1]
 PCYP_EVT_30c51183fad52d39	ok	[2]
+PCYP_EVT_30fa011a0647956c	ok	[8]
 PCYP_EVT_312d9f43d970e15f	ok	[12]
+PCYP_EVT_31eeeedc85c3cfd9	site_ambiguity	
 PCYP_EVT_31fc2582d9c60a65	ok	[6]
 PCYP_EVT_32153af083587d79	site_ambiguity	
 PCYP_EVT_32608fd8c166e3a9	ambiguous_mapping	
@@ -91,26 +119,34 @@ PCYP_EVT_326909b49ab24acc	ok	[9]
 PCYP_EVT_327d61461e6d9c23	ok	[1]
 PCYP_EVT_329962a77445888d	site_ambiguity	
 PCYP_EVT_32ac25a4ae0642a9	ok	[1]
+PCYP_EVT_34491ad5d1d951bb	ok	[4]
 PCYP_EVT_3457332cacd53dc6	ok	[12]
 PCYP_EVT_348e2ab7e831f2c0	site_ambiguity	
+PCYP_EVT_355a627e97dc8f85	ok	[22]
 PCYP_EVT_35c9597dc4f8b88e	ok	[7]
 PCYP_EVT_3689e99a79c7df69	ok	[10]
+PCYP_EVT_36afbeea0150f177	ok	[7]
 PCYP_EVT_3755f28755234174	site_ambiguity	
+PCYP_EVT_37b2cd72bdf801d0	ok	[0, 5]
+PCYP_EVT_37e1282ac0de0df5	ok	[6]
 PCYP_EVT_38c141fd73bbb23a	site_ambiguity	
 PCYP_EVT_39ed4ab620453ef3	ok	[15]
 PCYP_EVT_3a0f559da7cadc28	site_ambiguity	
+PCYP_EVT_3a156e90889dbf72	site_ambiguity	
 PCYP_EVT_3a3a5b6f2297f4bf	ok	[6]
 PCYP_EVT_3a6729f35ba25af0	ok	[11]
 PCYP_EVT_3add69fc442c253e	ok	[8]
 PCYP_EVT_3b1cf03c96b4cd5b	ok	[1]
 PCYP_EVT_3b382513a97b2174	ambiguous_mapping	
 PCYP_EVT_3b869960f4c3194b	ok	[15]
+PCYP_EVT_3be3d622167183ce	ok	[3, 4, 5, 17, 21]
 PCYP_EVT_3cd4a8593e4fc7cc	ok	[2, 3, 11]
 PCYP_EVT_3d06efc9ccb24caf	ok	[20]
 PCYP_EVT_3d351aa39921854c	ok	[2]
 PCYP_EVT_3d4f792bb4d8965b	site_ambiguity	
 PCYP_EVT_3d820b812ea57217	ok	[21]
 PCYP_EVT_3df52d6ada42347f	ok	[7]
+PCYP_EVT_3df7c61b2f6f8e7c	ok	[6]
 PCYP_EVT_3e050b8170149198	ok	[6]
 PCYP_EVT_3e55547065db162e	ok	[6]
 PCYP_EVT_3ebcaada0dafacb5	ok	[7]
@@ -130,18 +166,22 @@ PCYP_EVT_430c14a04dcaa997	ok	[0]
 PCYP_EVT_439f42bc0947a38a	ok	[11]
 PCYP_EVT_43a5b6c82f581708	ok	[2]
 PCYP_EVT_43c144b4a3b07919	ok	[9]
+PCYP_EVT_43e5f935667bb5f0	ok	[6]
 PCYP_EVT_43eee33f810ae095	ok	[1]
 PCYP_EVT_44306ec094d92e5e	site_ambiguity	
 PCYP_EVT_443602362f2034a0	ok	[18]
+PCYP_EVT_44ba45ec1d9b4716	ok	[4]
 PCYP_EVT_45e7bf8a19baa689	ok	[17]
 PCYP_EVT_45eb0f9a070d1d60	ok	[8]
 PCYP_EVT_461537860adf97e4	no_change	
+PCYP_EVT_461f711b8bde4899	ok	[4]
 PCYP_EVT_4768426f2b4675df	ok	[3]
 PCYP_EVT_476ddf01029c4af1	ok	[11]
 PCYP_EVT_47825320dfc1cc1a	ok	[26]
 PCYP_EVT_47d556e5dcd015b8	ok	[13]
 PCYP_EVT_47d6690b0e0e43aa	no_change	
 PCYP_EVT_47ed161dfa8a5543	site_ambiguity	
+PCYP_EVT_4898d9a1493d8f73	ok	[13]
 PCYP_EVT_48ff75a68a82332b	ok	[10]
 PCYP_EVT_49925c88676c2606	ok	[4]
 PCYP_EVT_4999092d2c7b87e7	ok	[7]
@@ -154,7 +194,9 @@ PCYP_EVT_4b362717b5e9fb44	ok	[1]
 PCYP_EVT_4b9fd871a32d90f0	ok	[8]
 PCYP_EVT_4c42acdcd645d551	ok	[4, 5]
 PCYP_EVT_4c54dd14cd61428b	site_ambiguity	
+PCYP_EVT_4c603fa48f888ccd	ok	[6]
 PCYP_EVT_4caf5b83b204169e	ok	[15]
+PCYP_EVT_4cdb42d9d0225604	ok	[6]
 PCYP_EVT_4d812add3ce5b55c	site_ambiguity	
 PCYP_EVT_4f0e61f99b2489fb	ok	[6]
 PCYP_EVT_4f397dde0100a968	site_ambiguity	
@@ -166,6 +208,7 @@ PCYP_EVT_500f2213be645b95	site_ambiguity
 PCYP_EVT_5095df5674cdb1db	site_ambiguity	
 PCYP_EVT_5180c4cf656b9519	ok	[16]
 PCYP_EVT_51c1534ae0543fac	ok	[12]
+PCYP_EVT_520fceedd1329ca1	no_change	
 PCYP_EVT_52154a55003fb3ce	ok	[1, 2, 3, 11, 12, 19]
 PCYP_EVT_52bc02eca8ffce3b	site_ambiguity	
 PCYP_EVT_53503360ada9dc4e	ok	[12]
@@ -175,26 +218,35 @@ PCYP_EVT_546f5db2e83ff003	ok	[7]
 PCYP_EVT_5471fd664b9a1879	ok	[6]
 PCYP_EVT_5504fcd03a503771	ok	[7]
 PCYP_EVT_565e1c3a55c16805	ok	[20]
+PCYP_EVT_567512bc8d8af308	site_ambiguity	
 PCYP_EVT_56a478bc0ba66208	site_ambiguity	
+PCYP_EVT_56c491bc436975d0	site_ambiguity	
 PCYP_EVT_56d4ee3515a4cba2	ok	[7]
 PCYP_EVT_570aec1e2bb6844b	no_change	
 PCYP_EVT_5731d2bad88eaaf8	site_ambiguity	
 PCYP_EVT_57b356e13d5bc26b	ok	[20]
+PCYP_EVT_5826a5302f28f5c4	ok	[1]
 PCYP_EVT_58b681e9644afcd4	ok	[20]
 PCYP_EVT_5993d5563d460392	site_ambiguity	
 PCYP_EVT_59c3e2f2c9fd9e2a	ok	[2]
+PCYP_EVT_59d906a04cfb8db1	site_ambiguity	
 PCYP_EVT_59df8fefd1493e43	ok	[12]
 PCYP_EVT_5a55d32ee2372ae0	ok	[25]
 PCYP_EVT_5b872fef691b7370	site_ambiguity	
 PCYP_EVT_5c5fc3bf9c20d99b	ok	[1, 2]
+PCYP_EVT_5c7b166e55f76cba	ok	[7]
 PCYP_EVT_5d22d61588f8a78e	ok	[7]
 PCYP_EVT_5d5021c86abb7062	ok	[2]
+PCYP_EVT_5d6816adf6bb5d1b	ok	[9]
 PCYP_EVT_5df0947a7ae48ad4	site_ambiguity	
 PCYP_EVT_5e95f2d5c2a18b9b	site_ambiguity	
 PCYP_EVT_5ea021001216da06	site_ambiguity	
 PCYP_EVT_5ec22a0a5015e3d7	ok	[3]
 PCYP_EVT_5ed049160e9ead05	ok	[1]
 PCYP_EVT_5eeb8750b0e8705a	ok	[18]
+PCYP_EVT_5fb19de2a2378078	ok	[7]
+PCYP_EVT_60323d416e3ec510	ok	[6]
+PCYP_EVT_606c3b948f5e94e7	ambiguous_mapping	
 PCYP_EVT_60c3c6c3f685e37a	ok	[9]
 PCYP_EVT_60fe36d72b322fae	ok	[14]
 PCYP_EVT_61004f29223ea6ae	ok	[12]
@@ -222,10 +274,13 @@ PCYP_EVT_65d8b677f1ffa6aa	site_ambiguity
 PCYP_EVT_6602b9ae3882e863	ok	[16]
 PCYP_EVT_6639e7bd81a467b5	ok	[12]
 PCYP_EVT_66a25daf536d1f18	ok	[6]
+PCYP_EVT_66dcfc148d9a3cf6	site_ambiguity	
 PCYP_EVT_6793d5b8c752fcf7	ok	[11]
 PCYP_EVT_683e71d71cb170af	ambiguous_mapping	
 PCYP_EVT_68519c3d53b59537	ok	[10]
+PCYP_EVT_687a7201262fd13d	ambiguous_mapping	
 PCYP_EVT_687b138be698f6d1	ok	[6]
+PCYP_EVT_696c4010f0287e1c	ok	[6]
 PCYP_EVT_69d3ae778d50c676	ok	[1]
 PCYP_EVT_6a3a133e17095417	no_change	
 PCYP_EVT_6b1e9d59abc9827b	site_ambiguity	
@@ -237,17 +292,29 @@ PCYP_EVT_6dd25bdc5e771cbf	site_ambiguity
 PCYP_EVT_6ded2d3b38dcea33	ok	[6]
 PCYP_EVT_6e4fe6d927699e52	site_ambiguity	
 PCYP_EVT_6ef48261a9530d32	ok	[12]
+PCYP_EVT_6f63df3421d2289e	ok	[4]
 PCYP_EVT_6fdfca2a16e694c7	site_ambiguity	
+PCYP_EVT_700efaf953be24f9	site_ambiguity	
 PCYP_EVT_70353489cc3aa88b	ok	[6]
 PCYP_EVT_7045865bcdac722c	site_ambiguity	
+PCYP_EVT_7174a7bfe843de3c	ok	[29]
+PCYP_EVT_71b268bffc715345	ok	[7]
+PCYP_EVT_71dd4ae40469c393	ok	[2, 3, 11]
 PCYP_EVT_734943269c68feec	site_ambiguity	
+PCYP_EVT_74e9b893ba632111	ok	[20]
 PCYP_EVT_750af5282f60c45f	site_ambiguity	
 PCYP_EVT_756dcfe7ca42d15e	ok	[6, 7, 8, 10, 18, 19]
 PCYP_EVT_7602e9dcb05a8289	site_ambiguity	
+PCYP_EVT_76e43b00630908a0	ambiguous_mapping	
 PCYP_EVT_773fa313a040c94d	ok	[10]
+PCYP_EVT_77d44a883ca1c7d4	ambiguous_mapping	
 PCYP_EVT_77f55c5e6ca40d0e	ok	[6]
 PCYP_EVT_7877b57c7747c01e	ok	[6]
+PCYP_EVT_787b097a13d97320	ok	[15]
+PCYP_EVT_79e6c450d6755d53	ok	[7]
+PCYP_EVT_79e8b3a30844c6d5	ok	[29]
 PCYP_EVT_7a87bb167d181fc1	ok	[17]
+PCYP_EVT_7a9992605047d4c1	site_ambiguity	
 PCYP_EVT_7b75a08c1a90f908	site_ambiguity	
 PCYP_EVT_7ba8c0ab8d2087b6	site_ambiguity	
 PCYP_EVT_7bad6b522bdaaa0c	site_ambiguity	
@@ -259,12 +326,15 @@ PCYP_EVT_7db795c88619b411	ok	[7]
 PCYP_EVT_7e75a6df56367175	ok	[2, 3]
 PCYP_EVT_7f5042d878ec6a9e	ok	[12]
 PCYP_EVT_7fa9245d2f21b485	ambiguous_mapping	
+PCYP_EVT_7fab379e1c4427f2	no_change	
 PCYP_EVT_806da5b12c9f32ca	ok	[6]
 PCYP_EVT_80975f95b41fa694	ok	[0]
 PCYP_EVT_80ff8fe9a9e0837a	ok	[5]
+PCYP_EVT_812acfbb5d279945	ok	[12]
 PCYP_EVT_816ff98f0b2c1fd0	ok	[1]
 PCYP_EVT_8184a96d2cbc0bef	ok	[12]
 PCYP_EVT_81e33cca5be3f2f4	ok	[1]
+PCYP_EVT_81e8b947afe96381	ok	[7]
 PCYP_EVT_8218a80f3f489c18	ok	[6]
 PCYP_EVT_822da0b6544e8651	ok	[20]
 PCYP_EVT_824e1dc5d6bb6550	ok	[5]
@@ -274,8 +344,10 @@ PCYP_EVT_82ffd4d40f53c454	no_change
 PCYP_EVT_836a2d10bd4bf926	ok	[4]
 PCYP_EVT_8380e0fcca5e2452	ok	[6]
 PCYP_EVT_83843a950a7d7053	ok	[18]
+PCYP_EVT_84d58af470703419	ok	[7]
 PCYP_EVT_84d8719abb851ea6	ok	[15]
 PCYP_EVT_8500aeddd47b028c	ok	[1]
+PCYP_EVT_85c0276f579b1aca	ok	[6]
 PCYP_EVT_85ff6bd6c4933d31	ok	[7]
 PCYP_EVT_863e458feb3340e5	ok	[2, 3]
 PCYP_EVT_86a35ac632bd711f	ok	[3, 4, 5, 6, 7]
@@ -286,42 +358,56 @@ PCYP_EVT_87f50ffca30e65d2	site_ambiguity
 PCYP_EVT_888a40c719454348	site_ambiguity	
 PCYP_EVT_889b0f50c8fc41e5	ok	[2, 3, 7]
 PCYP_EVT_88ade2ca11c0fded	ok	[8]
+PCYP_EVT_89118a1dfcb9595a	ok	[7]
+PCYP_EVT_8923c633f4b2ff1f	site_ambiguity	
 PCYP_EVT_8937f1f76db18afc	site_ambiguity	
 PCYP_EVT_89761103a70640a9	ok	[6]
 PCYP_EVT_89c0e057bdbad8dd	site_ambiguity	
+PCYP_EVT_8a41e8a3ce0e6e45	ambiguous_mapping	
 PCYP_EVT_8a6d76a9e1155b1b	ok	[1]
 PCYP_EVT_8abf8c82aaf40a5c	ok	[29]
 PCYP_EVT_8b5740e1e822ac0e	ok	[4]
 PCYP_EVT_8b766f44804b8d16	ok	[3]
+PCYP_EVT_8bf6453aa337ded4	ok	[0]
 PCYP_EVT_8bfe8dc3a8a06ca5	ambiguous_mapping	
 PCYP_EVT_8c5a422b575516cf	site_ambiguity	
+PCYP_EVT_8cfdde2b954bcd55	ok	[1]
+PCYP_EVT_8dbbc67e34da5b29	ok	[7, 11]
 PCYP_EVT_8de531ba1bd946a2	site_ambiguity	
 PCYP_EVT_8e8399dc941049f7	ok	[1]
 PCYP_EVT_8ef8736a7163a0b3	ok	[15]
 PCYP_EVT_8f4b30738a5b665c	site_ambiguity	
+PCYP_EVT_8f597c193e861820	site_ambiguity	
+PCYP_EVT_905b599f52d88987	no_change	
+PCYP_EVT_908d4954c7a957ee	ok	[20]
 PCYP_EVT_908dac28211abf73	ok	[15]
 PCYP_EVT_9091dd4c130ea3a7	ok	[2, 3]
 PCYP_EVT_90cd219227413aa5	site_ambiguity	
 PCYP_EVT_90e2affbd81400c4	site_ambiguity	
 PCYP_EVT_91c4a3ca670a444c	site_ambiguity	
+PCYP_EVT_92348ec154255524	ok	[4]
 PCYP_EVT_92489a6dcab28919	site_ambiguity	
 PCYP_EVT_92b152b324692c64	ok	[6]
 PCYP_EVT_92cfd2225b9d2784	ok	[11]
 PCYP_EVT_9361db2559d0fcaa	no_change	
 PCYP_EVT_9514bf763e4cc43f	ok	[6]
+PCYP_EVT_95501d916b597e16	ambiguous_mapping	
 PCYP_EVT_968a0f470a139908	site_ambiguity	
 PCYP_EVT_96b961df1f66650e	site_ambiguity	
 PCYP_EVT_96db5aa1eef8da25	ok	[12]
 PCYP_EVT_9708ba61a5298592	ok	[2]
 PCYP_EVT_97b38075cc795b65	site_ambiguity	
 PCYP_EVT_98e3eabd10d9d835	ok	[6]
+PCYP_EVT_9967ad8a963d0625	ok	[3, 4, 5, 17, 21]
 PCYP_EVT_998d92864e1c400d	ok	[6]
+PCYP_EVT_99cf2e4ea789244e	ok	[18]
 PCYP_EVT_99d0e7fca29ab672	ok	[1]
 PCYP_EVT_9a6c4280e5b200ec	site_ambiguity	
 PCYP_EVT_9bf97bf2ac2201b7	ok	[15]
 PCYP_EVT_9c95c22ed72999fa	site_ambiguity	
 PCYP_EVT_9cadbac66f8b52c8	ok	[2]
 PCYP_EVT_9dc644bca5f9b0ae	ok	[10]
+PCYP_EVT_9df8c0bc74781c92	site_ambiguity	
 PCYP_EVT_9f6f52ce3c9df237	ok	[6]
 PCYP_EVT_9fc6738acec508dd	ok	[4]
 PCYP_EVT_a00b1a887ee1b7b2	site_ambiguity	
@@ -329,6 +415,7 @@ PCYP_EVT_a027e1b4e0dcc4b2	ok	[1]
 PCYP_EVT_a0a90907ae1bbb13	ok	[6]
 PCYP_EVT_a10202760b0fb3f7	ambiguous_mapping	
 PCYP_EVT_a1cd99ccf31a8006	site_ambiguity	
+PCYP_EVT_a1daf6c48e8a52b7	site_ambiguity	
 PCYP_EVT_a2dd94307173afad	site_ambiguity	
 PCYP_EVT_a592316aed16d8c3	ok	[7]
 PCYP_EVT_a5a0c16216d4b638	site_ambiguity	
@@ -338,7 +425,9 @@ PCYP_EVT_a68c72b5978aae61	site_ambiguity
 PCYP_EVT_a7c70097f88e5a7a	site_ambiguity	
 PCYP_EVT_a81562b8d26f3ba1	ok	[1]
 PCYP_EVT_a8ae66c271c1cfc0	ok	[2]
+PCYP_EVT_a9462408e703f207	site_ambiguity	
 PCYP_EVT_a994c316f56ff2c7	ok	[1, 2, 3, 11, 12, 19]
+PCYP_EVT_aac6ba722ad112c8	ok	[2]
 PCYP_EVT_ab5dd50c3c5a8378	ok	[3]
 PCYP_EVT_ab77dd1e6f43bd3f	site_ambiguity	
 PCYP_EVT_abc460a1a80b34c6	site_ambiguity	
@@ -359,8 +448,12 @@ PCYP_EVT_b140a46c97f7d529	timeout
 PCYP_EVT_b150d9b3a90c0952	no_change	
 PCYP_EVT_b1a245b856f6f033	site_ambiguity	
 PCYP_EVT_b1b593700d444378	ambiguous_mapping	
+PCYP_EVT_b1e2f6514834b0b2	ok	[9]
 PCYP_EVT_b25d7e6770575191	site_ambiguity	
 PCYP_EVT_b27606b8dc8144b1	site_ambiguity	
+PCYP_EVT_b2c6de367539c490	ok	[7]
+PCYP_EVT_b2ed00a325502421	site_ambiguity	
+PCYP_EVT_b33bf789579d4ca9	ambiguous_mapping	
 PCYP_EVT_b3736e91930dd6aa	ok	[2, 3]
 PCYP_EVT_b3a43508a6b7ccb6	ok	[12]
 PCYP_EVT_b3fa1cb3d634f6b4	site_ambiguity	
@@ -369,14 +462,19 @@ PCYP_EVT_b4fa3045105dc043	ok	[6]
 PCYP_EVT_b509bfe72ee2cc97	ok	[20]
 PCYP_EVT_b540b6f5f58826fb	site_ambiguity	
 PCYP_EVT_b551b33502809b71	ok	[9]
+PCYP_EVT_b5b8c8dadabf12cb	ok	[6]
 PCYP_EVT_b5f9bf48b11c4d3a	site_ambiguity	
+PCYP_EVT_b603e7d336e558cc	ok	[19]
 PCYP_EVT_b617a56dec19e983	ok	[6]
+PCYP_EVT_b7810d7d32604a17	ok	[1]
 PCYP_EVT_b84d978a477d5e0d	ok	[1]
 PCYP_EVT_b8894052c6b93f6e	ok	[7]
 PCYP_EVT_b8a970f7e011d3a6	ok	[16]
+PCYP_EVT_b904bc3a506783be	ambiguous_mapping	
 PCYP_EVT_b90e53769c49ab95	ok	[13]
 PCYP_EVT_b935209be09d9074	ok	[7]
 PCYP_EVT_b93c4cce72cf51ba	ok	[6, 7, 9, 10, 18, 19]
+PCYP_EVT_b997d520e92bd01a	site_ambiguity	
 PCYP_EVT_ba1ee493065fca62	site_ambiguity	
 PCYP_EVT_ba481c8f7099c9c1	site_ambiguity	
 PCYP_EVT_baabda12d6a9c9eb	ok	[15]
@@ -387,12 +485,14 @@ PCYP_EVT_bcf0e35f5c259712	ok	[7]
 PCYP_EVT_bdd17b9ad074dcae	ok	[20]
 PCYP_EVT_bdff303756ac8b0a	site_ambiguity	
 PCYP_EVT_be03d6cf9f013e02	site_ambiguity	
+PCYP_EVT_be2f550eb131ba4a	ok	[7, 17]
 PCYP_EVT_beff8eb2a7e85e65	ambiguous_mapping	
 PCYP_EVT_bf1ba65008c3b267	site_ambiguity	
 PCYP_EVT_bf5ec630662346cf	site_ambiguity	
+PCYP_EVT_bfcd0c64e1e85eaa	site_ambiguity	
+PCYP_EVT_c0aea627133f6c61	site_ambiguity	
 PCYP_EVT_c131a6d8ebce8b6d	ok	[4]
 PCYP_EVT_c1947885880e2195	ok	[6]
-PCYP_EVT_c198acd7460313fb	mcs_too_small	
 PCYP_EVT_c308dd2695110a12	ok	[20]
 PCYP_EVT_c30aa684638f8890	ok	[6]
 PCYP_EVT_c36e583ee6f957a8	ok	[11]
@@ -403,10 +503,12 @@ PCYP_EVT_c4c24895af9cb4ba	ok	[1]
 PCYP_EVT_c4fc4794bba9e6b7	ok	[2]
 PCYP_EVT_c4fe0c0ff8ffad2b	ok	[12]
 PCYP_EVT_c54728ed5252eace	ok	[12]
+PCYP_EVT_c6011d1f1aaf3078	ok	[19]
 PCYP_EVT_c604e88219bf0a3e	ok	[3]
 PCYP_EVT_c6283eb79337370a	ok	[4]
 PCYP_EVT_c8161304f01cb485	ok	[6]
 PCYP_EVT_c83f4e38f0ed0e19	ok	[1]
+PCYP_EVT_c845376c3929d97a	ok	[10]
 PCYP_EVT_c8c8f384edde81f2	ok	[6]
 PCYP_EVT_c90e2006036f264d	ok	[4]
 PCYP_EVT_ca77c8c9bf2974d9	ok	[4, 9]
@@ -418,6 +520,7 @@ PCYP_EVT_cd48b4fcbede80a2	ok	[6]
 PCYP_EVT_cd65e1b836c076b1	ok	[12]
 PCYP_EVT_ce305977450fa76f	ambiguous_mapping	
 PCYP_EVT_ce6420d0c7f6517f	ok	[7]
+PCYP_EVT_cf1bdcd004ac61ec	ok	[4]
 PCYP_EVT_cf2a4c1581fefbd4	ambiguous_mapping	
 PCYP_EVT_cfa708cf045f2f0c	no_change	
 PCYP_EVT_cffd1c608448d1db	ok	[1]
@@ -430,6 +533,8 @@ PCYP_EVT_d5a07be2bbcb97f7	no_change
 PCYP_EVT_d5bf2a19bff79026	ok	[3]
 PCYP_EVT_d6b4edf05cff9a60	site_ambiguity	
 PCYP_EVT_d73893b95c75b3de	ok	[4]
+PCYP_EVT_d75c9a345cc38259	site_ambiguity	
+PCYP_EVT_d82f847df9c8e8f5	ok	[6]
 PCYP_EVT_d85c1219c232bc9a	site_ambiguity	
 PCYP_EVT_d9079d0534e5072b	ok	[1]
 PCYP_EVT_d949b167d4eaa7db	site_ambiguity	
@@ -439,21 +544,27 @@ PCYP_EVT_db3e6e948dd0c848	ok	[10]
 PCYP_EVT_db45fd47412a048b	ok	[11]
 PCYP_EVT_db8c02e020189aaf	site_ambiguity	
 PCYP_EVT_dbcdede9a707ec36	ok	[16]
+PCYP_EVT_dbd7426ddd38177e	ok	[7, 17]
 PCYP_EVT_dc2d9138e4b00876	site_ambiguity	
+PCYP_EVT_dcc406f3016ddd2b	ok	[7]
 PCYP_EVT_dd195a7ab7f61108	ok	[7]
 PCYP_EVT_dd7ae019a0501aa5	site_ambiguity	
 PCYP_EVT_ddfdb157cf726fb8	site_ambiguity	
 PCYP_EVT_de4b4cb0c7960d12	ok	[21]
 PCYP_EVT_df2121a070ebf0aa	ok	[6]
 PCYP_EVT_df273476489b1cd7	ok	[6]
-PCYP_EVT_e058dc62f96d1d9a	ok	[6]
+PCYP_EVT_dfc0401b1b14c3dd	ok	[13]
 PCYP_EVT_e0a99bff4287ddae	ok	[1]
 PCYP_EVT_e0e0918012926371	ok	[7]
+PCYP_EVT_e251c922d83c9d8c	ok	[4]
+PCYP_EVT_e2b78f79c4870ace	ok	[3, 4, 8, 20, 21]
 PCYP_EVT_e31a807f0e66c870	ok	[14]
 PCYP_EVT_e335060c73fabac2	ok	[7]
 PCYP_EVT_e3726043b3091927	ok	[4, 5]
 PCYP_EVT_e548ccd2d9bfac9a	ok	[5]
 PCYP_EVT_e5c9bae3691c5c21	site_ambiguity	
+PCYP_EVT_e69f50226dad9f20	site_ambiguity	
+PCYP_EVT_e6c4e13b82f4b7b9	ok	[9]
 PCYP_EVT_e71e284e32be4a35	ok	[6]
 PCYP_EVT_e7619f48452b52cd	site_ambiguity	
 PCYP_EVT_e7acc833a4a29c4c	ok	[1]
@@ -466,13 +577,19 @@ PCYP_EVT_e8e4470143c040d3	ok	[7]
 PCYP_EVT_e94403fabb8a316e	site_ambiguity	
 PCYP_EVT_ea59c4d8a23b6f97	ok	[7]
 PCYP_EVT_ea8c12ddcb16cc42	ok	[13]
+PCYP_EVT_ea9b4d1aab30e825	ok	[4]
 PCYP_EVT_edce2612bff2f61f	ok	[18]
 PCYP_EVT_eeb8b3bf4e703f09	site_ambiguity	
 PCYP_EVT_eeead90b3323425f	site_ambiguity	
 PCYP_EVT_ef46e6fe3233a9c1	site_ambiguity	
 PCYP_EVT_f03c90b11f52bb65	site_ambiguity	
+PCYP_EVT_f03eaf72bc806aea	ok	[1]
+PCYP_EVT_f05c073dcf11a407	site_ambiguity	
+PCYP_EVT_f06633242286af05	site_ambiguity	
+PCYP_EVT_f10667a6d324b492	ok	[6]
 PCYP_EVT_f1669dc02a8834e6	ok	[10]
 PCYP_EVT_f16d4bc44d3636f5	ok	[1]
+PCYP_EVT_f19ec46ddebdd7f7	ok	[0]
 PCYP_EVT_f1b8977b89cba508	ok	[2]
 PCYP_EVT_f25a61ae54b71151	ok	[18]
 PCYP_EVT_f2aec7807706299e	ok	[3]
@@ -490,15 +607,21 @@ PCYP_EVT_f68796f354d5f311	ok	[12]
 PCYP_EVT_f690c06e823d10a6	site_ambiguity	
 PCYP_EVT_f6aaa6be89cd9b31	ok	[7]
 PCYP_EVT_f8617c3dbf9b5d45	ok	[7]
+PCYP_EVT_f865a9c6684ebe24	site_ambiguity	
 PCYP_EVT_f8962dba104be675	site_ambiguity	
-PCYP_EVT_f8bdd441508a9156	no_change	
 PCYP_EVT_f8d0b6fee2aa1b1d	ok	[6]
 PCYP_EVT_f8e54c7c1a1f0f4e	ok	[10]
 PCYP_EVT_f8f48c0a3814113c	ok	[10]
 PCYP_EVT_f9a4194d2bd46332	ok	[3]
+PCYP_EVT_f9f36b32c98350a5	ok	[17]
 PCYP_EVT_fa24a628bac3e4f0	ok	[11]
+PCYP_EVT_fa465cdf05bc382b	ok	[7]
+PCYP_EVT_fa9a82a930bce5dd	site_ambiguity	
+PCYP_EVT_facdb3457fb5ea96	ok	[4, 5, 6, 16, 17]
 PCYP_EVT_fb6c261c34329abf	ok	[7]
 PCYP_EVT_fb96046f32025b72	no_change	
+PCYP_EVT_fbf4368f4b99a806	ok	[3, 4, 8, 20, 21]
+PCYP_EVT_fd2a3d62609afbc1	site_ambiguity	
 PCYP_EVT_fd47d42ab05a8b7c	ok	[2]
 PCYP_EVT_fd6e5a7bae09f9e5	ok	[12]
 PCYP_EVT_fd879fb4c8e2e050	site_ambiguity	

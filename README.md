@@ -18,7 +18,7 @@ Default crew behaviour: `P450_LIT_EXTRACT_SOURCE=snippet_pmids` and `P450_CREW_M
 
 ## Models (`model/`)
 
-The `model/` directory is the 26 December 2026 PRED3 server package (T1 reaction sites, T2 CYP family, T3 reaction type). It includes source, frozen input tables, ESM-2 embeddings (400 sequences × 480 dimensions), locked splits, and the 26 December 2026 T1/T2/T3 checkpoints under `model/results/`. Manuscript figure archives and `PRED3_results.tar.gz` are not included.
+The model/ directory contains the current grade table, task inputs, regenerated splits and archived measurements on the same task units. See model/README.md for provenance and rerun instructions.
 
 ```bash
 cd model
