@@ -1,1 +1,6 @@
-{"n_records": 2894, "pool_n": 1742, "events_lock_sha256": "9a8a66280b0cf78752db2a741c9d755692927626cb2642326c134698f518582c", "pool": "GOLD/SILVER/BRONZE and chemical PASS"}
+{
+  "records": 2894,
+  "eligible": 1506,
+  "csv_sha256": "ce47ed39ca476b09073375ea6d0b35ac1e94efbb44b86868c1861da914046b3e",
+  "lock": "f9af4375f13d8f712ef4d9a6a3d49d3308c11fc00d7a7b1554ce812889840d6a"
+}

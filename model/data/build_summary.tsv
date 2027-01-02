@@ -1,13 +1,13 @@
 == Task pools ==
-base pool (GOLD/SILVER/BRONZE + QC PASS): 1742
-T1 candidates (ref+sub+prod): 641
-T1 site-mapping outcomes: ambiguous_mapping=27, no_change=16, ok=434, site_ambiguity=163, timeout=1
-T1 events with resolved sites: 434 (67.7%)
-T1 units (enzyme,substrate): 347, unique substrates 143, enzymes 204
-T1 atom positive rate: 5.96%
-T2 candidates (ref+family consistent+sub+prod): 190
-T2 transformations: 105, families>=5-support: 6 -> ['CYP71', 'CYP716', 'CYP72', 'CYP76', 'CYP79', 'CYP93']
-T2 units kept: 86, multi-family units before label filtering: 2; after: 1
-T3 units (enzyme,substrate): 433, multi-type excluded: 19, classes>=5-support: 5 -> {'RT1': 260, 'RT3': 30, 'RT6': 22, 'RT4': 87, 'RT5': 12, 'RT2': 3}
-T3 units kept after dropping rare classes: 411 -> {'RT1': 260, 'RT3': 30, 'RT6': 22, 'RT4': 87, 'RT5': 12}
-T1 substrates tested with >=2 distinct enzyme clusters (paired-contrast subset): 41 of 143
+base pool (GOLD/SILVER/BRONZE + QC PASS): 1506
+T1 candidates (ref+sub+prod): 591
+T1 site-mapping outcomes: ambiguous_mapping=25, no_change=14, ok=398, site_ambiguity=153, timeout=1
+T1 events with resolved sites: 398 (67.3%)
+T1 units (enzyme,substrate): 332, unique substrates 140, enzymes 197
+T1 atom positive rate: 5.99%
+T2 candidates (ref+family consistent+sub+prod): 169
+T2 transformations: 100, families>=5-support: 5 -> ['CYP71', 'CYP716', 'CYP72', 'CYP76', 'CYP79']
+T2 units kept: 77, multi-family units before label filtering: 2
+T3 units (enzyme,substrate): 416, multi-type excluded: 18, classes>=5-support: 5 -> {'RT1': 245, 'RT3': 30, 'RT6': 22, 'RT4': 86, 'RT5': 12, 'RT2': 3}
+T3 units kept after dropping rare classes: 395 -> {'RT1': 245, 'RT3': 30, 'RT6': 22, 'RT4': 86, 'RT5': 12}
+T1 substrates tested with >=2 distinct enzyme clusters (paired-contrast subset): 36 of 140

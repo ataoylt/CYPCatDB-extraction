@@ -26,3 +26,5 @@ g['score']=[f'{a:.3f} ± {b:.3f}' for a,b in zip(g.test_mean,g.test_sd)]
 for name,x in [('seeds',df),('all_models',g),('selected_by_scheme',g[g.selected]),('main_random',g[g.selected & g.scheme.eq('random')]),('wide',g.pivot(index=['task','model','metric'],columns='scheme',values='score').reset_index())]:
  x.to_csv(RUNS/(name+'.tsv'),sep='\t',index=False)
 print(g[g.selected].to_string(index=False))
+main=g.loc[g.selected & g.scheme.eq('random'),['task','model']]
+g.merge(main,on=['task','model']).to_csv(RUNS/'fixed_across_splits.tsv',sep='\t',index=False)

@@ -9,3 +9,5 @@ python -m pip freeze > environment.txt
 python -u src/train.py --all 2>&1 | tee -a train.log
 python src/report.py
 tar czf PRED3_results.tar.gz runs splits data/*units.tsv data/build_summary.tsv data/mapping.tsv src *.py environment.txt train.log SHA256SUMS README.md
+sha256sum PRED3_results.tar.gz > DONE.sha256
+echo TRAIN DONE

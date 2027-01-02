@@ -3,7 +3,7 @@ torch.set_num_threads(1)
 for task,cls in zip(['T1','T2','T3'],[T1Data,T2Data,T3Data]):
  d=cls(DEV);u=d.units
  assert u.scaffold.nunique()>1
- if task=='T2':assert d.K==6
+ if task=='T2':assert d.K==5
  else:
   with np.load(DATA/'input/esm_embedding_400x480.npz',allow_pickle=True) as z:
    assert list(z['keys'][d.esm_idx.numpy()])==list(u.ref)
@@ -28,7 +28,7 @@ with torch.no_grad():
     m=AtomMLP() if name=='Atom-MLP' else T1NN(name.split('-')[0],AF,EF,'ESM2' in name)
     q=torch.cat(predict_t1(m.to(DEV),d,idx)).numpy()
    elif task=='T2':
-    m=T2DualSimple('GCN' if name=='DualGCN' else 'MPNN',AF,EF,6)
+    m=T2DualSimple('GCN' if name=='DualGCN' else 'MPNN',AF,EF,5)
     q=t2_predict(m.to(DEV),name,d,idx)
    else:
     m=T3NN('MPNN' if name.startswith('Max') else name.split('-')[0],AF,EF,True,5,'max' if name.startswith('Max') else 'mean')

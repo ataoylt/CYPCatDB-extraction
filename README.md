@@ -18,7 +18,7 @@ Default crew behaviour: `P450_LIT_EXTRACT_SOURCE=snippet_pmids` and `P450_CREW_M
 
 ## Models (`model/`)
 
-The model/ directory contains the current grade table, task inputs, regenerated splits and archived measurements on the same task units. See model/README.md for provenance and rerun instructions.
+The model/ directory contains the frozen grades, input features and grouped splits for 332 T1, 77 T2 and 395 T3 units. The five scaffold validation folds for T2 have no positive CYP72 examples. Interpret validation macro-F1 with this limitation. Prior results in archived_results_d247c69 refer to an earlier cohort. No new performance estimates are available yet.
 
 ```bash
 cd model
